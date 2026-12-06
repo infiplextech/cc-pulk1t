@@ -832,7 +832,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-ace.webp",
+        "alt": "Axis Bank ACE Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "sbi-card-simplyclick",
@@ -931,7 +937,13 @@
         "source": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/amex-mrcc.png",
+        "alt": "American Express Membership Rewards Credit Card",
+        "credit": "Image: American Express India",
+        "source": "https://www.americanexpress.com/in/credit-cards/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "idfc-first-millennia",
@@ -1295,7 +1307,13 @@
         "source": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/amex-smartearn.png",
+        "alt": "American Express SmartEarn Credit Card",
+        "credit": "Image: American Express India",
+        "source": "https://www.americanexpress.com/in/credit-cards/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-neo",
@@ -1341,7 +1359,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-neo.webp",
+        "alt": "Axis Bank NEO Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-select",
@@ -1394,7 +1418,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-select.webp",
+        "alt": "Axis Bank SELECT Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "federal-onecard",
@@ -1804,7 +1834,13 @@
         "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/amex-platinum-travel.png",
+        "alt": "American Express Platinum Travel Credit Card",
+        "credit": "Image: American Express India",
+        "source": "https://www.americanexpress.com/in/credit-cards/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "indusind-legend",
@@ -2130,7 +2166,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-airtel.webp",
+        "alt": "Airtel Axis Bank Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-myzone",
@@ -2182,7 +2224,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-myzone.webp",
+        "alt": "Axis Bank MY ZONE Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-privilege",
@@ -2234,7 +2282,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-privilege.webp",
+        "alt": "Axis Bank Privilege Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hdfc-millennia",
@@ -2387,7 +2441,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-rewards.webp",
+        "alt": "Axis Bank REWARDS Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "fibe-axis",
@@ -2436,7 +2496,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/axis-fibeaxis-bank.webp",
+        "alt": "Fibe Axis Bank Credit Card",
+        "credit": "Image: Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "idfc-first-classic",
