@@ -2444,6 +2444,50 @@
       ],
       "earn": null,
       "image": null
+    },
+    {
+      "id": "simplysave-sbi-card",
+      "slug": "simplysave-sbi-card",
+      "bankSlug": "sbi",
+      "name": "SimplySAVE SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Year-1 annual fee ₹499 (issuer T&C); GST extra.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹150 on dining, movies, groceries and departmental stores; 1 point per ₹150 on other spends",
+        "summary": "10X points capped at 5,000 points per month; 1X continues after the cap. 4 points = ₹1 against card outstanding. No points on rent payments, government transactions and digital gaming merchants.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "grocery",
+        "dining"
+      ],
+      "suits": [
+        "Grocery and dining spenders under ₹500 fee",
+        "Offline shoppers (departmental stores)",
+        "First SBI card seekers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.17,
+          "groceries": 1.67,
+          "food": 1.67
+        },
+        "capNote": "10X capped at 5,000 points per month; no points on rent, government and digital gaming MCCs.",
+        "assumptionNote": "10 points per ₹150 on promoted categories (1.67% at ₹0.25/point); 1 per ₹150 otherwise. 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
