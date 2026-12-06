@@ -2488,6 +2488,62 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "bobcard-eterna",
+      "slug": "bobcard-eterna",
+      "bankSlug": "bobcard",
+      "name": "BOBCARD Eterna Credit Card",
+      "issuer": "BOBCARD (Bank of Baroda)",
+      "network": "RuPay / Visa",
+      "tier": "premium",
+      "fee": {
+        "joining": 0,
+        "annual": 2499,
+        "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹2,499 waived on ₹2,50,000 spend in the preceding anniversary year (issuer-stated).",
+        "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3 reward points per ₹100 on most spends; 5X (15 points per ₹100) on dining, travel and shopping",
+        "summary": "1 point = ₹0.25 as cashback. 5X capped at 5,000 points per statement cycle across the 5X categories. Unlimited complimentary domestic airport lounge access. B1G1 movie tickets on District up to ₹250/month. 12-month FITPASS PRO membership on ₹10,000 spend within 30 days. 1% fuel surcharge waiver (₹400-₹5,000, max ₹250/cycle); no points on fuel. Eligibility: net annual income above ₹18 lakh.",
+        "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Unlimited complimentary domestic airport lounge access",
+        "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "10,000 bonus points on ₹50,000 spend within the first 60 days; a further annual-spend milestone bonus applies (see issuer page).",
+        "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "dining",
+        "travel"
+      ],
+      "suits": [
+        "Heavy domestic flyers (unlimited lounges)",
+        "Dining, travel and shopping spenders at 3.75%",
+        "High-income applicants (₹18L+ net)"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.75,
+          "food": 3.75,
+          "travel": 3.75,
+          "online": 3.75
+        },
+        "capNote": "5X categories (dining, travel, shopping) capped at 5,000 points per statement cycle; no points on fuel.",
+        "assumptionNote": "3 points per ₹100 base, 15 per ₹100 on 5X categories; 1 point = ₹0.25 as cashback (issuer-stated).",
+        "source": "https://www.bobcard.co.in/credit-card-types/eterna",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
