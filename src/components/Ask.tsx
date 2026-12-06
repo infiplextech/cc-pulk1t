@@ -56,7 +56,7 @@ export default function Ask() {
         </form>
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 34 }}>
           {qaFixtures.slice(0, 4).map((f) => (
-            <button key={f.q} className="tag" style={{ cursor: "pointer", padding: "7px 12px", fontSize: 11, textTransform: "none", letterSpacing: 0 }} onClick={() => { setQ(f.q); setAsked(f.q); }}>
+            <button key={f.q} className="tag" style={{ cursor: "pointer", padding: "7px 12px", fontSize: 11, textTransform: "none", letterSpacing: 0, background: "transparent", color: "var(--paper-dim)", border: "1px solid var(--line)" }} onClick={() => { setQ(f.q); setAsked(f.q); }}>
               {f.q}
             </button>
           ))}
