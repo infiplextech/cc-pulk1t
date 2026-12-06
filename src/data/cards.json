@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "fetched": "2026-12-07",
+    "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed."
+  },
+  "cards": [
+    {
+      "id": "hdfc-infinia",
+      "name": "HDFC Bank Infinia Metal Edition",
+      "issuer": "HDFC Bank",
+      "network": "Visa Infinite / Diners Club",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 12500,
+        "annual": 12500,
+        "waiver": "Renewal fee waived on ₹10 lakh spend in the preceding 12 months (cards sourced after 18 Oct 2021; older cards: ₹10,000 fee, ₹8 lakh waiver).",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Reward points on all spends; 2% markup fee on foreign currency transactions.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 2,
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "premium",
+        "lounge"
+      ]
+    },
+    {
+      "id": "hsbc-premier",
+      "name": "HSBC Premier Credit Card",
+      "issuer": "HSBC India",
+      "network": "Mastercard",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 12000,
+        "annual": 20000,
+        "waiver": "Annual fee waived for HSBC qualified Premier customers with a Premier relationship in India. Premier banking customers only.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3 reward points per ₹100",
+        "summary": "Points never expire. Up to 12X points on hotels, flights and car rentals via Travel with Points. 1 point = ₹1 at the Apple online store. 1:1 conversion to air miles and hotel loyalty points in the HSBC India app.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Unlimited for cardholder",
+        "international": "Unlimited for cardholder plus 8 guest visits a year",
+        "network": "Mastercard / LoungeKey",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 0.99,
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "welcome": {
+        "summary": "20,000 reward points on first use. T&Cs apply.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "premium",
+        "lounge",
+        "forex"
+      ]
+    },
+    {
+      "id": "axis-magnus",
+      "name": "Axis Bank Magnus",
+      "issuer": "Axis Bank",
+      "network": "Visa / Mastercard",
+      "tier": "super-premium",
+      "fee": {
+        "annual": 12500,
+        "waiver": "Annual fee waived on ₹25 lakh spend in the preceding year. Magnus for Burgundy: ₹30,000 fee, waived on ₹30 lakh spend.",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "12 EDGE points per ₹200 up to ₹1.5 lakh a month; 35 EDGE per ₹200 above that",
+        "summary": "5X points via Travel EDGE. Convert 5 EDGE points to 2 partner miles across 20 travel partners (Magnus for Burgundy: 4 partner miles).",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Unlimited visits to select airport lounges in India",
+        "international": "Unlimited with Priority Pass plus 4 guest visits per anniversary year",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "premium",
+        "lounge",
+        "points-transfer"
+      ]
+    },
+    {
+      "id": "axis-atlas",
+      "name": "Axis Bank Atlas",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "premium-travel",
+      "rewards": {
+        "summary": "Travel-focussed EDGE miles card; earn on travel and transfers to airline and hotel partners.",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "points-transfer"
+      ]
+    },
+    {
+      "id": "hdfc-regalia-gold",
+      "name": "HDFC Bank Regalia Gold",
+      "issuer": "HDFC Bank",
+      "network": "Visa / Mastercard",
+      "tier": "premium",
+      "fee": {
+        "waiver": "Renewal fee waived on ₹4 lakh annual spend. Welcome benefit ₹2,500 gift voucher on fee payment.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹200 on retail spends",
+        "summary": "5X points at Myntra, Nykaa, Reliance Digital and more. Cap 50,000 points per statement cycle. Redeem at ₹0.65/point (Gold catalogue), ₹0.5/point (flights and hotels), up to 0.5 airmile per point. Up to 70% of travel bookings payable with points.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹5,000 flight vouchers on spend milestones; ₹1,500 vouchers quarterly; Swiggy One and MMT Black Gold memberships.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "shopping",
+        "travel"
+      ]
+    },
+    {
+      "id": "idfc-first-wealth",
+      "name": "IDFC FIRST Wealth",
+      "issuer": "IDFC FIRST Bank",
+      "network": "Visa Infinite",
+      "tier": "premium",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: no joining or annual fee.",
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3X reward points on online and offline spends; 10X on dining, travel and international purchases and on your birthday",
+        "summary": "Up to 25% reward points. 10X on international spends with zero forex markup.",
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Complimentary Indian airport lounges",
+        "international": "Complimentary global airport lounges",
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 0,
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "travel",
+        "forex",
+        "lounge"
+      ]
+    },
+    {
+      "id": "icici-emeralde",
+      "name": "ICICI Bank Emeralde",
+      "issuer": "ICICI Bank",
+      "network": "Mastercard / Amex",
+      "tier": "super-premium",
+      "rewards": {
+        "summary": "ICICI reward points on spends; 1,40,000 reward points on ₹12 lakh annual retail spend; BookMyShow benefits; complimentary golf rounds.",
+        "source": "https://www.icicibank.com/Personal-Banking/cards/Consumer-Cards/Credit-Card/Emeralde-Credit-Card/Rewards.html",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Unlimited complimentary Mastercard/Amex lounge access",
+        "international": "Unlimited complimentary international lounge visits",
+        "source": "https://www.icicibank.com/Personal-Banking/cards/Consumer-Cards/Credit-Card/Emeralde-Credit-Card/Rewards.html",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "1,40,000 reward points at ₹12 lakh annual retail spend; 1% fuel surcharge waiver on ₹5,000 monthly fuel spend.",
+        "source": "https://www.icicibank.com/Personal-Banking/cards/Consumer-Cards/Credit-Card/Emeralde-Credit-Card/Rewards.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "golf"
+      ]
+    },
+    {
+      "id": "amazon-pay-icici",
+      "name": "Amazon Pay ICICI",
+      "issuer": "ICICI Bank",
+      "network": "Visa",
+      "tier": "cashback",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "No joining or annual fee.",
+        "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/terms-conditions",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5% back on Amazon.in (Prime)",
+        "summary": "5% back on Amazon.in, unlimited, no minimum purchase. Earnings post as Amazon Pay balance.",
+        "source": "https://campaigns.icicibank.com/Amazon_pay_ICICI/index.html",
+        "fetched": "2026-12-07"
+      },
+      "exclusions": {
+        "summary": "Rent payments attract a 1% fee and earn no rewards.",
+        "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/terms-conditions",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "lifetime-free",
+        "online-shopping"
+      ]
+    },
+    {
+      "id": "sbi-cashback",
+      "name": "Cashback SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard",
+      "tier": "cashback",
+      "rewards": {
+        "summary": "Flat cashback card for online spends; details on sbicard.com.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "online-shopping"
+      ]
+    },
+    {
+      "id": "flipkart-axis",
+      "name": "Flipkart Axis Bank",
+      "issuer": "Axis Bank",
+      "network": "Visa / Mastercard",
+      "tier": "cashback",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Annual fee (2nd year onwards) waived on annual spends above ₹3,50,000; rent (MCC 6513) and wallet loads (MCC 6540) do not count toward the waiver.",
+        "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "7.5% cashback on Myntra spends, capped at ₹4,000 per statement quarter",
+        "summary": "Cashback with every transaction. ₹350 activation benefits. EMI conversion on Flipkart purchases over ₹2,500.",
+        "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 3.5,
+        "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "exclusions": {
+        "summary": "Rent and wallet-load transactions do not count toward the annual fee waiver.",
+        "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "online-shopping"
+      ]
+    }
+  ]
+}

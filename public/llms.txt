@@ -1,0 +1,18 @@
+# cc.pulk1t.xyz — the Indian credit cards reference
+
+> Every Indian credit card that matters, with structured data and a receipt
+> (source URL + fetch date) on every fact. Fields without a source are
+> omitted, never guessed.
+
+## Data
+- /src data is rendered from cards.json: 9 cards, per-field receipts, fetched 2026-12-07.
+- Card issuers covered: HDFC Bank, HSBC India, Axis Bank, IDFC FIRST Bank, ICICI Bank, SBI Card.
+
+## Pages
+- / : overview, card directory, comparison table
+- /ask : Q&A that answers only from the sourced dataset, with citations
+- /blog : comparison posts built on the same sourced data
+- /methodology : the sourcing rules
+
+## Contact
+Built by Pulkit Gupta. Data receipts link to issuer pages.

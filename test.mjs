@@ -1,0 +1,35 @@
+// Data integrity gate. Fails the deploy on any unsourced or malformed fact.
+import { readFileSync } from "node:fs";
+
+const data = JSON.parse(readFileSync(new URL("./src/data/cards.json", import.meta.url), "utf8"));
+const qa = JSON.parse(readFileSync(new URL("./src/data/qa.json", import.meta.url), "utf8"));
+let failures = [];
+
+const SOURCED = ["fee", "rewards", "lounge", "forex", "welcome", "milestones", "exclusions"];
+const ids = new Set();
+
+for (const c of data.cards) {
+  if (!c.id || !c.name || !c.issuer) failures.push(`card missing identity: ${JSON.stringify(c).slice(0, 60)}`);
+  if (ids.has(c.id)) failures.push(`duplicate id ${c.id}`);
+  ids.add(c.id);
+  for (const k of SOURCED) {
+    const v = c[k];
+    if (v === undefined) continue;
+    if (typeof v.source !== "string" || !v.source.startsWith("https://")) failures.push(`${c.id}.${k}: missing https source`);
+    if (typeof v.fetched !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(v.fetched)) failures.push(`${c.id}.${k}: bad fetched date`);
+    const s = JSON.stringify(v);
+    if (/lorem|tbd|placeholder|xxx/i.test(s)) failures.push(`${c.id}.${k}: placeholder text`);
+  }
+  if (!c.fee && !c.rewards) failures.push(`${c.id}: has neither fee nor rewards data`);
+}
+for (const f of qa) {
+  for (const id of f.cardIds) if (!ids.has(id)) failures.push(`qa "${f.q.slice(0, 30)}": unknown cardId ${id}`);
+  if (!f.answer || f.answer.length < 40) failures.push(`qa "${f.q.slice(0, 30)}": answer too short`);
+}
+if (data.cards.length < 10) failures.push(`only ${data.cards.length} cards; v1 needs 10`);
+
+if (failures.length) {
+  console.error(failures.map((f) => "FAIL " + f).join("\n"));
+  process.exit(1);
+}
+console.log("ok");

@@ -1,0 +1,135 @@
+[
+  {
+    "q": "Which card has no annual fee?",
+    "keywords": [
+      "free",
+      "no fee",
+      "lifetime free",
+      "annual fee",
+      "zero fee",
+      "ltf"
+    ],
+    "cardIds": [
+      "idfc-first-wealth",
+      "amazon-pay-icici"
+    ],
+    "answer": "Two cards in the dataset are lifetime free. IDFC FIRST Wealth: no joining or annual fee, a Visa Infinite with lounge access and zero forex markup. Amazon Pay ICICI: no joining or annual fee, 5% back on Amazon.in for Prime members."
+  },
+  {
+    "q": "Which card is best for airport lounge access?",
+    "keywords": [
+      "lounge",
+      "airport",
+      "priority pass",
+      "domestic lounge",
+      "international lounge"
+    ],
+    "cardIds": [
+      "hsbc-premier",
+      "axis-magnus",
+      "icici-emeralde",
+      "idfc-first-wealth"
+    ],
+    "answer": "On sourced numbers: HSBC Premier gives unlimited domestic and international lounge access for the cardholder plus 8 international guest visits a year. Axis Magnus gives unlimited international visits via Priority Pass with 4 guest visits, plus unlimited domestic at select lounges. ICICI Emeralde lists unlimited international lounge visits and unlimited Mastercard/Amex lounge access. IDFC FIRST Wealth includes complimentary Indian and global lounges at zero fee."
+  },
+  {
+    "q": "Which card has the lowest forex markup?",
+    "keywords": [
+      "forex",
+      "markup",
+      "international spend",
+      "foreign currency",
+      "zero forex",
+      "dollar"
+    ],
+    "cardIds": [
+      "idfc-first-wealth",
+      "hsbc-premier",
+      "hdfc-infinia"
+    ],
+    "answer": "IDFC FIRST Wealth has zero forex markup. HSBC Premier charges 0.99%. HDFC Infinia charges 2% on foreign currency transactions. On $5,000 of foreign spend that is roughly ₹0 vs ₹4,100 vs ₹8,300 in markup."
+  },
+  {
+    "q": "Which card is best for online shopping cashback?",
+    "keywords": [
+      "cashback",
+      "cash back",
+      "amazon",
+      "online shopping",
+      "flipkart",
+      "5%"
+    ],
+    "cardIds": [
+      "amazon-pay-icici",
+      "flipkart-axis",
+      "sbi-cashback",
+      "hdfc-regalia-gold"
+    ],
+    "answer": "Amazon Pay ICICI gives 5% back on Amazon.in for Prime members, unlimited, no minimum purchase, posted as Amazon Pay balance, and it is lifetime free. Flipkart Axis gives 7.5% cashback on Myntra spends, capped at ₹4,000 per statement quarter, for a ₹500 fee that ₹3.5 lakh of annual spend waives. Cashback SBI Card is the flat-cashback option for general online spends. Regalia Gold earns 5X reward points at Myntra, Nykaa and Reliance Digital."
+  },
+  {
+    "q": "Which card is best for transferring points to airlines?",
+    "keywords": [
+      "transfer",
+      "air miles",
+      "airmiles",
+      "airline partner",
+      "hotel points",
+      "miles",
+      "accor",
+      "vistara",
+      "krisflyer"
+    ],
+    "cardIds": [
+      "axis-magnus",
+      "hsbc-premier",
+      "axis-atlas"
+    ],
+    "answer": "Axis Magnus converts 5 EDGE points to 2 partner miles across 20 travel partners (Magnus for Burgundy: 4 partner miles per 5 EDGE). HSBC Premier converts 1:1 to air miles and hotel loyalty points in the app. Axis Atlas is the travel-focussed EDGE miles card built around transfers."
+  },
+  {
+    "q": "What is the rent payment rule on these cards?",
+    "keywords": [
+      "rent",
+      "rent payment",
+      "housing",
+      "nobroker",
+      "cred rent"
+    ],
+    "cardIds": [
+      "amazon-pay-icici"
+    ],
+    "answer": "From issuer terms: Amazon Pay ICICI charges a 1% fee on rent payments and gives no rewards on rent transactions. Rent is one of the most-asked workarounds on r/CreditCardsIndia; check each issuer's current MITC before routing rent through any card."
+  },
+  {
+    "q": "Which premium card has the lowest fee?",
+    "keywords": [
+      "premium",
+      "cheap premium",
+      "low fee",
+      "infinia fee",
+      "magnus fee",
+      "fee waiver"
+    ],
+    "cardIds": [
+      "idfc-first-wealth",
+      "hsbc-premier",
+      "axis-magnus",
+      "hdfc-infinia"
+    ],
+    "answer": "IDFC FIRST Wealth is lifetime free and still Visa Infinite. Among paid super-premium cards: HSBC Premier is ₹12,000 joining + ₹20,000 annual (waived for qualified Premier customers), HDFC Infinia ₹12,500 + taxes (waived on ₹10 lakh spend), Axis Magnus ₹12,500 + taxes (waived on ₹25 lakh spend)."
+  },
+  {
+    "q": "Do reward points expire?",
+    "keywords": [
+      "expire",
+      "expiry",
+      "points expire",
+      "validity"
+    ],
+    "cardIds": [
+      "hsbc-premier"
+    ],
+    "answer": "HSBC Premier reward points never expire, per the issuer page. For other cards in the dataset, expiry is not on the fetched issuer pages, so it is not claimed here; the receipts rule means no source, no claim."
+  }
+]
