@@ -2059,6 +2059,110 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "axis-myzone",
+      "slug": "axis-myzone",
+      "bankSlug": "axis",
+      "name": "Axis Bank MY ZONE Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Standard fee ₹500 + GST (issuer MITC); currently Nil joining and annual fee as a limited-period offer on the Visa network (issuer page).",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "4 EDGE REWARD points per ₹200 spent",
+        "summary": "SonyLIV premium annual subscription (₹1,499) free with first purchase within 30 days. Buy-one-get-one on movie tickets via District (up to ₹200 off/month, code AXIS200). Flat ₹120 off on Swiggy. Milestone: 1,000 EDGE points on ₹1.5 lakh annual spend. No points on movies, fuel, insurance, wallet, rent, utilities, education, government spends.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "1 complimentary domestic lounge access per calendar quarter",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "1,000 EDGE points on ₹1.5 lakh spend per card anniversary year.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "movies",
+        "lounge"
+      ],
+      "suits": [
+        "Moviegoers (B1G1 on District)",
+        "SonyLIV watchers",
+        "Occasional flyers wanting a free lounge visit quarterly"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.8
+        },
+        "capNote": "No EDGE points on movies, fuel, insurance, wallet, rent, utilities, education and government spends.",
+        "assumptionNote": "4 points per ₹200 = 2 per ₹100; issuer states 1 EDGE point = ₹0.20 against vouchers; we value at ₹0.40 assuming 5:2 transfer to partner miles (our assumption, consistent across Axis cards).",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "axis-privilege",
+      "slug": "axis-privilege",
+      "bankSlug": "axis",
+      "name": "Axis Bank Privilege Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa / Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 1500,
+        "annual": 1500,
+        "waiver": "Standard fee ₹1,500 (issuer MITC); currently Nil joining and second-year annual fee as a limited-period offer on the Visa network (issuer page).",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10 EDGE REWARD points per ₹200 spent, domestic and international",
+        "summary": "Activation: 12,500 EDGE points (worth ₹2,500) on joining fee levy and first transaction. Milestone: 10,000 EDGE points (worth ₹2,000) on ₹2.5 lakh annual spend. Fuel surcharge waiver. No points on insurance, rent, fuel, education, wallets, tolls and similar.",
+        "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic lounge visits per calendar quarter",
+        "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "10,000 EDGE points (worth ₹2,000) on ₹2.5 lakh spend per card anniversary year.",
+        "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "mid",
+        "lounge",
+        "rewards"
+      ],
+      "suits": [
+        "Everyday spenders wanting 2 lounge visits a quarter",
+        "People chasing the ₹2.5L milestone",
+        "Axis loyalists below Select tier"
+      ],
+      "earn": {
+        "rates": {
+          "default": 2
+        },
+        "capNote": "No EDGE points on insurance, rent, fuel, education, wallet, toll and similar MCCs.",
+        "assumptionNote": "10 points per ₹200 = 5 per ₹100; issuer states 1 EDGE point = ₹0.20 against vouchers; we value at ₹0.40 assuming 5:2 transfer to partner miles (our assumption).",
+        "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
