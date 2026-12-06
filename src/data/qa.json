@@ -25,12 +25,13 @@
       "international lounge"
     ],
     "cardIds": [
+      "hdfc-infinia",
       "hsbc-premier",
       "axis-magnus",
-      "icici-emeralde",
+      "icici-emeralde-private-metal",
       "idfc-first-wealth"
     ],
-    "answer": "On sourced numbers: HSBC Premier gives unlimited domestic and international lounge access for the cardholder plus 8 international guest visits a year. Axis Magnus gives unlimited international visits via Priority Pass with 4 guest visits, plus unlimited domestic at select lounges. ICICI Emeralde lists unlimited international lounge visits and unlimited Mastercard/Amex lounge access. IDFC FIRST Wealth includes complimentary Indian and global lounges at zero fee."
+    "answer": "On sourced numbers: HDFC Infinia gives unlimited domestic and international lounge access for primary AND add-on cardholders. HSBC Premier gives unlimited domestic and international for the cardholder plus 8 international guest visits. Axis Magnus gives unlimited international via Priority Pass with 4 guest visits, plus unlimited domestic at select lounges. ICICI Emeralde lists unlimited international lounge visits. IDFC FIRST Wealth includes complimentary Indian and global lounges at zero fee."
   },
   {
     "q": "Which card has the lowest forex markup?",
@@ -65,7 +66,7 @@
       "sbi-cashback",
       "hdfc-regalia-gold"
     ],
-    "answer": "Amazon Pay ICICI gives 5% back on Amazon.in for Prime members, unlimited, no minimum purchase, posted as Amazon Pay balance, and it is lifetime free. Flipkart Axis gives 7.5% cashback on Myntra spends, capped at ₹4,000 per statement quarter, for a ₹500 fee that ₹3.5 lakh of annual spend waives. Cashback SBI Card is the flat-cashback option for general online spends. Regalia Gold earns 5X reward points at Myntra, Nykaa and Reliance Digital."
+    "answer": "Amazon Pay ICICI gives 5% back on Amazon.in for Prime members, unlimited, no minimum purchase, posted as Amazon Pay balance, and it is lifetime free. Cashback SBI Card gives 5% online and 1% offline, capped at ₹4,000 per statement cycle. Flipkart Axis gives 7.5% on Myntra, capped at ₹4,000 per statement quarter. Regalia Gold earns 5X points at Myntra, Nykaa and Reliance Digital."
   },
   {
     "q": "Which card is best for transferring points to airlines?",
@@ -128,8 +129,40 @@
       "validity"
     ],
     "cardIds": [
-      "hsbc-premier"
+      "hsbc-premier",
+      "sbi-cashback"
     ],
-    "answer": "HSBC Premier reward points never expire, per the issuer page. For other cards in the dataset, expiry is not on the fetched issuer pages, so it is not claimed here; the receipts rule means no source, no claim."
+    "answer": "HSBC Premier reward points never expire, per the issuer page. SBI states Cashback SBI Card cashback does not expire. For other cards in the dataset, expiry is not on the fetched issuer pages, so it is not claimed here: no source, no claim."
+  },
+  {
+    "q": "Which card is best for UPI payments?",
+    "keywords": [
+      "upi",
+      "rupay",
+      "scan",
+      "gpay",
+      "phonepe",
+      "paytm"
+    ],
+    "cardIds": [
+      "kiwi-rupay",
+      "scapia-federal"
+    ],
+    "answer": "Kiwi RuPay gives 1.5% flat cashback on everyday UPI payments, straight into the bank account, lifetime free (a ₹999 + GST membership raises it to 5%). Scapia Federal's RuPay variant earns 5% back as Scapia Coins on UPI spends of ₹500 or more."
+  },
+  {
+    "q": "Which card is best for fuel?",
+    "keywords": [
+      "fuel",
+      "petrol",
+      "diesel",
+      "indian oil",
+      "iocl",
+      "surcharge"
+    ],
+    "cardIds": [
+      "indianoil-axis"
+    ],
+    "answer": "IndianOil Axis Bank earns 20 EDGE points per ₹100 at IOCL fuel outlets (4% value back), waives the 1% fuel surcharge, and its ₹500 annual fee is nil in year one and waived from year two on ₹3.5 lakh annual spend."
   }
 ]
