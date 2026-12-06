@@ -242,7 +242,13 @@
       ],
       "bankSlug": "sbi",
       "slug": "sbi-cashback",
-      "image": null,
+      "image": {
+        "file": "/images/cards/sbi-cashback.png",
+        "alt": "Cashback SBI Card",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
       "suits": [
         "Online shoppers who want flat 5% cashback",
         "First premium-card buyers who want simple value",
@@ -303,7 +309,13 @@
       ],
       "bankSlug": "scapia",
       "slug": "scapia-federal",
-      "image": null,
+      "image": {
+        "file": "/images/cards/scapia-federal.png",
+        "alt": "Scapia Federal Bank Credit Card",
+        "credit": "Image: Scapia / Federal Bank",
+        "source": "https://www.scapia.cards/",
+        "fetched": "2026-12-07"
+      },
       "suits": [
         "Frequent travellers who want zero forex markup",
         "People who want lounge access on a no-fee card",
