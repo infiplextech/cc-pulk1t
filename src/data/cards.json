@@ -884,7 +884,13 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/sbi-simplyclick.png",
+        "alt": "SimplyCLICK SBI Card",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "amex-membership-rewards",
@@ -1023,7 +1029,13 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/sbi-prime.png",
+        "alt": "SBI Card PRIME",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "sbi-card-elite",
@@ -1073,7 +1085,13 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/sbi-elite.png",
+        "alt": "SBI Card ELITE",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "sbi-card-bpcl",
@@ -1118,7 +1136,13 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/sbi-bpcl.png",
+        "alt": "SBI Card BPCL",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hdfc-moneyback",
@@ -1151,7 +1175,13 @@
         "People who redeem points against the bill"
       ],
       "earn": null,
-      "image": null
+      "image": {
+        "file": "/images/cards/hdfc-moneyback.webp",
+        "alt": "HDFC Bank MoneyBack+ Credit Card",
+        "credit": "Image: HDFC Bank",
+        "source": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hsbc-live-plus",
@@ -1214,7 +1244,13 @@
         "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/hsbc-live-plus.jpg",
+        "alt": "HSBC Live+ Credit Card",
+        "credit": "Image: HSBC India",
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "amex-smartearn",
@@ -1431,7 +1467,13 @@
         "First-card buyers"
       ],
       "earn": null,
-      "image": null
+      "image": {
+        "file": "/images/cards/icici-coral.webp",
+        "alt": "ICICI Bank Coral Credit Card",
+        "credit": "Image: ICICI Bank",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "icici-rubyx",
@@ -1470,7 +1512,13 @@
         "Dual-network flexibility seekers"
       ],
       "earn": null,
-      "image": null
+      "image": {
+        "file": "/images/cards/icici-rubyx.webp",
+        "alt": "ICICI Bank Rubyx Credit Card",
+        "credit": "Image: ICICI Bank",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "icici-sapphiro",
@@ -1510,7 +1558,13 @@
         "Dual-network users"
       ],
       "earn": null,
-      "image": null
+      "image": {
+        "file": "/images/cards/icici-sapphiro.webp",
+        "alt": "ICICI Bank Sapphiro Credit Card",
+        "credit": "Image: ICICI Bank",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "icici-platinum-chip",
@@ -1543,7 +1597,13 @@
         "Basic rewards seekers"
       ],
       "earn": null,
-      "image": null
+      "image": {
+        "file": "/images/cards/icici-platinum-chip.webp",
+        "alt": "ICICI Bank Platinum Chip Credit Card",
+        "credit": "Image: ICICI Bank",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hsbc-travelone",
@@ -1587,7 +1647,13 @@
         "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/aw-travel-one-sevice-guide-11-12-2025.pdf",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/hsbc-travelone.jpg",
+        "alt": "HSBC TravelOne Credit Card",
+        "credit": "Image: HSBC India",
+        "source": "https://www.hsbc.co.in/credit-cards/products/travelone/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "idfc-first-select",
@@ -1686,7 +1752,13 @@
         "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/hdfc-tata-neu-infinity.webp",
+        "alt": "Tata Neu Infinity HDFC Bank Credit Card",
+        "credit": "Image: HDFC Bank",
+        "source": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "amex-platinum-travel",
@@ -2219,7 +2291,13 @@
         "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/hdfc-millennia.webp",
+        "alt": "HDFC Bank Millennia Credit Card",
+        "credit": "Image: HDFC Bank",
+        "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hsbc-visa-platinum",
@@ -2262,7 +2340,13 @@
         "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/hsbc-visa-platinum.jpg",
+        "alt": "HSBC Visa Platinum Credit Card",
+        "credit": "Image: HSBC India",
+        "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-rewards",
