@@ -2353,6 +2353,63 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "idfc-first-classic",
+      "slug": "idfc-first-classic",
+      "bankSlug": "idfc",
+      "name": "IDFC FIRST Classic Credit Card",
+      "issuer": "IDFC FIRST Bank",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Zero joining and annual fee (issuer-stated).",
+        "source": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10X points on dining, travel, international purchases and birthday spends; 3X on other eligible spends; 1X on utilities, insurance, railways and FASTag (1X = 1 point per ₹200; 1 point = ₹0.25)",
+        "summary": "Zero forex markup. Welcome benefit voucher up to ₹1,500. Complimentary railway lounge visits 4x per quarter (on ₹20,000 spend in the prior month). 25% off movie tickets up to ₹100. 100% cashback up to ₹200 on first 4 UPI transactions. No points on fuel, EMI and cash withdrawals. Redemption convenience charge ₹99 + GST.",
+        "source": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Complimentary railway lounge access 4 times per quarter (requires ₹20,000 spend in the prior month)",
+        "source": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markup": "Zero forex markup (issuer-stated)",
+        "source": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "zero-forex",
+        "railway",
+        "entry"
+      ],
+      "suits": [
+        "First-card users wanting zero fee plus zero forex",
+        "Railway travellers",
+        "Dining and travel spenders at 10X"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.375,
+          "food": 1.25,
+          "travel": 1.25,
+          "intl": 1.25,
+          "bills": 0.125
+        },
+        "capNote": "No points on fuel, EMI and cash withdrawals. Redemption carries a ₹99 + GST convenience charge.",
+        "assumptionNote": "1X = 1 point per ₹200; 1 point = ₹0.25 (issuer-stated). 10X on dining, travel, international and birthday; 1X on utilities, insurance, railways and FASTag.",
+        "source": "https://www.idfcfirst.bank.in/credit-card/classic",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
