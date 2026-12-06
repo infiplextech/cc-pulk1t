@@ -2163,6 +2163,63 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "hdfc-millennia",
+      "slug": "hdfc-millennia",
+      "bankSlug": "hdfc",
+      "name": "HDFC Bank Millennia Credit Card",
+      "issuer": "HDFC Bank",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "mid",
+      "fee": {
+        "joining": 1000,
+        "annual": 1000,
+        "waiver": "Renewal fee waived on ₹1,00,000 annual spend (issuer-stated).",
+        "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5% cashback (as CashPoints) on Amazon, Flipkart, Myntra, Swiggy, Zomato and more; 1% on other spends",
+        "summary": "1 CashPoint = ₹1 (issuer KFS). ₹1,000 gift voucher per calendar quarter on ₹1 lakh spend. Cashback redemption capped at 3,000 CashPoints per calendar month.",
+        "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Domestic lounge access on ₹1,00,000 spend in each calendar quarter",
+        "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹1 lakh per calendar quarter: ₹1,000 gift voucher and lounge access.",
+        "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "online",
+        "shopping"
+      ],
+      "suits": [
+        "Online shoppers (Amazon, Flipkart, Myntra)",
+        "Food delivery regulars (Swiggy, Zomato at 5%)",
+        "Quarterly milestone chasers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "amazon": 5,
+          "flipkart": 5,
+          "myntra": 5,
+          "food": 5,
+          "online": 5
+        },
+        "capNote": "Cashback redemption capped at 3,000 CashPoints per calendar month; 5% merchant list per issuer page.",
+        "assumptionNote": "1 CashPoint = ₹1 on statement redemption (issuer KFS).",
+        "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
