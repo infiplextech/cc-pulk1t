@@ -2263,6 +2263,47 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "axis-rewards",
+      "slug": "axis-rewards",
+      "bankSlug": "axis",
+      "name": "Axis Bank REWARDS Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa / Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 1000,
+        "annual": 1000,
+        "waiver": "Joining fee ₹1,000; standard annual fee ₹1,000 from second year (issuer-stated).",
+        "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "2 EDGE REWARD points per ₹125 spent; 10X (20 points per ₹125) on apparel and departmental stores",
+        "summary": "Welcome 5,000 EDGE points on ₹1,000 cumulative net spends within 30 days of issuance. Membership benefits up to ₹1,000 every anniversary year. Milestone benefits on monthly spends.",
+        "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "rewards",
+        "shopping",
+        "apparel"
+      ],
+      "suits": [
+        "Apparel and department-store shoppers (10X)",
+        "Axis EDGE points collectors",
+        "Mid-fee rewards seekers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.64
+        },
+        "assumptionNote": "2 points per ₹125 = 1.6 per ₹100; 10X (16%) on apparel and departmental store MCCs, not mapped to our spend categories. 1 EDGE point valued at ₹0.40 (our assumption; issuer voucher value ₹0.20).",
+        "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
