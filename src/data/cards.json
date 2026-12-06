@@ -2304,6 +2304,55 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "fibe-axis",
+      "slug": "fibe-axis",
+      "bankSlug": "axis",
+      "name": "Fibe Axis Bank Credit Card",
+      "issuer": "Axis Bank",
+      "network": "RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: zero joining and annual fee (issuer-stated).",
+        "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3% cashback on food delivery, entertainment and local commute; 1% cashback on all other spends",
+        "summary": "UPI-enabled RuPay card. 4 complimentary domestic lounge visits. 1% fuel surcharge waiver. Wednesday Delight offers.",
+        "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "4 complimentary domestic lounge visits (issuer-stated)",
+        "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "cashback",
+        "upi",
+        "food"
+      ],
+      "suits": [
+        "Food delivery and commute spenders (3%)",
+        "UPI-on-credit users",
+        "Fee-averse lounge beginners"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "food": 3,
+          "upi": 1
+        },
+        "assumptionNote": "Cashback is rupee-denominated (issuer-stated: 3% on food delivery, entertainment and local commute; 1% on all other spends).",
+        "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
