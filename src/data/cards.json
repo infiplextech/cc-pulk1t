@@ -1970,6 +1970,51 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards.page",
         "fetched": "2026-12-07"
       }
+    },
+    {
+      "id": "kotak-white",
+      "slug": "kotak-white",
+      "bankSlug": "kotak",
+      "name": "Kotak White Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa",
+      "tier": "premium",
+      "fee": {
+        "joining": 3000,
+        "annual": 3000,
+        "waiver": "Annual fee waived on ₹50,000 annual retail spends (issuer-stated).",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "Up to 8 reward points per ₹150 spent across categories",
+        "summary": "1 point = ₹1 on the rewards catalogue, ₹0.70 as cashback. Milestone per 6 months: 4 PVR tickets or 10,000 points on ₹1,25,000 spend. Reward value capped at ₹27,000 per year.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "8 complimentary visits per year at select airport lounges in India (2 per quarter)",
+        "international": "4 complimentary visits annually via Priority Pass",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "Every 6 months: 4 PVR tickets or 10,000 points on ₹1.25 lakh spend.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "milestone"
+      ],
+      "suits": [
+        "Lounge users (8 domestic + 4 international visits)",
+        "Milestone chasers (PVR tickets or 10k points)",
+        "Easy waiver at ₹50,000"
+      ],
+      "earn": null,
+      "image": null
     }
   ]
 }

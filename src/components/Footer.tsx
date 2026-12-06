@@ -12,7 +12,7 @@ export default function Footer() {
         </div>
         <div className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", textAlign: "right" }}>
           <p>built by <a href="https://pulk1t.xyz" target="_blank" rel="noreferrer" style={{ color: "var(--paper-dim)" }}>pulkit</a> · every fact with a receipt</p>
-          <p style={{ marginTop: 4 }}>release v0.2.9 · 7 december 2026</p>
+          <p style={{ marginTop: 4 }}>release v0.3.0 · 7 december 2026</p>
         </div>
       </div>
     </footer>
