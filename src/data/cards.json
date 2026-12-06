@@ -955,6 +955,151 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "sbi-card-prime",
+      "slug": "sbi-card-prime",
+      "bankSlug": "sbi",
+      "name": "SBI Card PRIME",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 2999,
+        "annual": 2999,
+        "waiver": "Renewal fee waived on annual spends of ₹3 lakh.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on dining, departmental stores, movies and grocery; 2 RP per ₹100 on other retail spends except fuel (4 RP = ₹1)",
+        "summary": "Welcome e-gift voucher worth ₹3,000. 20 RP per ₹100 on utility standing instructions (then 2 RP/₹100 after 3,000 points). Milestones: ₹1,000 Pizza Hut e-voucher per quarter on ₹50,000; ₹7,000 Yatra/Pantaloons voucher on ₹5 lakh annual.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "8 complimentary domestic lounge visits per calendar year (max 2 per quarter)",
+        "international": "4 complimentary international Priority Pass visits per calendar year (max 2 per quarter)",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "rewards",
+        "dining",
+        "lounge"
+      ],
+      "suits": [
+        "Dining and grocery heavy spenders",
+        "People who clear ₹3 lakh a year for the fee waiver",
+        "Domestic lounge users (8 visits/year)"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "food": 2.5,
+          "groceries": 2.5
+        },
+        "capNote": "10 RP/₹100 on dining, departmental stores, movies and grocery; birthday 20 RP/₹100 capped 2,000 RP/year.",
+        "assumptionNote": "4 RP = ₹1 (issuer-stated): 10 RP/₹100 = 2.5%, 2 RP/₹100 = 0.5%.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "sbi-card-elite",
+      "slug": "sbi-card-elite",
+      "bankSlug": "sbi",
+      "name": "SBI Card ELITE",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard",
+      "tier": "premium",
+      "fee": {
+        "joining": 4999,
+        "annual": 4999,
+        "waiver": "Annual fee reversed on spends of ₹10 lakh.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5X reward points on dining, departmental stores and grocery; 2 RP per ₹100 on all other spends except fuel (4 RP = ₹1)",
+        "summary": "Welcome e-gift voucher ₹5,000. Free movie tickets worth ₹6,000/year. Up to 50,000 bonus RP (₹12,500) on annual milestone spends of ₹3-8 lakh.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic lounge visits every quarter",
+        "international": "6 complimentary international Priority Pass visits per calendar year (max 2 per quarter)",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "movies",
+        "lounge"
+      ],
+      "suits": [
+        "High spenders targeting the ₹3-8 lakh milestone bonuses",
+        "Moviegoers (₹6,000/year in tickets)",
+        "International travellers wanting Priority Pass"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "food": 1.25,
+          "groceries": 1.25
+        },
+        "capNote": "Bonus milestone points (up to 50,000/year) not included in the base rate.",
+        "assumptionNote": "5X = 5 RP/₹100 = 1.25%; 2 RP/₹100 = 0.5%, at issuer-stated 4 RP = ₹1.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "sbi-card-bpcl",
+      "slug": "sbi-card-bpcl",
+      "bankSlug": "sbi",
+      "name": "BPCL SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Annual fee reversed on ₹1 lakh annual spends (revised from ₹50,000 w.e.f. 1 May 2026).",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "13X reward points on BPCL fuel (4.25% value back incl. 1% surcharge waiver, max 1,300 RP/cycle); 5 RP per ₹100 on dining, grocery, departmental stores and movies; 1 RP per ₹100 on other retail (4 RP = ₹1)",
+        "summary": "2,000 bonus points (₹500) on joining fee payment. Instant redemption at BPCL pumps. 1% fuel surcharge waiver up to ₹100/cycle.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "fuel",
+        "rewards",
+        "entry"
+      ],
+      "suits": [
+        "BPCL fuel regulars (4.25% value back)",
+        "Drivers wanting a ₹1L-spend fee waiver",
+        "People who redeem points instantly at the pump"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.25,
+          "fuel": 4.25,
+          "food": 1.25,
+          "groceries": 1.25
+        },
+        "capNote": "BPCL fuel earn capped at 1,300 RP/billing cycle; 5 RP/₹100 categories capped 5,000 RP/month. 4.25% includes the 1% surcharge waiver on BPCL transactions up to ₹4,000.",
+        "assumptionNote": "13X = 13 RP/₹100 = 3.25% + 1% surcharge waiver (issuer-stated 4.25% value back); 5 RP/₹100 = 1.25%; 1 RP/₹100 = 0.25% at 4 RP = ₹1.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }

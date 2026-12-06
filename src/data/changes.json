@@ -30,6 +30,13 @@
       "change": "Renewal fee structure revised for newly sourced cards: ₹12,500 with waiver on ₹10 lakh annual spend (older cards ₹10,000, ₹8 lakh waiver).",
       "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
       "type": "fee"
+    },
+    {
+      "date": "2026-05-01",
+      "card": "BPCL SBI Card",
+      "change": "Annual fee reversal threshold revised to ₹1 lakh annual spends, from ₹50,000.",
+      "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
+      "type": "devaluation"
     }
   ]
 }
