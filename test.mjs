@@ -24,6 +24,7 @@ for (const c of data.cards) {
   if (!c.bankSlug || !/^[a-z]+$/.test(c.bankSlug)) failures.push(`${c.id}: bad bankSlug`);
   if (!c.slug) failures.push(`${c.id}: missing slug`);
   if (!Array.isArray(c.suits) || c.suits.length < 2) failures.push(`${c.id}: needs >=2 suits`);
+  if (c.forex && typeof c.forex.markupPct !== "number") failures.push(`${c.id}.forex: markupPct must be a number`);
   if (c.image) {
     if (typeof c.image.file !== "string" || !c.image.file.startsWith("/images/cards/")) failures.push(`${c.id}.image: bad file path`);
     if (typeof c.image.source !== "string" || !c.image.source.startsWith("https://")) failures.push(`${c.id}.image: missing https source`);

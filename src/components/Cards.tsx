@@ -22,7 +22,7 @@ export default function Cards({ go }: { go: (r: string, p?: string) => void }) {
                     <td><a href={`/cards/${c.bankSlug}/${c.slug}`} onClick={(e) => e.preventDefault()} style={{ color: "var(--ink)", fontWeight: 600 }}>{c.name}</a></td>
                     <td className="num">{feeLabel(c)}</td>
                     <td className="num">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
-                    <td className="num">{c.forex ? `${c.forex.markupPct}%` : "—"}</td>
+                    <td className="num">{typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—"}</td>
                   </tr>
                 ))}
               </tbody>

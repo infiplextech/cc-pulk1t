@@ -87,7 +87,7 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
               <strong>{feeLabel(c)}</strong>
               {c.fee?.waiver && <div className="note" style={{ marginTop: 4 }}>Waiver: {c.fee.waiver}</div>}
             </KV>
-            {c.forex && <KV k="Forex markup" source={c.forex}>{c.forex.markupPct}%</KV>}
+            {c.forex && typeof c.forex.markupPct === "number" && <KV k="Forex markup" source={c.forex}>{c.forex.markupPct}%</KV>}
           </dl>
         </section>
       </Reveal>

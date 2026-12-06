@@ -41,7 +41,7 @@ export default function Home({ go }: { go: (r: string, p?: string) => void }) {
                       <td>{c.issuer}</td>
                       <td className="num">{feeLabel(c)}</td>
                       <td className="num">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
-                      <td className="num">{c.forex ? `${c.forex.markupPct}%` : "—"}</td>
+                      <td className="num">{typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—"}</td>
                       <td>{c.lounge?.domestic ? "Yes" : "—"}</td>
                     </tr>
                   ))}

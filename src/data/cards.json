@@ -1714,7 +1714,8 @@
       "forex": {
         "markup": "Zero forex markup (issuer-stated)",
         "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-07",
+        "markupPct": 0
       },
       "tags": [
         "lifetime-free",
@@ -2533,7 +2534,8 @@
       "forex": {
         "markup": "Zero forex markup (issuer-stated)",
         "source": "https://www.idfcfirst.bank.in/credit-card/classic",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-07",
+        "markupPct": 0
       },
       "tags": [
         "lifetime-free",

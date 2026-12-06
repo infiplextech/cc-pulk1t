@@ -19,7 +19,7 @@ function cell(c: (typeof cards)[number], col: string): string {
       const d = c.lounge.domestic ?? "";
       return d.length > 44 ? d.slice(0, 44) + "…" : d || "Yes";
     }
-    case "forex": return c.forex ? `${c.forex.markupPct}%` : "—";
+    case "forex": return typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—";
     default: return "—";
   }
 }
