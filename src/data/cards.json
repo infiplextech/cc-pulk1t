@@ -1100,6 +1100,147 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "hdfc-moneyback",
+      "slug": "hdfc-moneyback",
+      "bankSlug": "hdfc",
+      "name": "HDFC Bank MoneyBack Credit Card",
+      "issuer": "HDFC Bank",
+      "network": "Visa / Mastercard",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Renewal fee waived on ₹50,000 annual spend (per issuer fee table).",
+        "source": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card/fees-and-charges",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹150; 2X on online spends (additional 1X capped at 500 extra points per cycle)",
+        "summary": "Entry rewards card. Points redeemable against the statement balance (min 2,500 RP). 1% fuel surcharge waiver on ₹400-₹5,000 transactions, max ₹250/cycle. Per-point rupee value is not stated on the issuer page, so no rupee return figure is shown.",
+        "source": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "rewards"
+      ],
+      "suits": [
+        "HDFC banking customers wanting a first card",
+        "Online spenders who want the 2X boost",
+        "People who redeem points against the bill"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "hsbc-live-plus",
+      "slug": "hsbc-live-plus",
+      "bankSlug": "hsbc",
+      "name": "HSBC Live+ Credit Card",
+      "issuer": "HSBC India",
+      "network": "Visa",
+      "tier": "mid",
+      "fee": {
+        "joining": 999,
+        "annual": 999,
+        "waiver": "Annual fee waived on spends above ₹200,000 per year.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10% cashback on dining, food delivery, grocery, shopping and utility spends, capped at ₹1,200 a month; 1.5% unlimited cashback on other eligible spends",
+        "summary": "Cashback card with 10% on everyday categories (₹1,200/month cap), 1.5% elsewhere. 2 domestic + 1 international lounge visits a year, 1GB global eSIM, 20% off eSIM top-ups.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 1.99,
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic lounge visits per year",
+        "international": "1 complimentary international lounge visit per year",
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "dining",
+        "groceries"
+      ],
+      "suits": [
+        "Dining, grocery and food-delivery spenders under the ₹1,200/month cap",
+        "People who clear ₹2 lakh a year for the fee waiver",
+        "Occasional international travellers (1.99% forex)"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.5,
+          "food": 10,
+          "groceries": 10,
+          "bills": 10,
+          "online": 10
+        },
+        "caps": {
+          "food": 1200,
+          "groceries": 1200,
+          "bills": 1200,
+          "online": 1200
+        },
+        "capNote": "10% categories share a ₹1,200/month cashback cap.",
+        "assumptionNote": "Cashback at face value, issuer-stated rates.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "amex-smartearn",
+      "slug": "amex-smartearn",
+      "bankSlug": "amex",
+      "name": "American Express SmartEarn Credit Card",
+      "issuer": "American Express",
+      "network": "American Express",
+      "tier": "entry",
+      "fee": {
+        "joining": 495,
+        "annual": 495,
+        "waiver": "₹495 first year; ₹495 from second year (Schedule of Fees, 15 Nov 2026).",
+        "source": "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 Membership Rewards point per ₹50; 10X on Zomato, Ajio, Nykaa, BookMyShow, Uber and more (capped 500 bonus points/month); 5X on Amazon",
+        "summary": "Entry Amex: 10X MR points on popular apps (500 bonus-point monthly cap), 5X on Amazon, welcome gift of 10,000 MR points.",
+        "source": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "rewards",
+        "entry",
+        "apps"
+      ],
+      "suits": [
+        "Zomato, Uber, BookMyShow regulars",
+        "First-time Amex holders at a low fee",
+        "People chasing the 10,000-point welcome gift"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.8,
+          "amazon": 4,
+          "food": 8,
+          "online": 8
+        },
+        "capNote": "10X category bonus capped at 500 points/month; 5X on Amazon.",
+        "assumptionNote": "1 RP per ₹50 = 2 RP/₹100; 1 RP valued at ₹0.40 via Amex vouchers (our assumption): 10X = 8%, 5X = 4%.",
+        "source": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
