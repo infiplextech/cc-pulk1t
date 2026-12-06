@@ -760,6 +760,201 @@
         "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
         "fetched": "2026-12-07"
       }
+    },
+    {
+      "id": "axis-ace",
+      "slug": "axis-ace",
+      "bankSlug": "axis",
+      "name": "Axis Bank ACE Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "mid",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Joining fee waived on ₹10,000 spend within 45 days of card set-up; annual fee waived on ₹2,00,000 spend in the preceding card anniversary year.",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5% cashback on utility bill payments and recharges via Google Pay; 4% on Swiggy, Zomato and Ola; 1.5% on other spends",
+        "summary": "Cashback card: 5% on bills via Google Pay, 4% on food delivery and rides, 1.5% elsewhere. Up to 15% off at dining restaurants. 1% fuel surcharge waiver.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 3.5,
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "4 complimentary airport lounge visits (issuer-stated)",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "cashback",
+        "bills",
+        "food"
+      ],
+      "suits": [
+        "People who pay utility bills through Google Pay",
+        "Food delivery and ride-hailing regulars",
+        "Cashback seekers who want one flat card"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.5,
+          "bills": 5,
+          "food": 4
+        },
+        "capNote": "5% applies to bill payments and recharges via Google Pay; 4% on Swiggy, Zomato, Ola.",
+        "assumptionNote": "Cashback at face value, issuer-stated rates.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "sbi-card-simplyclick",
+      "slug": "sbi-card-simplyclick",
+      "bankSlug": "sbi",
+      "name": "SimplyCLICK SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard",
+      "tier": "entry",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Renewal fee reversed on annual spends of ₹1,00,000 or more.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10X reward points on online spends with exclusive partners; 5X on all other online spends; 1 RP per ₹100 on other spends (4 RP = ₹1)",
+        "summary": "Online shopping card: 10X RP with partners incl. Amazon, BookMyShow, Cleartrip, Myntra, Netmeds, Swiggy, Yatra, Gyftr, Tata CLiQ. ₹2,000 e-vouchers at ₹1L and ₹2L annual online spends. 1% fuel surcharge waiver.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹2,000 Cleartrip/Yatra e-vouchers each at ₹1 lakh and ₹2 lakh annual online spends.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "online-shopping",
+        "rewards",
+        "entry"
+      ],
+      "suits": [
+        "Online shoppers loyal to Amazon, Myntra, Swiggy and partners",
+        "First-card buyers wanting a low fee with a clear ₹1L waiver",
+        "People who redeem points as vouchers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.25,
+          "amazon": 2.5,
+          "flipkart": 2.5,
+          "myntra": 2.5,
+          "food": 2.5,
+          "online": 1.25
+        },
+        "capNote": "10X applies to issuer-listed partners only; 5X on other online spends.",
+        "assumptionNote": "10X = 10 RP/₹100 at issuer-stated 4 RP = ₹1 (2.5%); 5X = 1.25%; base 1 RP/₹100 = 0.25%.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "amex-membership-rewards",
+      "slug": "amex-membership-rewards",
+      "bankSlug": "amex",
+      "name": "American Express Membership Rewards Credit Card",
+      "issuer": "American Express",
+      "network": "American Express",
+      "tier": "mid",
+      "fee": {
+        "joining": 1000,
+        "annual": 4500,
+        "waiver": "First-year fee ₹1,000; ₹4,500 from second year (Schedule of Fees, 15 Nov 2026).",
+        "source": "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 Membership Rewards point per ₹50 (except fuel, insurance and utility spends)",
+        "summary": "1,000 bonus points on 6 transactions of ₹1,000+ each calendar month; another 1,000 points on ₹20,000 monthly spend (enrollment-based). Welcome bonus up to 10,000 points.",
+        "source": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "rewards",
+        "monthly-bonus"
+      ],
+      "suits": [
+        "Disciplined spenders who hit the 6x₹1,000 monthly transaction target",
+        "People who want Amex service at a modest fee",
+        "Voucher redeemers via the Gold Collection"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.8
+        },
+        "capNote": "Excludes fuel, insurance and utility spends. Bonus points (up to 2,000/month) not included in the base rate.",
+        "assumptionNote": "1 RP per ₹50 = 2 RP/₹100; 1 RP valued at ₹0.40 redeemed via Amex Gold Collection vouchers (our assumption).",
+        "source": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "idfc-first-millennia",
+      "slug": "idfc-first-millennia",
+      "bankSlug": "idfc",
+      "name": "IDFC FIRST Millennia Credit Card",
+      "issuer": "IDFC FIRST Bank",
+      "network": "Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: zero joining and annual fee (issuer-stated).",
+        "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3X reward points on essential spends; 10X on online spends above ₹20,000 per statement cycle",
+        "summary": "Lifetime-free card with 10X online rewards above ₹20,000/statement, 3X UPI rewards, never-expiring points, 25% movie discounts, fuel surcharge waiver.",
+        "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic lounge visits per quarter, on spending ₹20,000 in a calendar month",
+        "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "rewards",
+        "lounge"
+      ],
+      "suits": [
+        "Fee-averse users who still want rewards and some lounge access",
+        "Online shoppers crossing ₹20,000 a month",
+        "UPI-heavy spenders (3X UPI rewards)"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.375,
+          "online": 1.25
+        },
+        "capNote": "10X online rate applies only on spends above ₹20,000 per statement cycle.",
+        "assumptionNote": "3X base (1X = 1 RP/₹200) at issuer-stated 1 RP = ₹0.25; 10X = 1.25%.",
+        "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
