@@ -2410,6 +2410,40 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "indigo-axis",
+      "slug": "indigo-axis",
+      "bankSlug": "axis",
+      "name": "IndiGo Axis Bank Credit Card",
+      "issuer": "Axis Bank",
+      "network": "RuPay / Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 799,
+        "annual": 799,
+        "waiver": "Joining and annual fee ₹799 (issuer MITC).",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "IndiGo co-brand earning IndiGo BluChips. Welcome on joining fee payment: 2 vouchers of 1,200 IndiGo BluChips plus a 6E Eats voucher (issuer T&C).",
+        "rate": "Earns IndiGo BluChips on spends (per issuer programme)",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-indigo-axis-bank-credit-card.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "co-branded",
+        "airline",
+        "indigo"
+      ],
+      "suits": [
+        "IndiGo frequent flyers",
+        "BluChips collectors",
+        "Budget airline loyalists"
+      ],
+      "earn": null,
+      "image": null
     }
   ]
 }
