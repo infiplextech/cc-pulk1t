@@ -43,7 +43,21 @@
         "summary": "12,500 reward points on fee realisation and activation; Club Marriott membership (first year).",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card",
         "fetched": "2026-12-07"
-      }
+      },
+      "bankSlug": "hdfc",
+      "slug": "hdfc-infinia",
+      "image": {
+        "file": "/images/cards/hdfc-infinia.png",
+        "alt": "HDFC Bank Infinia credit card face",
+        "credit": "HDFC Bank",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "High spenders who put everything on card",
+        "Frequent travellers using lounges and SmartBuy",
+        "Invite-only tier; needs strong HDFC relationship"
+      ]
     },
     {
       "id": "icici-emeralde-private-metal",
@@ -71,6 +85,20 @@
         "premium",
         "lounge",
         "golf"
+      ],
+      "bankSlug": "icici",
+      "slug": "icici-emeralde-private-metal",
+      "image": {
+        "file": "/images/cards/icici-emeralde-private-metal.webp",
+        "alt": "ICICI Bank Emeralde Private Metal credit card face",
+        "credit": "ICICI Bank",
+        "source": "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "ICICI private-banking customers",
+        "Travel and lifestyle spenders wanting golf, dining, lounges",
+        "People who value concierge and premium metal card"
       ]
     },
     {
@@ -87,6 +115,20 @@
       "tags": [
         "travel",
         "points-transfer"
+      ],
+      "bankSlug": "axis",
+      "slug": "axis-atlas",
+      "image": {
+        "file": "/images/cards/axis-atlas.webp",
+        "alt": "Axis Bank Atlas credit card face",
+        "credit": "Axis Bank",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Travellers who want transferable air miles",
+        "People who split spend across many airlines and hotels",
+        "Fee-waiver chasers who hit the annual spend milestones"
       ]
     },
     {
@@ -130,6 +172,20 @@
         "premium",
         "lounge",
         "forex"
+      ],
+      "bankSlug": "hsbc",
+      "slug": "hsbc-premier",
+      "image": {
+        "file": "/images/cards/hsbc-premier.jpg",
+        "alt": "HSBC Premier credit card face",
+        "credit": "HSBC India",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "HSBC Premier banking customers",
+        "Travellers wanting low forex and lounge access",
+        "People who want a fee-free premium card via Premier relationship"
       ]
     },
     {
@@ -147,6 +203,14 @@
       "tags": [
         "cashback",
         "online-shopping"
+      ],
+      "bankSlug": "sbi",
+      "slug": "sbi-cashback",
+      "image": null,
+      "suits": [
+        "Online shoppers who want flat 5% cashback",
+        "First premium-card buyers who want simple value",
+        "People who do not want to track categories"
       ]
     },
     {
@@ -183,6 +247,14 @@
         "travel",
         "forex",
         "lounge"
+      ],
+      "bankSlug": "scapia",
+      "slug": "scapia-federal",
+      "image": null,
+      "suits": [
+        "Frequent travellers who want zero forex markup",
+        "People who want lounge access on a no-fee card",
+        "App-first users comfortable with a fintech issuer"
       ]
     },
     {
@@ -213,6 +285,20 @@
         "lifetime-free",
         "cashback",
         "upi"
+      ],
+      "bankSlug": "kiwi",
+      "slug": "kiwi-rupay",
+      "image": {
+        "file": "/images/cards/kiwi-rupay.png",
+        "alt": "Kiwi RuPay credit card face",
+        "credit": "Kiwi",
+        "source": "https://gokiwi.in/",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "UPI-heavy spenders who want credit rewards on UPI",
+        "RuPay users wanting a virtual-first card",
+        "People who want a lifetime-free card"
       ]
     },
     {
@@ -243,6 +329,20 @@
         "cashback",
         "lifetime-free",
         "online-shopping"
+      ],
+      "bankSlug": "icici",
+      "slug": "amazon-pay-icici",
+      "image": {
+        "file": "/images/cards/amazon-pay-icici.webp",
+        "alt": "Amazon Pay ICICI Bank credit card face",
+        "credit": "ICICI Bank",
+        "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Amazon Prime members who shop on Amazon heavily",
+        "People wanting a lifetime-free cashback card",
+        "Simple flat-rate seekers (5% Prime, 3% non-Prime)"
       ]
     },
     {
@@ -261,6 +361,20 @@
         "cashback",
         "food",
         "online-shopping"
+      ],
+      "bankSlug": "hdfc",
+      "slug": "swiggy-hdfc",
+      "image": {
+        "file": "/images/cards/swiggy-hdfc.png",
+        "alt": "Swiggy HDFC Bank credit card face",
+        "credit": "HDFC Bank",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Heavy Swiggy and Swiggy Instamart users",
+        "Online shoppers wanting 5% on partnered apps",
+        "People who already bank with HDFC"
       ]
     },
     {
@@ -285,6 +399,20 @@
       "tags": [
         "fuel",
         "cashback"
+      ],
+      "bankSlug": "axis",
+      "slug": "indianoil-axis",
+      "image": {
+        "file": "/images/cards/indianoil-axis.jpg",
+        "alt": "IndianOil Axis Bank credit card face",
+        "credit": "Axis Bank",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "High fuel spenders, especially at IndianOil pumps",
+        "Drivers wanting fuel surcharge waiver plus rewards",
+        "RuPay UPI users"
       ]
     },
     {
@@ -316,6 +444,20 @@
         "premium",
         "lounge",
         "points-transfer"
+      ],
+      "bankSlug": "axis",
+      "slug": "axis-magnus",
+      "image": {
+        "file": "/images/cards/axis-magnus.webp",
+        "alt": "Axis Bank Magnus credit card face",
+        "credit": "Axis Bank",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Premium travellers wanting strong transfer partners",
+        "Big spenders who value milestone benefits",
+        "Axis loyalists wanting flagship rewards"
       ]
     },
     {
@@ -351,7 +493,21 @@
         "markupPct": 2,
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card/fees-and-charges",
         "fetched": "2026-12-07"
-      }
+      },
+      "bankSlug": "hdfc",
+      "slug": "hdfc-regalia-gold",
+      "image": {
+        "file": "/images/cards/hdfc-regalia-gold.png",
+        "alt": "HDFC Bank Regalia Gold credit card face",
+        "credit": "HDFC Bank",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Travellers wanting lounge access at a mid fee",
+        "People wanting strong dining and travel rewards",
+        "HDFC customers upgrading from entry cards"
+      ]
     },
     {
       "id": "idfc-first-wealth",
@@ -388,6 +544,20 @@
         "travel",
         "forex",
         "lounge"
+      ],
+      "bankSlug": "idfc",
+      "slug": "idfc-first-wealth",
+      "image": {
+        "file": "/images/cards/idfc-first-wealth.webp",
+        "alt": "IDFC FIRST Bank Wealth credit card face",
+        "credit": "IDFC FIRST Bank",
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "IDFC FIRST customers wanting a free premium card",
+        "Travellers wanting low forex markup",
+        "People who want lounge and golf without a fee"
       ]
     },
     {
@@ -422,6 +592,20 @@
       "tags": [
         "cashback",
         "online-shopping"
+      ],
+      "bankSlug": "axis",
+      "slug": "flipkart-axis",
+      "image": {
+        "file": "/images/cards/flipkart-axis.jpg",
+        "alt": "Flipkart Axis Bank credit card face",
+        "credit": "Axis Bank",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/flipkart-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "suits": [
+        "Flipkart and Myntra shoppers",
+        "People wanting cashback on a low fee",
+        "Axis entry-card seekers"
       ]
     }
   ]
