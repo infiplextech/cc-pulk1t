@@ -31,6 +31,10 @@
     "Scapia Coin": {
       "paise": 20,
       "basis": "issuer-stated: 5 coins = ₹1"
+    },
+    "Tata NeuCoin": {
+      "paise": 100,
+      "basis": "issuer-stated: 1 NeuCoin = ₹1 on Tata Neu"
     }
   }
 }

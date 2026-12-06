@@ -1532,6 +1532,195 @@
       ],
       "earn": null,
       "image": null
+    },
+    {
+      "id": "hsbc-travelone",
+      "slug": "hsbc-travelone",
+      "bankSlug": "hsbc",
+      "name": "HSBC TravelOne Credit Card",
+      "issuer": "HSBC India",
+      "network": "Visa / Mastercard",
+      "tier": "premium",
+      "fee": {
+        "joining": 4999,
+        "annual": 4999,
+        "waiver": "Annual fee waived on ₹8,00,000 annual spend (issuer KFS).",
+        "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹100; 2X (4 points) on airlines, travel agencies and foreign-currency spend",
+        "summary": "Points transfer 1:1 to leading airline, hotel and travel partners. Bonus-point categories capped at 50,000 points per calendar month. No points on utilities, fuel, jewellery, tax, money transfer and similar categories.",
+        "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/aw-travel-one-sevice-guide-11-12-2025.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "miles",
+        "premium"
+      ],
+      "suits": [
+        "Frequent flyers who want flexible airline transfers",
+        "International spenders",
+        "Travellers clearing ₹8 lakh for the waiver"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.8,
+          "travel": 3.6,
+          "intl": 3.6
+        },
+        "capNote": "2X categories capped at 50,000 bonus points per calendar month; excluded MCCs (utilities, fuel, tax, money transfer) earn nothing.",
+        "assumptionNote": "2 RP per ₹100 (4 on travel/forex); 1 RP valued at ₹0.90 assuming 1:1 transfer to airmiles (our assumption).",
+        "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/aw-travel-one-sevice-guide-11-12-2025.pdf",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "idfc-first-select",
+      "slug": "idfc-first-select",
+      "bankSlug": "idfc",
+      "name": "IDFC FIRST Select Credit Card",
+      "issuer": "IDFC FIRST Bank",
+      "network": "Visa / Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime-free: joining and annual fee Nil (issuer MITC).",
+        "source": "https://www.idfcfirst.bank.in/MITC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "3X reward points on eligible spends; 10X on dining, travel and birthday spends (1X = 1 point per ₹200; 1 point = ₹0.25)",
+        "summary": "Lifetime-free with welcome benefit worth ₹1,500, zero forex markup, 1 domestic airport lounge visit per quarter and 4 railway lounge visits per quarter.",
+        "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "1 domestic airport lounge visit per quarter; 4 railway lounge visits per quarter",
+        "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markup": "Zero forex markup (issuer-stated)",
+        "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "zero-forex",
+        "lounge"
+      ],
+      "suits": [
+        "International spenders wanting zero forex on a free card",
+        "Railway travellers (16 lounge visits/year)",
+        "Fee-averse upgraders"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.375,
+          "travel": 1.25,
+          "food": 1.25
+        },
+        "assumptionNote": "3X base / 10X on dining, travel and birthdays, where 1X = 1 point per ₹200 and 1 point = ₹0.25 (issuer-stated).",
+        "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "hdfc-tata-neu-infinity",
+      "slug": "hdfc-tata-neu-infinity",
+      "bankSlug": "hdfc",
+      "name": "Tata Neu Infinity HDFC Bank Credit Card",
+      "issuer": "HDFC Bank",
+      "network": "RuPay / Visa",
+      "tier": "mid",
+      "fee": {
+        "joining": 1499,
+        "annual": 1499,
+        "waiver": "Joining and annual fee ₹1,499 + taxes (issuer KFS).",
+        "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5% back as NeuCoins on non-EMI retail spends at partner Tata brands; 1.5% on other brands, merchant EMI and UPI (RuPay)",
+        "summary": "NeuCoins (1 NeuCoin = ₹1 on Tata Neu). UPI earns 1.5% capped at 500 NeuCoins per calendar month. Partner Tata brands include BigBasket, Croma, Tata 1mg, Air India Express and Taj.",
+        "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "co-branded",
+        "tata",
+        "upi",
+        "groceries"
+      ],
+      "suits": [
+        "Tata ecosystem shoppers (BigBasket, Croma, 1mg)",
+        "UPI-on-credit users",
+        "Grocery-heavy households"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.5,
+          "upi": 1.5,
+          "groceries": 5,
+          "online": 5
+        },
+        "capNote": "UPI NeuCoins capped at 500 per calendar month. 5% applies only at partner Tata brands.",
+        "assumptionNote": "1 NeuCoin = ₹1 on Tata Neu (issuer-stated); 5% tier assumed for grocery/online spends routed through partner Tata brands.",
+        "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "amex-platinum-travel",
+      "slug": "amex-platinum-travel",
+      "bankSlug": "amex",
+      "name": "American Express Platinum Travel Credit Card",
+      "issuer": "American Express India",
+      "network": "American Express",
+      "tier": "premium",
+      "fee": {
+        "joining": 5000,
+        "annual": 5000,
+        "waiver": "First-year fee ₹5,000 + taxes; ₹5,000 from second year (issuer card listing).",
+        "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 Membership Rewards point per ₹50 spent",
+        "summary": "Welcome gift 10,000 MR points on ₹15,000 spend in 90 days. Milestones: 10,000 MR points on ₹4 lakh annual spend; Taj Experiences e-gift card worth ₹20,000 on ₹7 lakh. Complimentary Priority Pass membership (US$99 fee waived).",
+        "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹4 lakh/year: 10,000 MR points. ₹7 lakh/year: Taj e-gift card worth ₹20,000.",
+        "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "travel",
+        "milestone",
+        "premium"
+      ],
+      "suits": [
+        "High spenders chasing the ₹4L/₹7L milestones",
+        "Taj hotel loyalists",
+        "Amex service fans"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.8
+        },
+        "assumptionNote": "1 MR point per ₹50 = 2 per ₹100; 1 point valued at ₹0.40 via Gold Collection vouchers (our assumption). Milestone bonuses extra.",
+        "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
