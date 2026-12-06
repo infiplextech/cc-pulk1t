@@ -2544,6 +2544,40 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "au-lit",
+      "slug": "au-lit",
+      "bankSlug": "au",
+      "name": "AU Bank LIT Credit Card",
+      "issuer": "AU Small Finance Bank",
+      "network": "RuPay / Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free (issuer schedule of charges).",
+        "source": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 reward point per ₹100 spent (base); optional paid add-on features unlock 5X/10X, lounge access and zero forex",
+        "summary": "India's first customisable credit card: base benefits always on (1 point per ₹100, zero fee, partner offers, Xpress EMI); optional paid add-ons (cashback, accelerated rewards, airport lounge, zero forex, OTT memberships, fuel surcharge waiver). Cap 10,000 points per statement cycle; points valid 730 days. No points on fuel, rent, BBPS, EMI, cash withdrawal, education, government. Utility/telecom capped at 100 points per transaction. Redemption fee ₹99 + GST.",
+        "source": "https://www.au.bank.in/campaign/lit-product-guide.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "customisable",
+        "entry"
+      ],
+      "suits": [
+        "Users who want to pay only for features they use",
+        "Zero-fee seekers with upgrade flexibility",
+        "Small finance bank customers"
+      ],
+      "earn": null,
+      "image": null
     }
   ]
 }
