@@ -1,10 +1,20 @@
 import cardsJson from "../data/cards.json";
 import qaJson from "../data/qa.json";
+import pvJson from "../data/point-values.json";
+import changesJson from "../data/changes.json";
 
 export interface Receipt { source: string; fetched: string }
 export interface CardFee extends Receipt { joining?: number; annual?: number; waiver?: string }
+export interface CardImage { file: string; alt: string; credit: string; source: string; fetched: string }
+export interface Earn extends Receipt {
+  rates: Record<string, number | null>;
+  cap?: number;
+  caps?: Record<string, number>;
+  capNote?: string;
+  assumptionNote: string;
+}
 export interface CardData {
-  id: string; name: string; issuer: string; network: string; tier: string;
+  id: string; slug: string; bankSlug: string; name: string; issuer: string; network: string; tier: string;
   fee?: CardFee;
   rewards?: Receipt & { rate?: string; summary: string };
   lounge?: Receipt & { domestic?: string; international?: string; network?: string };
@@ -12,16 +22,24 @@ export interface CardData {
   welcome?: Receipt & { summary: string };
   milestones?: Receipt & { summary: string };
   exclusions?: Receipt & { summary: string };
+  image: CardImage | null;
+  suits: string[];
+  earn: Earn | null;
   tags: string[];
 }
 export interface QA { q: string; keywords: string[]; cardIds: string[]; answer: string }
+export interface Change { date: string; card: string; change: string; source: string; type: string }
 
 export const cards = cardsJson.cards as CardData[];
 export const fetched = cardsJson.meta.fetched;
 export const qaFixtures = qaJson as QA[];
+export const pointValues = pvJson;
+export const changes = (changesJson.changes as Change[]).sort((a, b) => b.date.localeCompare(a.date));
 export const cardById = (id: string) => cards.find((c) => c.id === id);
+export const cardByPath = (bank: string, slug: string) => cards.find((c) => c.bankSlug === bank && c.slug === slug);
+export const bankName = (slug: string) => cards.find((c) => c.bankSlug === slug)?.issuer ?? slug;
 
-export const inr = (n: number) => "₹" + n.toLocaleString("en-IN");
+export const inr = (n: number) => "₹" + Math.round(n).toLocaleString("en-IN");
 
 export function feeLabel(c: CardData): string {
   if (!c.fee) return "See issuer";
@@ -30,4 +48,17 @@ export function feeLabel(c: CardData): string {
   if (c.fee.joining) parts.push(`${inr(c.fee.joining)} joining`);
   if (c.fee.annual) parts.push(`${inr(c.fee.annual)}/yr`);
   return parts.join(" + ") || "See issuer";
+}
+
+export function annualFeeInclGst(c: CardData): number {
+  return Math.round((c.fee?.annual ?? 0) * 1.18);
+}
+export function firstYearFeeInclGst(c: CardData): number {
+  return Math.round(((c.fee?.annual ?? 0) + (c.fee?.joining ?? 0)) * 1.18);
+}
+
+export function perHundredFor(c: CardData): number | null {
+  if (!c.earn) return null;
+  const v = c.earn.rates.default;
+  return v === undefined ? null : v;
 }

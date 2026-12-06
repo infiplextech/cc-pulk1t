@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "updated": "2026-12-07",
+    "rule": "Point values are our stated assumptions for converting issuer points to rupees. Issuer-stated values are marked. Change these in one place; every page recalculates."
+  },
+  "programs": {
+    "HDFC Infinia RP": {
+      "paise": 100,
+      "basis": "assumption: SmartBuy flights/hotels"
+    },
+    "HDFC Regalia Gold RP": {
+      "paise": 50,
+      "basis": "assumption: SmartBuy flights/hotels"
+    },
+    "Axis EDGE RP": {
+      "paise": 40,
+      "basis": "assumption: 5:2 transfer to partner miles at ~₹1/mile"
+    },
+    "Axis EDGE Miles (Atlas)": {
+      "paise": 90,
+      "basis": "assumption: 1:1 transfer to airline/hotel partners"
+    },
+    "HSBC India RP": {
+      "paise": 90,
+      "basis": "assumption: 1:1 airmiles transfer"
+    },
+    "IDFC FIRST RP": {
+      "paise": 25,
+      "basis": "issuer-stated"
+    },
+    "Scapia Coin": {
+      "paise": 20,
+      "basis": "issuer-stated: 5 coins = ₹1"
+    }
+  }
+}

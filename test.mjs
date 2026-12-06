@@ -21,6 +21,24 @@ for (const c of data.cards) {
     if (/lorem|tbd|placeholder|xxx/i.test(s)) failures.push(`${c.id}.${k}: placeholder text`);
   }
   if (!c.fee && !c.rewards) failures.push(`${c.id}: has neither fee nor rewards data`);
+  if (!c.bankSlug || !/^[a-z]+$/.test(c.bankSlug)) failures.push(`${c.id}: bad bankSlug`);
+  if (!c.slug) failures.push(`${c.id}: missing slug`);
+  if (!Array.isArray(c.suits) || c.suits.length < 2) failures.push(`${c.id}: needs >=2 suits`);
+  if (c.image) {
+    if (typeof c.image.file !== "string" || !c.image.file.startsWith("/images/cards/")) failures.push(`${c.id}.image: bad file path`);
+    if (typeof c.image.source !== "string" || !c.image.source.startsWith("https://")) failures.push(`${c.id}.image: missing https source`);
+    if (!c.image.credit || !c.image.alt) failures.push(`${c.id}.image: missing credit or alt`);
+  }
+  if (c.earn) {
+    if (typeof c.earn.source !== "string" || !c.earn.source.startsWith("https://")) failures.push(`${c.id}.earn: missing https source`);
+    if (!c.earn.assumptionNote || c.earn.assumptionNote.length < 20) failures.push(`${c.id}.earn: assumption note missing`);
+    const anyRate = Object.values(c.earn.rates).some((v) => typeof v === "number");
+    if (!anyRate) failures.push(`${c.id}.earn: no numeric rate`);
+    for (const [k, v] of Object.entries(c.earn.rates)) {
+      if (v !== null && (typeof v !== "number" || v < 0 || v > 40)) failures.push(`${c.id}.earn.${k}: implausible rate ${v}`);
+    }
+  }
+
 }
 for (const f of qa) {
   for (const id of f.cardIds) if (!ids.has(id)) failures.push(`qa "${f.q.slice(0, 30)}": unknown cardId ${id}`);

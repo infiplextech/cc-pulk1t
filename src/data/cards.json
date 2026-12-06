@@ -57,7 +57,16 @@
         "High spenders who put everything on card",
         "Frequent travellers using lounges and SmartBuy",
         "Invite-only tier; needs strong HDFC relationship"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 3.33
+        },
+        "capNote": "10X (≈33%) on SmartBuy, capped at 15,000 bonus RP/month.",
+        "assumptionNote": "5 RP per ₹150; 1 RP valued at ₹1.00 redeemed for flights/hotels on SmartBuy (our assumption; lower for cash redemptions).",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "icici-emeralde-private-metal",
@@ -99,7 +108,8 @@
         "ICICI private-banking customers",
         "Travel and lifestyle spenders wanting golf, dining, lounges",
         "People who value concierge and premium metal card"
-      ]
+      ],
+      "earn": null
     },
     {
       "id": "axis-atlas",
@@ -129,7 +139,17 @@
         "Travellers who want transferable air miles",
         "People who split spend across many airlines and hotels",
         "Fee-waiver chasers who hit the annual spend milestones"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.8,
+          "travel": 4.5
+        },
+        "capNote": "Travel earn (5 EDGE Miles/₹100) capped per month; transfers 1:1 to most partners.",
+        "assumptionNote": "2 EDGE Miles per ₹100 (5 on travel); 1 EDGE Mile valued at ₹0.90 transferred to airline/hotel partners (our assumption).",
+        "source": "https://www.axis.bank.in/retail/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hsbc-premier",
@@ -186,7 +206,16 @@
         "HSBC Premier banking customers",
         "Travellers wanting low forex and lounge access",
         "People who want a fee-free premium card via Premier relationship"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 2.7
+        },
+        "capNote": "",
+        "assumptionNote": "3 reward points per ₹100; 1 RP valued at ₹0.90 via 1:1 airmiles transfer (our assumption).",
+        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "sbi-cashback",
@@ -211,7 +240,24 @@
         "Online shoppers who want flat 5% cashback",
         "First premium-card buyers who want simple value",
         "People who do not want to track categories"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "online": 5,
+          "amazon": 5,
+          "flipkart": 5,
+          "myntra": 5,
+          "groceries": 5,
+          "food": 5,
+          "bills": 5
+        },
+        "cap": 5000,
+        "capNote": "Cashback capped at ₹5,000 per statement cycle.",
+        "assumptionNote": "5% on eligible online spends, 1% offline, as cashback at face value (issuer-stated).",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "scapia-federal",
@@ -255,7 +301,18 @@
         "Frequent travellers who want zero forex markup",
         "People who want lounge access on a no-fee card",
         "App-first users comfortable with a fintech issuer"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 2,
+          "travel": 4,
+          "upi": 1
+        },
+        "capNote": "20% in coins on Scapia app bookings; 5% on RuPay UPI spends of ₹500+.",
+        "assumptionNote": "10% back in Scapia Coins on Visa spends; coins have a fixed issuer-stated value of 5 coins = ₹1.",
+        "source": "https://federal.bank.in/scapia",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "kiwi-rupay",
@@ -299,7 +356,17 @@
         "UPI-heavy spenders who want credit rewards on UPI",
         "RuPay users wanting a virtual-first card",
         "People who want a lifetime-free card"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 0,
+          "upi": 1.5
+        },
+        "capNote": "5% with paid Kiwi Neon membership (₹999 + GST/yr).",
+        "assumptionNote": "1.5% flat cashback on UPI payments, as cashback at face value (issuer-stated).",
+        "source": "https://gokiwi.in/rupay-credit-card/",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "amazon-pay-icici",
@@ -343,7 +410,17 @@
         "Amazon Prime members who shop on Amazon heavily",
         "People wanting a lifetime-free cashback card",
         "Simple flat-rate seekers (5% Prime, 3% non-Prime)"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "amazon": 5
+        },
+        "capNote": "3% on Amazon for non-Prime; 2% at partner merchants.",
+        "assumptionNote": "5% back on Amazon.in for Prime members as Amazon Pay balance at face value (issuer-stated); 1% on other spends.",
+        "source": "https://campaigns.icicibank.com/Amazon_pay_ICICI/index.html",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "swiggy-hdfc",
@@ -375,7 +452,28 @@
         "Heavy Swiggy and Swiggy Instamart users",
         "Online shoppers wanting 5% on partnered apps",
         "People who already bank with HDFC"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "food": 10,
+          "groceries": 10,
+          "online": 5,
+          "amazon": 5,
+          "flipkart": 5,
+          "myntra": 5
+        },
+        "caps": {
+          "food": 1500,
+          "groceries": 1500,
+          "online": 1500,
+          "default": 500
+        },
+        "capNote": "10% on Swiggy (food, Instamart, Dineout) up to ₹15,000 spend/cycle; 5% e-shopping up to ₹30,000; 1% others up to ₹50,000.",
+        "assumptionNote": "Cashback at face value, per the issuer value chart.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card/value-chart",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "indianoil-axis",
@@ -413,7 +511,18 @@
         "High fuel spenders, especially at IndianOil pumps",
         "Drivers wanting fuel surcharge waiver plus rewards",
         "RuPay UPI users"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 0,
+          "fuel": 4,
+          "online": 1
+        },
+        "capNote": "Fuel earn capped at issuer-stated monthly limits.",
+        "assumptionNote": "20 EDGE points per ₹100 at IOCL = 4% value back; 5 per ₹100 online = 1% (issuer-stated value).",
+        "source": "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-magnus",
@@ -458,7 +567,16 @@
         "Premium travellers wanting strong transfer partners",
         "Big spenders who value milestone benefits",
         "Axis loyalists wanting flagship rewards"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 2.4
+        },
+        "capNote": "35 EDGE RP/₹200 above ₹1.5 lakh/month (≈7% effective).",
+        "assumptionNote": "12 EDGE RP per ₹200; 1 RP valued at ₹0.40 via 5:2 transfer to partner miles (our assumption).",
+        "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "hdfc-regalia-gold",
@@ -507,7 +625,17 @@
         "Travellers wanting lounge access at a mid fee",
         "People wanting strong dining and travel rewards",
         "HDFC customers upgrading from entry cards"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.25,
+          "myntra": 6.25
+        },
+        "capNote": "5X RP on Myntra, Nykaa, Reliance Digital and more.",
+        "assumptionNote": "5 RP per ₹200; 1 RP valued at ₹0.50 on SmartBuy flights/hotels (our assumption).",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "idfc-first-wealth",
@@ -558,7 +686,19 @@
         "IDFC FIRST customers wanting a free premium card",
         "Travellers wanting low forex markup",
         "People who want lounge and golf without a fee"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.375,
+          "intl": 1.25,
+          "travel": 1.25,
+          "food": 1.25
+        },
+        "capNote": "10X on dining, travel and international spends; 1X on insurance, utilities, railway, FASTag.",
+        "assumptionNote": "3X base (1X = 1 RP/₹200); issuer-stated value 1 RP = ₹0.25.",
+        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "flipkart-axis",
@@ -606,7 +746,20 @@
         "Flipkart and Myntra shoppers",
         "People wanting cashback on a low fee",
         "Axis entry-card seekers"
-      ]
+      ],
+      "earn": {
+        "rates": {
+          "default": null,
+          "myntra": 7.5
+        },
+        "caps": {
+          "myntra": 1333
+        },
+        "capNote": "7.5% on Myntra capped at ₹4,000 per statement quarter.",
+        "assumptionNote": "Myntra cashback at face value (issuer-stated). Base cashback rate not yet captured from the issuer page; excluded from general-spend ranking.",
+        "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+        "fetched": "2026-12-07"
+      }
     }
   ]
 }

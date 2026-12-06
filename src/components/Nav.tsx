@@ -1,46 +1,29 @@
-import { motion } from "framer-motion";
+const LINKS: { r: string; label: string }[] = [
+  { r: "find", label: "Find a card" },
+  { r: "cards", label: "Cards" },
+  { r: "compare", label: "Compare" },
+  { r: "changes", label: "Changes" },
+  { r: "ask", label: "Ask" },
+  { r: "blog", label: "Blog" },
+  { r: "methodology", label: "Methodology" },
+];
 
-export default function Nav({ route, go }: { route: string; go: (r: string) => void }) {
-  const links = [
-    ["cards", "Cards"],
-    ["compare", "Compare"],
-    ["ask", "Ask"],
-    ["blog", "Blog"],
-    ["methodology", "Methodology"],
-  ] as const;
+export default function Nav({ route, go }: { route: string; go: (r: string, p?: string) => void }) {
   return (
-    <motion.nav
-      initial={{ y: -60, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-      style={{
-        position: "fixed", top: 0, left: 0, right: 0, zIndex: 50,
-        backdropFilter: "blur(14px)", WebkitBackdropFilter: "blur(14px)",
-        background: "rgba(14,13,12,0.72)", borderBottom: "1px solid var(--line)",
-      }}
-    >
-      <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: 60 }}>
-        <a href="/" onClick={(e) => { e.preventDefault(); go("home"); }} style={{ display: "flex", alignItems: "baseline", gap: 8, textDecoration: "none" }}>
-          <span className="serif" style={{ fontSize: 22, color: "var(--paper)" }}>cc.pulk1t.xyz</span>
-          <span className="mono" style={{ fontSize: 10, color: "var(--accent)", letterSpacing: "0.1em" }}>BETA</span>
-        </a>
-        <div style={{ display: "flex", gap: 4 }}>
-          {links.map(([id, label]) => (
-            <button
-              key={id}
-              onClick={() => go(id)}
-              style={{
-                background: "none", border: "none", cursor: "pointer", padding: "8px 12px",
-                color: route === id ? "var(--accent)" : "var(--paper-dim)",
-                fontFamily: "var(--sans)", fontSize: 13, fontWeight: route === id ? 600 : 400,
-                borderBottom: route === id ? "2px solid var(--accent)" : "2px solid transparent",
-              }}
-            >
-              {label}
-            </button>
+    <header style={{ borderBottom: "1px solid var(--line)", background: "var(--paper)", position: "sticky", top: 0, zIndex: 20 }}>
+      <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: 56 }}>
+        <a href="/" onClick={(e) => { e.preventDefault(); go("home"); }}
+           style={{ fontFamily: "var(--serif)", fontSize: 21, color: "var(--ink)" }}>cc.pulk1t.xyz</a>
+        <nav style={{ display: "flex", gap: 20 }}>
+          {LINKS.map((l) => (
+            <a key={l.r} href={l.r === "home" ? "/" : `/${l.r}`}
+               onClick={(e) => { e.preventDefault(); go(l.r); }}
+               style={{ fontSize: 13.5, color: route === l.r ? "var(--ink)" : "var(--paper-faint)", fontWeight: route === l.r ? 600 : 400, textDecoration: "none" }}>
+              {l.label}
+            </a>
           ))}
-        </div>
+        </nav>
       </div>
-    </motion.nav>
+    </header>
   );
 }

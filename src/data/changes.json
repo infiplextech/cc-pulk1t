@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "rule": "Verified changes to card terms, each with the issuer source where we saw it."
+  },
+  "changes": [
+    {
+      "date": "2026-06-18",
+      "card": "IDFC FIRST Bank cards",
+      "change": "Reward points become valid for 24 months; 1X RP (₹0.25) on insurance, utilities, railway and FASTag spends.",
+      "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+      "type": "devaluation"
+    },
+    {
+      "date": "2024-12-20",
+      "card": "Flipkart Axis Bank",
+      "change": "1% fee on rent transactions; 1% on education payments via third-party apps; 1% on utility spends of ₹25,000+/cycle and wallet loads of ₹10,000+/cycle.",
+      "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+      "type": "fee"
+    },
+    {
+      "date": "2023-03-05",
+      "card": "Flipkart Axis Bank",
+      "change": "3.5% markup on international transactions performed in Indian currency (dynamic currency conversion).",
+      "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+      "type": "fee"
+    },
+    {
+      "date": "2021-10-18",
+      "card": "HDFC Bank Infinia",
+      "change": "Renewal fee structure revised for newly sourced cards: ₹12,500 with waiver on ₹10 lakh annual spend (older cards ₹10,000, ₹8 lakh waiver).",
+      "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
+      "type": "fee"
+    }
+  ]
+}

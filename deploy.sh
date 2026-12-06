@@ -12,6 +12,7 @@ G=$(cat "$GH_TOKEN_FILE" 2>/dev/null) && C=$(cat "$CF_TOKEN_FILE" 2>/dev/null) |
 B64=$(printf 'x-access-token:%s' "$G" | base64 -w0)
 git -c "http.extraheader=Authorization: Basic $B64" fetch -q "https://$REPO_URL" main
 [ "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" ] || { echo "BLOCKED: HEAD is not freshly fetched origin main" >&2; exit 1; }
+node scripts/gen-sitemap.mjs || { echo "BLOCKED: sitemap gen failed" >&2; exit 1; }
 node test.mjs > /tmp/cc-deploy-test.out 2>&1 || { tail -3 /tmp/cc-deploy-test.out >&2; echo "BLOCKED: test suite failed" >&2; exit 1; }
 grep -q '^ok$' /tmp/cc-deploy-test.out || { echo "BLOCKED: tests did not report ok" >&2; exit 1; }
 npx vite build > /dev/null || { echo "BLOCKED: site build failed" >&2; exit 1; }

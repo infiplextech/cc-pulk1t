@@ -1,56 +1,71 @@
-import Hero from "./Hero";
+import { cards, fetched, feeLabel, perHundredFor } from "../lib/data";
 import Reveal from "./Reveal";
-import { cards, fetched } from "../lib/data";
 
-const stats = [
-  { n: String(cards.length), label: "cards structured" },
-  { n: "100%", label: "fields with receipts" },
-  { n: "5", label: "issuers covered" },
-  { n: fetched, label: "dataset fetched" },
-];
-
-export default function Home({ go }: { go: (r: string) => void }) {
+export default function Home({ go }: { go: (r: string, p?: string) => void }) {
   return (
-    <>
-      <Hero go={go} />
-      <section style={{ borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", padding: "44px 0", background: "var(--ink-2)" }}>
-        <div className="container" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: 24 }}>
-          {stats.map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.07}>
-              <p className="serif" style={{ fontSize: 34, color: "var(--accent)" }}>{s.n}</p>
-              <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", letterSpacing: "0.08em", textTransform: "uppercase" }}>{s.label}</p>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-      <section style={{ padding: "80px 0" }}>
+    <div>
+      <header className="masthead">
         <div className="container">
-          <Reveal>
-            <h2 style={{ fontSize: 38, marginBottom: 14 }}>Three things, done properly</h2>
-          </Reveal>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 18, marginTop: 30 }}>
-            {[
-              ["A directory you can trust", "Fees, rewards, lounge rules and caps, structured the same way for every card, each one linking back to the issuer page it came from.", "cards"],
-              ["Honest comparisons", "Side-by-side tables and written comparisons built only on sourced numbers. Where a number is not published, the cell says so.", "compare"],
-              ["Answers with citations", "Ask which card fits you. The answer comes from the dataset alone and shows exactly which cards, and which issuer pages, it used.", "ask"],
-            ].map(([h, p, r], i) => (
-              <Reveal key={h} delay={i * 0.09}>
-                <button
-                  onClick={() => go(r)}
-                  style={{
-                    width: "100%", height: "100%", textAlign: "left", background: "var(--ink-2)", border: "1px solid var(--line)",
-                    borderRadius: 16, padding: "26px 26px 30px", cursor: "pointer", color: "var(--paper)", fontFamily: "var(--sans)",
-                  }}
-                >
-                  <p className="mono" style={{ color: "var(--accent)", fontSize: 11, letterSpacing: "0.12em", marginBottom: 12 }}>0{i + 1}</p>
-                  <h3 style={{ fontSize: 24, marginBottom: 10 }}>{h}</h3>
-                  <p style={{ color: "var(--paper-dim)", fontSize: 14 }}>{p}</p>
-                </button>
-              </Reveal>
-            ))}
-          </div>
+          <p className="kicker">The Indian credit cards reference</p>
+          <h1>Every card, valued in rupees.</h1>
+          <p className="deck">
+            {cards.length} Indian credit cards with every fee, earn rate and benefit sourced from the issuer's own
+            page or terms document, converted into rupees under stated assumptions, and updated {fetched}.
+            No affiliate links, no sponsored rankings.
+          </p>
         </div>
-      </section>
-    </>
+      </header>
+
+      <div className="container">
+        <Reveal>
+          <section className="section">
+            <h2>All cards</h2>
+            <p className="lede">
+              Net value depends on where you spend. The base column is the effective rupee return on general
+              spend under each card's stated assumptions. Open a card for fees, waivers, caps, exclusions and receipts.
+            </p>
+            <div style={{ overflowX: "auto" }}>
+              <table className="rtable">
+                <thead>
+                  <tr>
+                    <th>Card</th><th>Issuer</th><th>Fee</th><th>Base value</th><th>Forex</th><th>Lounge</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {cards.map((c) => (
+                    <tr key={c.id} style={{ cursor: "pointer" }} onClick={() => go("card", `${c.bankSlug}/${c.slug}`)}>
+                      <td>
+                        <a href={`/cards/${c.bankSlug}/${c.slug}`} onClick={(e) => e.preventDefault()} style={{ color: "var(--ink)", fontWeight: 600 }}>{c.name}</a>
+                        <span className="sub">{c.rewards?.rate?.slice(0, 80) ?? ""}</span>
+                      </td>
+                      <td>{c.issuer}</td>
+                      <td className="num">{feeLabel(c)}</td>
+                      <td className="num">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
+                      <td className="num">{c.forex ? `${c.forex.markupPct}%` : "—"}</td>
+                      <td>{c.lounge?.domestic ? "Yes" : "—"}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </Reveal>
+
+        <section className="section" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 14 }}>
+          {[
+            { r: "find", t: "Find your card", d: "Enter monthly spend by category; cards ranked by net rupee value after fees and GST." },
+            { r: "compare", t: "Compare", d: "Two cards side by side: fees, rewards, lounge, forex, with receipts." },
+            { r: "ask", t: "Ask", d: "Questions from r/CreditCardsIndia, answered from the sourced dataset." },
+            { r: "changes", t: "Changes log", d: "Verified devaluations and fee changes, newest first." },
+          ].map((x) => (
+            <a key={x.r} href={`/${x.r}`} onClick={(e) => { e.preventDefault(); go(x.r); }}
+               style={{ display: "block", border: "1px solid var(--line)", borderRadius: 10, padding: "16px 18px", background: "#fff", color: "var(--ink)" }}>
+              <strong style={{ display: "block", marginBottom: 4 }}>{x.t}</strong>
+              <span style={{ fontSize: 13, color: "var(--paper-dim)" }}>{x.d}</span>
+            </a>
+          ))}
+        </section>
+      </div>
+    </div>
   );
 }
