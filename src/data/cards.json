@@ -2015,6 +2015,50 @@
       ],
       "earn": null,
       "image": null
+    },
+    {
+      "id": "airtel-axis",
+      "slug": "airtel-axis",
+      "bankSlug": "axis",
+      "name": "Airtel Axis Bank Credit Card",
+      "issuer": "Axis Bank",
+      "network": "RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Annual fee waived on annual spends above ₹2,00,000 (rent, wallet loads and gift cards excluded; issuer-stated).",
+        "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "25% cashback on Airtel mobile, broadband, WiFi and DTH bill payments via Airtel Thanks app; 10% on utility bill payments via Airtel Thanks; 1% base cashback on other spends",
+        "summary": "Cashback credited directly to the card statement. Monthly caps: 25% tier capped at twice the base cashback earned that statement month; 10% tier capped at the base cashback earned. Excluded MCC categories earn nothing.",
+        "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "co-branded",
+        "airtel",
+        "bills",
+        "cashback"
+      ],
+      "suits": [
+        "Airtel mobile, broadband and DTH customers",
+        "Utility bill payers using Airtel Thanks",
+        "Cashback seekers under ₹500 fee"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "bills": 10
+        },
+        "capNote": "10% utility tier via Airtel Thanks app only, capped monthly at the base cashback earned that month; 25% Airtel tier capped at twice the base. Excluded MCCs earn nothing.",
+        "assumptionNote": "Cashback is rupee-denominated and credited to the statement (issuer-stated).",
+        "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
