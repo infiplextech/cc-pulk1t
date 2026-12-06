@@ -2220,6 +2220,49 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "hsbc-visa-platinum",
+      "slug": "hsbc-visa-platinum",
+      "bankSlug": "hsbc",
+      "name": "HSBC Visa Platinum Credit Card",
+      "issuer": "HSBC India",
+      "network": "Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Joining fee INR 0, annual fee INR 0 (issuer-stated).",
+        "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹150 spent; up to 6X points on hotels, flights and car rentals via Travel with Points",
+        "summary": "Welcome 2,000 points on app log-on and qualifying spend. Points convert to air miles with Air India, Etihad Airways, British Airways and others.",
+        "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "travel",
+        "entry"
+      ],
+      "suits": [
+        "Fee-averse cardholders wanting a real rewards card",
+        "Occasional travellers using Travel with Points",
+        "Air-miles collectors"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.2,
+          "travel": 7.2
+        },
+        "capNote": "6X applies only through the Travel with Points programme.",
+        "assumptionNote": "2 points per ₹150 = 1.33 per ₹100; 1 point valued at ₹0.90 assuming 1:1 airmiles transfer (our assumption, consistent with HSBC TravelOne).",
+        "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
