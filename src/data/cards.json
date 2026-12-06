@@ -1815,6 +1815,161 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "sbi-card-pulse",
+      "slug": "sbi-card-pulse",
+      "bankSlug": "sbi",
+      "name": "SBI Card PULSE",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 1499,
+        "annual": 1499,
+        "waiver": "Renewal fee waived on ₹2 lakh annual spend (issuer-stated).",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on chemist, pharmacy, sports, dining and movies; 2 points per ₹100 on all other spends",
+        "summary": "4 reward points = ₹1 against card outstanding. Welcome: Noise ColorFit Pulse 4 Pro smartwatch worth ₹7,999 on joining fee payment. FITPASS PRO and Netmeds First memberships on renewal. ₹1,500 e-voucher on ₹4 lakh annual retail spend.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹4 lakh annual retail spend: ₹1,500 e-voucher.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "health",
+        "dining",
+        "movies"
+      ],
+      "suits": [
+        "Fitness enthusiasts (FITPASS PRO, smartwatch)",
+        "Pharmacy and sports spenders",
+        "Dining and movie regulars"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "food": 2.5
+        },
+        "assumptionNote": "4 points = ₹1 (issuer-stated); 10X on chemist, pharmacy, sports, dining and movies.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
+        "fetched": "2026-12-07"
+      },
+      "image": {
+        "file": "/images/cards/sbi-card-pulse.png",
+        "alt": "SBI Card PULSE",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
+    },
+    {
+      "id": "shaurya-sbi-card",
+      "slug": "shaurya-sbi-card",
+      "bankSlug": "sbi",
+      "name": "Shaurya SBI Card",
+      "issuer": "SBI Card",
+      "network": "RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 250,
+        "annual": 250,
+        "waiver": "Renewal fee waived on ₹50,000 annual spend (issuer-stated).",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-sbi-card.json",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹100 on CSD, dining, movies, departmental stores and grocery; 1 point per ₹100 on other spends",
+        "summary": "For defence personnel. 1,000 welcome points on first-year fee payment. Personal accident insurance cover. 4 points = ₹1 against card outstanding.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-sbi-card.json",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "defence",
+        "grocery",
+        "dining"
+      ],
+      "suits": [
+        "Defence personnel with CSD canteen spends",
+        "Grocery and dining spenders wanting a ₹250 card",
+        "Easy waiver at ₹50,000"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.25,
+          "food": 1.25,
+          "groceries": 1.25
+        },
+        "assumptionNote": "5X on CSD, dining, movies, departmental and grocery; 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-sbi-card.json",
+        "fetched": "2026-12-07"
+      },
+      "image": {
+        "file": "/images/cards/shaurya-sbi-card.png",
+        "alt": "Shaurya SBI Card",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
+    },
+    {
+      "id": "sbi-card-unnati",
+      "slug": "sbi-card-unnati",
+      "bankSlug": "sbi",
+      "name": "SBI Card Unnati",
+      "issuer": "SBI Card",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Annual fee ₹499 waived for the first 4 years (issuer-stated).",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 reward point per ₹100 spent",
+        "summary": "₹500 cashback on ₹50,000 annual spend. 1% fuel surcharge waiver on ₹500-₹3,000 fuel transactions. Cash advance, balance transfer, Flexipay and fuel transactions do not earn points.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "₹50,000 annual spend: ₹500 cashback.",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "starter",
+        "milestone"
+      ],
+      "suits": [
+        "First-card builders (free for 4 years)",
+        "Small spenders chasing the ₹500 cashback milestone",
+        "Secured-card graduates"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.25
+        },
+        "capNote": "No points on cash advance, balance transfer, Flexipay and fuel.",
+        "assumptionNote": "1 point per ₹100; 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
+        "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
+        "fetched": "2026-12-07"
+      },
+      "image": {
+        "file": "/images/cards/sbi-card-unnati.png",
+        "alt": "SBI Card Unnati",
+        "credit": "Image: SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards.page",
+        "fetched": "2026-12-07"
+      }
     }
   ]
 }
