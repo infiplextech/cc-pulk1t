@@ -1241,6 +1241,144 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "axis-neo",
+      "slug": "axis-neo",
+      "bankSlug": "axis",
+      "name": "Axis Bank Neo Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 250,
+        "annual": 250,
+        "waiver": "",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 EDGE reward point per ₹200 spent",
+        "summary": "Low-fee entry card with 25% cashback on movies, dining offers, and UPI-enabled payments. Welcome benefits worth ₹350 on activation.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 3.5,
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "movies"
+      ],
+      "suits": [
+        "First-card buyers wanting the lowest Axis fee",
+        "Moviegoers (25% cashback on movies)",
+        "UPI-on-credit users"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.1
+        },
+        "capNote": "",
+        "assumptionNote": "1 EDGE RP per ₹200 = 0.5 RP/₹100; 1 RP valued at ₹0.20 redeemed in the EDGE catalogue (our assumption).",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "axis-select",
+      "slug": "axis-select",
+      "bankSlug": "axis",
+      "name": "Axis Bank SELECT Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "premium",
+      "fee": {
+        "joining": 3000,
+        "annual": 3000,
+        "waiver": "Nil for Burgundy account holders; annual fee waived on ₹8 lakh spend in the preceding card anniversary year.",
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "2 EDGE reward points per ₹200; 2X on retail shopping spends",
+        "summary": "Welcome benefit: 10,000 EDGE reward points. Milestone: 5,000 EDGE points. Priority Pass membership, renewed on ₹3 lakh annual spends.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 3.5,
+        "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "international": "Priority Pass membership (renewed on ₹3 lakh spends in the preceding card anniversary year)",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "rewards",
+        "lounge"
+      ],
+      "suits": [
+        "Retail shoppers who clear ₹8 lakh for the waiver",
+        "Burgundy banking customers (fee Nil)",
+        "Priority Pass users"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.2,
+          "offline": 0.4
+        },
+        "capNote": "2X applies to retail shopping spends.",
+        "assumptionNote": "2 EDGE RP per ₹200 = 1 RP/₹100 (2X retail = 2 RP/₹100); 1 RP valued at ₹0.20 in the EDGE catalogue (our assumption).",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
+    },
+    {
+      "id": "federal-onecard",
+      "slug": "federal-onecard",
+      "bankSlug": "federal",
+      "name": "Federal Bank One Co-Branded Credit Card (OneCard)",
+      "issuer": "Federal Bank",
+      "network": "Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: joining and annual membership fee Nil (Key Fact Statement).",
+        "source": "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Reward points credited based on transaction value and purchase category; redeemable in the OneCard app against purchases or offers. No points on fuel.",
+        "rate": "Points vary by transaction value and category (per issuer MITC)",
+        "source": "https://assets.getonecard.app/assets/legal/Federal_MITC.pdf",
+        "fetched": "2026-12-07"
+      },
+      "forex": {
+        "markupPct": 1,
+        "source": "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "low-forex",
+        "metal"
+      ],
+      "suits": [
+        "Fee-averse users wanting a metal card",
+        "International spenders (1% forex markup)",
+        "App-first users"
+      ],
+      "earn": null,
+      "image": null
     }
   ]
 }
