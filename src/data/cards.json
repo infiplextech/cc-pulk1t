@@ -1721,6 +1721,88 @@
         "fetched": "2026-12-07"
       },
       "image": null
+    },
+    {
+      "id": "indusind-legend",
+      "slug": "indusind-legend",
+      "bankSlug": "indusind",
+      "name": "IndusInd Bank Legend Credit Card",
+      "issuer": "IndusInd Bank",
+      "network": "Visa / Mastercard",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime Free (issuer-stated).",
+        "source": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "1 reward point per ₹100 on weekdays; 2 reward points per ₹100 on weekends",
+        "summary": "3,000 bonus reward points on ₹5,00,000 or more spent within one year of card issue. Points stay live while the card account is live; redeemable for vouchers, air miles, bill payment and cash credit.",
+        "source": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "milestones": {
+        "summary": "3,000 bonus points on ₹5 lakh spend in the first year.",
+        "source": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "entry",
+        "weekend"
+      ],
+      "suits": [
+        "Weekend spenders (double points Sat-Sun)",
+        "Fee-averse first-card buyers",
+        "People who never want points to expire"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "rbl-shoprite",
+      "slug": "rbl-shoprite",
+      "bankSlug": "rbl",
+      "name": "RBL Bank Shoprite Credit Card",
+      "issuer": "RBL Bank",
+      "network": "Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Annual fee ₹500 + GST, waived on ₹1.5 lakh eligible spend in the previous membership year.",
+        "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "rate": "20 reward points per ₹100 on grocery shopping (5% value back); 1 point per ₹100 on other eligible purchases",
+        "summary": "1 point = up to ₹0.25. Grocery bonus capped at 1,000 points per month. Welcome 2,000 points. Fuel surcharge waiver up to ₹100/month. 10% movie discount via BookMyShow offer. Excluded MCCs: fuel, insurance, wallets, quasi-cash, education, government, railways.",
+        "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "grocery",
+        "entry",
+        "movies"
+      ],
+      "suits": [
+        "Grocery-heavy households",
+        "People clearing ₹1.5L for the waiver",
+        "Moviegoers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.25,
+          "groceries": 5
+        },
+        "capNote": "Grocery bonus (20X) capped at 1,000 points per month. Fuel, insurance, wallets, education, government and railways MCCs earn nothing.",
+        "assumptionNote": "1 reward point = up to ₹0.25 (issuer-stated).",
+        "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "image": null
     }
   ]
 }
