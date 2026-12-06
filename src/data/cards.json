@@ -109,7 +109,14 @@
         "Travel and lifestyle spenders wanting golf, dining, lounges",
         "People who value concierge and premium metal card"
       ],
-      "earn": null
+      "earn": null,
+      "fee": {
+        "joining": 12000,
+        "annual": 12000,
+        "waiver": "Renewal fee waived on ₹10,00,000 annual spend (per issuer MITC).",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "axis-atlas",
@@ -1376,6 +1383,152 @@
         "Fee-averse users wanting a metal card",
         "International spenders (1% forex markup)",
         "App-first users"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "icici-coral",
+      "slug": "icici-coral",
+      "bankSlug": "icici",
+      "name": "ICICI Bank Coral Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa / Mastercard / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Renewal fee waived on ₹1,50,000 annual spend (per issuer MITC).",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Entry lifestyle card: lounge access, reward points and BookMyShow offers; positioned for movie and travel enthusiasts.",
+        "rate": "Reward points on spends (per issuer rewards programme)",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "entry",
+        "movies",
+        "lounge"
+      ],
+      "suits": [
+        "Moviegoers using BookMyShow offers",
+        "ICICI customers wanting a low-fee card with lounge access",
+        "First-card buyers"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "icici-rubyx",
+      "slug": "icici-rubyx",
+      "bankSlug": "icici",
+      "name": "ICICI Bank Rubyx Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa / Mastercard + American Express",
+      "tier": "mid",
+      "fee": {
+        "joining": 3000,
+        "annual": 2000,
+        "waiver": "Renewal fee waived on ₹3,00,000 annual spend (per issuer MITC).",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Mid-tier dual-card (two networks): airport and railway lounge access, reward points, dining and entertainment offers.",
+        "rate": "Reward points on spends (per issuer rewards programme)",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "Airport and railway lounge access (issuer-stated)",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "mid",
+        "lounge",
+        "dual-network"
+      ],
+      "suits": [
+        "Travellers wanting airport plus railway lounges",
+        "People who clear ₹3 lakh for the fee waiver",
+        "Dual-network flexibility seekers"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "icici-sapphiro",
+      "slug": "icici-sapphiro",
+      "bankSlug": "icici",
+      "name": "ICICI Bank Sapphiro Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Mastercard + American Express / Visa + RuPay",
+      "tier": "premium",
+      "fee": {
+        "joining": 6500,
+        "annual": 3500,
+        "waiver": "Renewal fee waived on ₹6,00,000 annual spend (per issuer MITC).",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Premium dual-card: 2 domestic lounge visits per quarter per variant, access to 1,900+ lounges worldwide via programmes, buy-one-get-one on BookMyShow, welcome benefits.",
+        "rate": "Reward points on spends (per issuer rewards programme)",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+        "fetched": "2026-12-07"
+      },
+      "lounge": {
+        "domestic": "2 domestic lounge visits per quarter for each card variant",
+        "international": "Access to 1,900+ lounges in 145+ countries via programme membership",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "dual-network"
+      ],
+      "suits": [
+        "Frequent domestic flyers (8 lounge visits/year per variant)",
+        "Premium seekers below Emeralde",
+        "Dual-network users"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "icici-platinum-chip",
+      "slug": "icici-platinum-chip",
+      "bankSlug": "icici",
+      "name": "ICICI Bank Platinum Chip Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Joining and annual fee Nil (per issuer MITC).",
+        "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+        "fetched": "2026-12-07"
+      },
+      "rewards": {
+        "summary": "Lifetime-free chip card earning reward points on every ₹100 spent.",
+        "rate": "Reward points on every ₹100 spent (per issuer page)",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card",
+        "fetched": "2026-12-07"
+      },
+      "tags": [
+        "lifetime-free",
+        "entry"
+      ],
+      "suits": [
+        "Fee-averse first-card buyers",
+        "ICICI savings account holders",
+        "Basic rewards seekers"
       ],
       "earn": null,
       "image": null
