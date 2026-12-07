@@ -1923,7 +1923,13 @@
         "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
         "fetched": "2026-12-07"
       },
-      "image": null
+      "image": {
+        "file": "/images/cards/rbl-shoprite.png",
+        "alt": "RBL Bank ShopRite credit card face",
+        "credit": "RBL Bank",
+        "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
+        "fetched": "2026-12-07"
+      }
     },
     {
       "id": "sbi-card-pulse",
