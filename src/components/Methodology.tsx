@@ -11,23 +11,23 @@ const rules = [
 
 export default function Methodology() {
   return (
-    <section style={{ padding: "110px 0 80px" }}>
+    <section className="page">
       <div className="container" style={{ maxWidth: 780 }}>
         <Reveal>
-          <h2 style={{ fontSize: 44, marginBottom: 10 }}>How the data works</h2>
-          <p style={{ color: "var(--paper-dim)", marginBottom: 36 }}>
+          <h2>How the data works</h2>
+          <p className="lede" style={{ marginTop: 10, marginBottom: 30 }}>
             {cards.length} cards · dataset fetched {fetched} · five rules hold the site up.
           </p>
         </Reveal>
-        <div style={{ display: "grid", gap: 16 }}>
+        <div style={{ display: "grid", gap: 14 }}>
           {rules.map(([h, p], i) => (
             <Reveal key={h} delay={i * 0.06}>
-              <div style={{ background: "var(--ink-2)", border: "1px solid var(--line)", borderRadius: 14, padding: "22px 24px" }}>
+              <div className="card">
                 <p style={{ fontWeight: 600, fontSize: 16, marginBottom: 6 }}>
                   <span className="mono" style={{ color: "var(--accent)", fontSize: 12, marginRight: 10 }}>0{i + 1}</span>
                   {h}
                 </p>
-                <p style={{ color: "var(--paper-dim)", fontSize: 14 }}>{p}</p>
+                <p style={{ color: "var(--paper-dim)", fontSize: 14.5 }}>{p}</p>
               </div>
             </Reveal>
           ))}

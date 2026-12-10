@@ -28,30 +28,24 @@ export default function Compare() {
   const [active, setActive] = useState<string>("fee");
   const reduce = useReducedMotion();
   return (
-    <section style={{ padding: "110px 0 80px" }}>
+    <section className="page">
       <div className="container">
         <Reveal>
-          <h2 style={{ fontSize: 44, marginBottom: 10 }}>Side by side</h2>
-          <p style={{ color: "var(--paper-dim)", marginBottom: 26 }}>
+          <h2>Side by side</h2>
+          <p className="lede" style={{ marginTop: 10 }}>
             One sourced line per cell. Tap a column to focus it.
           </p>
         </Reveal>
-        <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: 16 }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 760 }}>
+        <div className="table-wrap" style={{ border: "1px solid var(--line)", borderRadius: 16 }}>
+          <table className="rtable rtable-stack pairs compare-table">
             <thead>
               <tr>
-                <th style={{ textAlign: "left", padding: "16px 18px", borderBottom: "1px solid var(--line)", fontFamily: "var(--mono)", fontSize: 11, color: "var(--paper-faint)", letterSpacing: "0.1em" }}>CARD</th>
+                <th>CARD</th>
                 {COLS.map((col) => (
                   <th
                     key={col.id}
                     onClick={() => setActive(col.id)}
-                    style={{
-                      textAlign: "left", padding: "16px 18px", borderBottom: "1px solid var(--line)", cursor: "pointer",
-                      fontFamily: "var(--mono)", fontSize: 11, letterSpacing: "0.1em",
-                      color: active === col.id ? "var(--accent)" : "var(--paper-faint)",
-                      background: active === col.id ? "rgba(232,182,76,0.06)" : "transparent",
-                      transition: "background 0.3s",
-                    }}
+                    className={active === col.id ? "on" : ""}
                   >
                     {col.label.toUpperCase()}
                   </th>
@@ -66,24 +60,19 @@ export default function Compare() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: i * 0.05 }}
-                  style={{ borderBottom: "1px solid var(--line)" }}
                 >
-                  <td style={{ padding: "14px 18px" }}>
-                    <div style={{ fontWeight: 600, fontSize: 14 }}>{c.name}</div>
-                    <div className="mono" style={{ fontSize: 10, color: "var(--paper-faint)" }}>{c.issuer}</div>
+                  <td className="row-head">
+                    <div className="row-link">{c.name}</div>
+                    <div className="mono" style={{ fontSize: 12, color: "var(--paper-faint)" }}>{c.issuer}</div>
                   </td>
                   {COLS.map((col) => (
-                    <motion.td
+                    <td
                       key={col.id}
-                      animate={{ opacity: active === col.id ? 1 : 0.45 }}
-                      transition={{ duration: 0.3 }}
-                      style={{
-                        padding: "14px 18px", fontSize: 13, color: "var(--paper-dim)", maxWidth: 240,
-                        background: active === col.id ? "rgba(232,182,76,0.05)" : "transparent",
-                      }}
+                      data-label={col.label}
+                      className={active === col.id ? "on" : "dim"}
                     >
                       {cell(c, col.id)}
-                    </motion.td>
+                    </td>
                   ))}
                 </motion.tr>
               ))}

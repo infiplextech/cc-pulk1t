@@ -52,21 +52,25 @@ export const posts: Post[] = [
 
 function PostBody({ post }: { post: Post }) {
   return (
-    <div style={{ maxWidth: 720, margin: "0 auto" }}>
+    <div className="post-body">
       {post.body.map((b, i) => (
         <Reveal key={i}>
-          {b.h && <h3 style={{ fontSize: 28, margin: "34px 0 12px" }}>{b.h}</h3>}
-          {b.p && <p style={{ color: "var(--paper-dim)", fontSize: 16, lineHeight: 1.8, marginBottom: 16 }}>{b.p}</p>}
+          {b.h && <h3 style={{ margin: "30px 0 12px" }}>{b.h}</h3>}
+          {b.p && <p>{b.p}</p>}
           {b.table && (
-            <div style={{ overflowX: "auto", border: "1px solid var(--line)", borderRadius: 12, margin: "20px 0" }}>
-              <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
+            <div className="post-table-wrap">
+              <table className="rtable rtable-stack pairs post-table">
                 <thead>
-                  <tr>{b.table.head.map((h, j) => <th key={j} style={{ textAlign: "left", padding: "12px 16px", borderBottom: "1px solid var(--line)", fontFamily: "var(--mono)", fontSize: 11, color: "var(--paper-faint)" }}>{h}</th>)}</tr>
+                  <tr>{b.table.head.map((h, j) => <th key={j}>{h}</th>)}</tr>
                 </thead>
                 <tbody>
                   {b.table.rows.map((r, j) => (
-                    <tr key={j} style={{ borderBottom: "1px solid var(--line)" }}>
-                      {r.map((cell, k) => <td key={k} style={{ padding: "11px 16px", fontSize: 13, color: k === 0 ? "var(--paper)" : "var(--paper-dim)" }}>{cell}</td>)}
+                    <tr key={j}>
+                      {r.map((cellText, k) => (
+                        <td key={k} className={k === 0 ? "row-head" : undefined} data-label={k === 0 ? undefined : b.table!.head[k]}>
+                          {cellText}
+                        </td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>
@@ -76,8 +80,8 @@ function PostBody({ post }: { post: Post }) {
         </Reveal>
       ))}
       <Reveal>
-        <div style={{ marginTop: 36, padding: "18px 20px", border: "1px solid var(--line)", borderRadius: 12 }}>
-          <p className="mono" style={{ fontSize: 11, color: "var(--accent)", letterSpacing: "0.1em", marginBottom: 8 }}>RECEIPTS FOR THIS POST</p>
+        <div className="receipts-box">
+          <p className="mono" style={{ fontSize: 12, color: "var(--accent)", letterSpacing: "0.1em", marginBottom: 8 }}>RECEIPTS FOR THIS POST</p>
           <div style={{ display: "grid", gap: 6 }}>
             {["hdfc-infinia", "axis-magnus", "hsbc-premier", "idfc-first-wealth", "amazon-pay-icici"].map((id) => {
               const c = cardById(id);
@@ -98,27 +102,21 @@ function PostBody({ post }: { post: Post }) {
 
 export function BlogIndex({ open }: { open: (slug: string) => void }) {
   return (
-    <section style={{ padding: "110px 0 80px" }}>
+    <section className="page">
       <div className="container">
         <Reveal>
-          <h2 style={{ fontSize: 44, marginBottom: 10 }}>Comparisons</h2>
-          <p style={{ color: "var(--paper-dim)", marginBottom: 34 }}>
+          <h2>Comparisons</h2>
+          <p className="lede" style={{ marginTop: 10, marginBottom: 30 }}>
             Written from the same sourced dataset, with receipts at the foot of every post.
           </p>
         </Reveal>
-        <div style={{ display: "grid", gap: 18 }}>
+        <div className="post-list">
           {posts.map((p, i) => (
             <Reveal key={p.slug} delay={i * 0.08}>
-              <button
-                onClick={() => open(p.slug)}
-                style={{
-                  width: "100%", textAlign: "left", background: "var(--ink-2)", border: "1px solid var(--line)",
-                  borderRadius: 16, padding: "28px 30px", cursor: "pointer", color: "var(--paper)", fontFamily: "var(--sans)",
-                }}
-              >
-                <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginBottom: 8 }}>{p.date} · {p.readMin} min read</p>
-                <h3 style={{ fontSize: 30, marginBottom: 8 }}>{p.title}</h3>
-                <p style={{ color: "var(--paper-dim)", fontSize: 15 }}>{p.dek}</p>
+              <button className="post-card" onClick={() => open(p.slug)}>
+                <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 8 }}>{p.date} · {p.readMin} min read</p>
+                <h3>{p.title}</h3>
+                <p>{p.dek}</p>
               </button>
             </Reveal>
           ))}
@@ -132,13 +130,13 @@ export function BlogPost({ slug, back }: { slug: string; back: () => void }) {
   const post = posts.find((p) => p.slug === slug);
   if (!post) return null;
   return (
-    <section style={{ padding: "110px 0 80px" }}>
+    <section className="page">
       <div className="container">
-        <button onClick={back} style={{ background: "none", border: "none", color: "var(--accent)", cursor: "pointer", fontSize: 14, marginBottom: 24, fontFamily: "var(--sans)" }}>← All comparisons</button>
+        <button onClick={back} className="btn ghost small" style={{ marginBottom: 22 }}>← All comparisons</button>
         <Reveal>
-          <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginBottom: 10 }}>{post.date} · {post.readMin} min read</p>
-          <h2 style={{ fontSize: 42, lineHeight: 1.1, marginBottom: 14, maxWidth: 720 }}>{post.title}</h2>
-          <p style={{ color: "var(--paper-dim)", fontSize: 17, marginBottom: 10, maxWidth: 640 }}>{post.dek}</p>
+          <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 10 }}>{post.date} · {post.readMin} min read</p>
+          <h2 style={{ lineHeight: 1.1, marginBottom: 14, maxWidth: 720 }}>{post.title}</h2>
+          <p style={{ color: "var(--paper-dim)", fontSize: 16.5, marginBottom: 10, maxWidth: 640 }}>{post.dek}</p>
         </Reveal>
         <PostBody post={post} />
       </div>
@@ -149,7 +147,7 @@ export function BlogPost({ slug, back }: { slug: string; back: () => void }) {
 export function AffiliateDisclosure() {
   return (
     <div style={{ border: "1px dashed var(--line)", borderRadius: 12, padding: "14px 18px", marginTop: 26 }}>
-      <p style={{ fontSize: 12, color: "var(--paper-faint)", lineHeight: 1.6 }}>
+      <p style={{ fontSize: 12.5, color: "var(--paper-faint)", lineHeight: 1.6 }}>
         Disclosure: card links on this site currently go to official issuer pages. If affiliate
         partnerships are added later, those links will be labelled <span className="mono" style={{ color: "var(--accent)" }}>[partner]</span> and
         will never change the data shown. Rankings follow receipts, not commissions.

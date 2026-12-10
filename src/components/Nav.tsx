@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+
 const LINKS: { r: string; label: string }[] = [
   { r: "find", label: "Find a card" },
   { r: "cards", label: "Cards" },
@@ -9,16 +11,54 @@ const LINKS: { r: string; label: string }[] = [
 ];
 
 export default function Nav({ route, go }: { route: string; go: (r: string, p?: string) => void }) {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    setOpen(false);
+  }, [route]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   return (
-    <header style={{ borderBottom: "1px solid var(--line)", background: "var(--paper)", position: "sticky", top: 0, zIndex: 20 }}>
-      <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: 56 }}>
-        <a href="/" onClick={(e) => { e.preventDefault(); go("home"); }}
-           style={{ fontFamily: "var(--serif)", fontSize: 21, color: "var(--ink)" }}>cc.pulk1t.xyz</a>
-        <nav style={{ display: "flex", gap: 20 }}>
+    <header className="site-header">
+      <div className="container nav-bar">
+        <a
+          className="nav-brand"
+          href="/"
+          onClick={(e) => { e.preventDefault(); go("home"); }}
+        >
+          cc.pulk1t.xyz
+        </a>
+        <button
+          type="button"
+          className="nav-toggle"
+          aria-expanded={open}
+          aria-controls="nav-panel"
+          aria-label={open ? "Close menu" : "Open menu"}
+          onClick={() => setOpen((o) => !o)}
+        >
+          <span className="nav-toggle-bars" data-open={open ? "true" : "false"} aria-hidden="true" />
+          {open ? "Close" : "Menu"}
+        </button>
+        <nav id="nav-panel" className={`nav-links${open ? " open" : ""}`} aria-label="Sections">
           {LINKS.map((l) => (
-            <a key={l.r} href={l.r === "home" ? "/" : `/${l.r}`}
-               onClick={(e) => { e.preventDefault(); go(l.r); }}
-               style={{ fontSize: 13.5, color: route === l.r ? "var(--ink)" : "var(--paper-faint)", fontWeight: route === l.r ? 600 : 400, textDecoration: "none" }}>
+            <a
+              key={l.r}
+              href={`/${l.r}`}
+              aria-current={route === l.r ? "page" : undefined}
+              onClick={(e) => { e.preventDefault(); go(l.r); }}
+            >
               {l.label}
             </a>
           ))}

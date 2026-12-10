@@ -31,9 +31,11 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
 
   if (!card) {
     return (
-      <div className="container section">
-        <h2>Card not found</h2>
-        <p className="lede">No card at /cards/{bank}/{slug}. <a href="/cards" onClick={(e) => { e.preventDefault(); go("cards"); }}>Browse all cards</a>.</p>
+      <div className="container page">
+        <div className="section">
+          <h2>Card not found</h2>
+          <p className="lede">No card at /cards/{bank}/{slug}. <a href="/cards" onClick={(e) => { e.preventDefault(); go("cards"); }}>Browse all cards</a>.</p>
+        </div>
       </div>
     );
   }
@@ -42,34 +44,34 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
   const v = valueCard(c, { offline: spend });
 
   return (
-    <div className="container">
-      <nav className="crumbs">
+    <div className="container page">
+      <nav className="crumbs" aria-label="Breadcrumb">
         <a href="/" onClick={(e) => { e.preventDefault(); go("home"); }}>Home</a>
         <span className="sep">/</span>
         <a href="/cards" onClick={(e) => { e.preventDefault(); go("cards"); }}>Cards</a>
         <span className="sep">/</span>
         <span>{c.issuer}</span>
         <span className="sep">/</span>
-        <span style={{ color: "var(--ink)" }}>{c.name}</span>
+        <span className="here">{c.name}</span>
       </nav>
 
       <motion.header
+        className="card-head"
         initial={reduce ? false : { opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        style={{ display: "grid", gridTemplateColumns: c.image ? "minmax(0,1fr) 320px" : "1fr", gap: 36, alignItems: "start" }}
       >
         <div>
           <p className="kicker">{c.issuer} · {c.network}</p>
-          <h1 style={{ fontSize: "clamp(30px,4.5vw,46px)", lineHeight: 1.05, margin: "8px 0 10px" }}>{c.name}</h1>
+          <h1>{c.name}</h1>
           <p style={{ color: "var(--paper-dim)", maxWidth: 560 }}>{c.rewards?.summary}</p>
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 14 }}>
+          <div className="tag-row">
             {c.tags.map((t) => <span className="tag" key={t}>{t}</span>)}
           </div>
         </div>
         {c.image && (
-          <figure style={{ margin: 0 }}>
-            <img src={c.image.file} alt={c.image.alt} style={{ width: "100%", borderRadius: 10, border: "1px solid var(--line)", background: "#fff" }} />
+          <figure className="card-art">
+            <img src={c.image.file} alt={c.image.alt} />
             <figcaption className="note" style={{ marginTop: 6 }}>
               Image: {c.image.credit}. <a href={c.image.source} target="_blank" rel="noreferrer">Source</a>.
             </figcaption>
@@ -121,12 +123,13 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
           <h2>What your spend is worth</h2>
           {c.earn ? (
             <>
-              <p className="lede">
+              <p className="spend-line">
                 Base value: <strong className="mono">{c.earn.rates.default ?? "—"}% back</strong> on general spend under the stated assumptions.
                 Monthly spend <input
+                  className="spend-input"
                   type="number" min={0} step={1000} value={spend}
+                  aria-label="Monthly spend in rupees"
                   onChange={(e) => setSpend(Math.max(0, Number(e.target.value) || 0))}
-                  style={{ width: 110, margin: "0 6px", padding: "4px 8px", fontFamily: "var(--mono)", fontSize: 13, border: "1px solid var(--line)", borderRadius: 6 }}
                 /> ₹: <strong className="mono">{inr(v.monthlyRewards)}/month</strong>, <strong className="mono">{inr(v.netYearly)}/year</strong> net of fee + GST.
               </p>
               <div className="assume">
@@ -152,21 +155,31 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
       {related.length > 0 && (
         <section className="section">
           <h2>More from {c.issuer}</h2>
-          <table className="rtable">
-            <tbody>
-              {related.map((r) => (
-                <tr key={r.id}>
-                  <td><a href={`/cards/${r.bankSlug}/${r.slug}`} onClick={(e) => { e.preventDefault(); go("card", `${r.bankSlug}/${r.slug}`); }} style={{ color: "var(--ink)", fontWeight: 600 }}>{r.name}</a></td>
-                  <td className="num">{feeLabel(r)}</td>
-                  <td className="num">{perHundredFor(r) !== null ? `${perHundredFor(r)}% base` : "—"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <div className="table-wrap">
+            <table className="rtable rtable-stack">
+              <tbody>
+                {related.map((r) => (
+                  <tr key={r.id}>
+                    <td className="row-head">
+                      <a
+                        className="row-link"
+                        href={`/cards/${r.bankSlug}/${r.slug}`}
+                        onClick={(e) => { e.preventDefault(); go("card", `${r.bankSlug}/${r.slug}`); }}
+                      >
+                        {r.name}
+                      </a>
+                    </td>
+                    <td className="num" data-label="Fee">{feeLabel(r)}</td>
+                    <td className="num" data-label="Base value">{perHundredFor(r) !== null ? `${perHundredFor(r)}% base` : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
       )}
 
-      <p style={{ margin: "30px 0 10px" }}>
+      <p style={{ margin: "26px 0 10px" }}>
         <a className="btn ghost" href="/find" onClick={(e) => { e.preventDefault(); go("find"); }}>Rank this card against your spending</a>
       </p>
     </div>

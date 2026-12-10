@@ -24,8 +24,8 @@ export default function Home({ go }: { go: (r: string, p?: string) => void }) {
               Net value depends on where you spend. The base column is the effective rupee return on general
               spend under each card's stated assumptions. Open a card for fees, waivers, caps, exclusions and receipts.
             </p>
-            <div style={{ overflowX: "auto" }}>
-              <table className="rtable">
+            <div className="table-wrap">
+              <table className="rtable rtable-stack">
                 <thead>
                   <tr>
                     <th>Card</th><th>Issuer</th><th>Fee</th><th>Base value</th><th>Forex</th><th>Lounge</th>
@@ -33,16 +33,22 @@ export default function Home({ go }: { go: (r: string, p?: string) => void }) {
                 </thead>
                 <tbody>
                   {cards.map((c) => (
-                    <tr key={c.id} style={{ cursor: "pointer" }} onClick={() => go("card", `${c.bankSlug}/${c.slug}`)}>
-                      <td>
-                        <a href={`/cards/${c.bankSlug}/${c.slug}`} onClick={(e) => e.preventDefault()} style={{ color: "var(--ink)", fontWeight: 600 }}>{c.name}</a>
+                    <tr key={c.id} onClick={() => go("card", `${c.bankSlug}/${c.slug}`)}>
+                      <td className="row-head">
+                        <a
+                          className="row-link"
+                          href={`/cards/${c.bankSlug}/${c.slug}`}
+                          onClick={(e) => e.preventDefault()}
+                        >
+                          {c.name}
+                        </a>
                         <span className="sub">{c.rewards?.rate?.slice(0, 80) ?? ""}</span>
                       </td>
-                      <td>{c.issuer}</td>
-                      <td className="num">{feeLabel(c)}</td>
-                      <td className="num">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
-                      <td className="num">{typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—"}</td>
-                      <td>{c.lounge?.domestic ? "Yes" : "—"}</td>
+                      <td data-label="Issuer">{c.issuer}</td>
+                      <td className="num" data-label="Fee">{feeLabel(c)}</td>
+                      <td className="num" data-label="Base value">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
+                      <td className="num" data-label="Forex">{typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—"}</td>
+                      <td data-label="Lounge">{c.lounge?.domestic ? "Yes" : "—"}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -51,17 +57,16 @@ export default function Home({ go }: { go: (r: string, p?: string) => void }) {
           </section>
         </Reveal>
 
-        <section className="section" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 14 }}>
+        <section className="section grid-tiles">
           {[
             { r: "find", t: "Find your card", d: "Enter monthly spend by category; cards ranked by net rupee value after fees and GST." },
             { r: "compare", t: "Compare", d: "Two cards side by side: fees, rewards, lounge, forex, with receipts." },
             { r: "ask", t: "Ask", d: "Questions from r/CreditCardsIndia, answered from the sourced dataset." },
             { r: "changes", t: "Changes log", d: "Verified devaluations and fee changes, newest first." },
           ].map((x) => (
-            <a key={x.r} href={`/${x.r}`} onClick={(e) => { e.preventDefault(); go(x.r); }}
-               style={{ display: "block", border: "1px solid var(--line)", borderRadius: 10, padding: "16px 18px", background: "#fff", color: "var(--ink)" }}>
-              <strong style={{ display: "block", marginBottom: 4 }}>{x.t}</strong>
-              <span style={{ fontSize: 13, color: "var(--paper-dim)" }}>{x.d}</span>
+            <a key={x.r} className="tile" href={`/${x.r}`} onClick={(e) => { e.preventDefault(); go(x.r); }}>
+              <strong>{x.t}</strong>
+              <span>{x.d}</span>
             </a>
           ))}
         </section>
