@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-10",
     "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed."
   },
   "cards": [
@@ -2735,6 +2735,1307 @@
         "Small finance bank customers"
       ],
       "earn": null,
+      "image": null
+    },
+    {
+      "id": "kotak-white-reserve",
+      "slug": "kotak-white-reserve",
+      "bankSlug": "kotak",
+      "name": "Kotak White Reserve Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa / RuPay",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 12500,
+        "annual": 12500,
+        "waiver": "Annual fee waived on ₹10 lakh retail spends in the preceding anniversary year. Add-on cards free. Programme-linked fee waivers depend on retaining White Reserve programme eligibility.",
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-white-reserve.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "White Pass value on spend milestones; up to ₹2.5 lakh of White Pass value a year",
+        "summary": "No per-₹ reward rate: value lands as White Pass vouchers on crossing spend milestones, redeemable on premium brands, flights, hotels or as cashback. Unlimited lounge access at 1,000+ airports for primary and add-on cards, Club Marriott membership, 2 golf rounds a month, concierge, 1% fuel surcharge waiver (₹400-₹7,500, max ₹4,500 a year).",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "Unlimited, primary and add-on cardholders",
+        "international": "Unlimited at 1,000+ airports worldwide; guest visits after complimentary access are charged at US$35 per guest per visit",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 2,
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-white-reserve.pdf",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "Club Marriott membership across 350 hotels and 1,000 restaurants in Asia Pacific (first year).",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "White Pass value credited on crossing spend milestones, up to ₹2.5 lakh a year. The issuer does not publish the milestone table on the card page; only one White or White Reserve card per customer earns White Pass.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "golf",
+        "milestone"
+      ],
+      "suits": [
+        "Very high spenders chasing White Pass vouchers",
+        "Travellers who want unlimited lounges for the family",
+        "Club Marriott users"
+      ],
+      "earn": null,
+      "image": null
+    },
+    {
+      "id": "kotak-solitaire",
+      "slug": "kotak-solitaire",
+      "bankSlug": "kotak",
+      "name": "Kotak Solitaire Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa Infinite",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 0,
+        "annual": 25000,
+        "waiver": "No joining fee. Annual fee ₹25,000; the issuer links a fee waiver to holding the Solitaire programme relationship rather than a spend threshold.",
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-solitaire.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "10 Air Miles per ₹100 on Kotak Unbox flight and hotel bookings; 3 Air Miles per ₹100 on other purchases",
+        "summary": "1 Air Mile = ₹1 when redeemed for flights and hotels on Kotak Unbox, ₹0.50 for vouchers. Unlimited domestic and international lounge access for primary and add-on cardholders, 4 guest visits a year, zero forex markup, 1% cash withdrawal fee, metal card, ITC and Elivaas stay offers.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "Unlimited for primary and add-on cardholders (₹2 validation charge at the lounge)",
+        "international": "Unlimited via Priority Pass for primary and add-on cardholders; US$1 validation charge, auto-reversed",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 0,
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-solitaire.pdf",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No Air Miles on rent, wallet, fuel, utility and telecom, insurance, education, government (except tax), digital gaming or international spends.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "travel",
+        "zero-forex"
+      ],
+      "suits": [
+        "High spenders who want unlimited lounges",
+        "Frequent international travellers (zero forex markup)",
+        "Kotak Unbox travel bookers at 10% back"
+      ],
+      "earn": {
+        "rates": {
+          "default": 3,
+          "travel": 10
+        },
+        "capNote": "Kotak Unbox travel earn capped at 1,00,000 Air Miles per statement cycle, then 3 per ₹100. No Air Miles on rent, wallet, fuel, utility, insurance, education, government (except tax), gaming or international spends.",
+        "assumptionNote": "3 Air Miles per ₹100 on other purchases and 10 per ₹100 on Kotak Unbox flight/hotel bookings; 1 Air Mile = ₹1 on Unbox travel redemptions (₹0.50 for vouchers), so 3% base and 10% on Unbox travel.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "kotak-league-platinum",
+      "slug": "kotak-league-platinum",
+      "bankSlug": "kotak",
+      "name": "Kotak League Platinum Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Annual fee waived on ₹50,000 retail spends in the preceding anniversary year.",
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "8 reward points per ₹150 on special categories and on all spends above ₹2 lakh a year; 4 points per ₹150 on other categories below ₹2 lakh",
+        "summary": "1 point = ₹0.10 (5,000 points worth ₹500 as the joining gift). Every 6 months: 4 PVR tickets or 10,000 points on ₹1.25 lakh spend, up to 8 tickets a year. 1% fuel surcharge waiver (₹500-₹4,000, max ₹3,500 a year) and railway surcharge waiver up to ₹500 a year.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "4 free PVR tickets or 10,000 reward points on ₹1,25,000 spend every 6 months (max 8 tickets a year).",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No points on fuel, wallet load, gaming, insurance, government, rent or education; utility spends earn only up to ₹35,000 a statement cycle.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "entry",
+        "rewards",
+        "movies"
+      ],
+      "suits": [
+        "Low-fee users who clear ₹50,000 for the waiver",
+        "PVR regulars (4 tickets every 6 months)",
+        "Special-category spenders (travel, departmental stores)"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.27
+        },
+        "capNote": "4 points per ₹150 (0.27%) on other categories up to ₹2 lakh annual spend, then 8 per ₹150 (0.53%). No points on fuel, wallet, gaming, insurance, government, rent or education.",
+        "assumptionNote": "1 reward point = ₹0.10 (issuer-stated: 5,000 points worth ₹500). 8 points per ₹150 = 0.53%, 4 per ₹150 = 0.27%.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "kotak-cashback-plus",
+      "slug": "kotak-cashback-plus",
+      "bankSlug": "kotak",
+      "name": "Kotak Cashback+ Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa / RuPay",
+      "tier": "mid",
+      "fee": {
+        "joining": 750,
+        "annual": 750,
+        "waiver": "Annual fee waived on ₹2 lakh retail spends in the preceding anniversary year.",
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-cashback-credit-card.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5% cashback on online groceries, food delivery, movie tickets and OTT; 3% on fuel; 0.5% unlimited on other eligible spends",
+        "summary": "1 point = ₹1, credited against the statement. Accelerated cashback capped at 750 points a billing cycle. RuPay variant also earns 0.5% on UPI on credit card. 1% fuel surcharge waiver on ₹500-₹4,000 transactions, max ₹3,500 a year.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-cashback-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No cashback on rent, B2B, utilities, insurance, education, government, wallet, online gaming or EMI.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-cashback-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "cashback",
+        "online",
+        "fuel"
+      ],
+      "suits": [
+        "Food delivery and grocery app regulars",
+        "Fuel spenders at 3%",
+        "People who want cash, not points"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "groceries": 5,
+          "food": 5,
+          "fuel": 3
+        },
+        "capNote": "Accelerated cashback capped at 750 points (₹750) per billing cycle. The 5% rate applies to online groceries, online food delivery, online movie tickets and OTT subscriptions only; offline grocery, dining and entertainment earn 0.5%. No cashback on rent, B2B, utilities, insurance, education, government, wallet, gaming or EMI.",
+        "assumptionNote": "Issuer states cashback in rupees: 0.5% base, 5% on online groceries/food/movies/OTT, 3% on fuel, so the rate is the cashback percentage itself.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-cashback-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "kotak-air-plus",
+      "slug": "kotak-air-plus",
+      "bankSlug": "kotak",
+      "name": "Kotak Air+ Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "Visa / Mastercard",
+      "tier": "premium",
+      "fee": {
+        "joining": 3000,
+        "annual": 3000,
+        "waiver": "Annual fee waived on ₹4 lakh retail spends in the preceding anniversary year; rent, wallet, utility, education and transport spends do not count.",
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-kotak-air-plus-cc.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 Air Miles per ₹100 on Kotak Unbox flight and hotel bookings; 2 Air Miles per ₹100 on regular purchases",
+        "summary": "1 Air Mile = ₹1 for flight and hotel bookings on Kotak Unbox; transferable to airline and hotel partners. 2,500 Air Miles on joining and 2,500 more on each renewal. 4 domestic lounge visits a year (2 a quarter). 1% fuel surcharge waiver, max ₹4,500 a year.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "4 complimentary domestic lounge visits a year for the primary cardholder (2 per calendar quarter, ₹2 validation charge)",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 2,
+        "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-kotak-air-plus-cc.pdf",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "2,500 Air Miles on joining (credited within 120 days of issuance on payment of joining fee) and 2,500 Air Miles on each renewal.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No Air Miles on utility and telecom, insurance, education, government, rent, fuel, wallet loading, EMI, online gaming, cash advance or international spends.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "lounge",
+        "miles"
+      ],
+      "suits": [
+        "Kotak Unbox travel bookers",
+        "Domestic flyers wanting 4 lounge visits",
+        "People who clear ₹4 lakh for the waiver"
+      ],
+      "earn": {
+        "rates": {
+          "default": 2,
+          "travel": 5
+        },
+        "capNote": "Accelerated Unbox travel earn capped at 15,000 Air Miles per statement cycle, then 2 per ₹100. No Air Miles on utility, insurance, education, government, rent, fuel, wallet, EMI, gaming, cash advance or international spends.",
+        "assumptionNote": "2 Air Miles per ₹100 base and 5 per ₹100 on Kotak Unbox flights/hotels; 1 Air Mile = ₹1 on Unbox travel redemptions, so 2% base and 5% on Unbox travel.",
+        "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "bobcard-premier",
+      "slug": "bobcard-premier",
+      "bankSlug": "bobcard",
+      "name": "BOBCARD Premier Credit Card",
+      "issuer": "BOBCARD (Bank of Baroda)",
+      "network": "Visa / RuPay",
+      "tier": "mid",
+      "fee": {
+        "joining": 0,
+        "annual": 1000,
+        "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹1,000 waived on ₹1,20,000 spend in the preceding anniversary year.",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on travel, international and dining spends (5X); 2 points per ₹100 on other categories",
+        "summary": "1 point = ₹0.25 as cashback. 5X capped at 2,000 points a statement cycle, regular rate after that. One complimentary airport lounge visit a quarter. 500 bonus points on ₹5,000 spend within 60 days. 1% fuel surcharge waiver (₹400-₹5,000, max ₹250 a cycle).",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "One complimentary airport lounge visit per quarter",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 bonus reward points on ₹5,000 or more spent within 60 days of card issuance.",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No reward points on fuel or on the issuer's excluded MCCs.",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "dining",
+        "lounge"
+      ],
+      "suits": [
+        "Travel and dining spenders at 2.5%",
+        "People who clear ₹1.2 lakh for the waiver",
+        "Occasional lounge users"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "travel": 2.5,
+          "intl": 2.5,
+          "food": 2.5
+        },
+        "capNote": "5X earn capped at 2,000 points per statement cycle on travel, international and dining. No points on fuel.",
+        "assumptionNote": "10 points per ₹100 on 5X categories and 2 per ₹100 otherwise; 1 point = ₹0.25 as cashback (issuer-stated), so 2.5% and 0.5%.",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/bobcard-premier.webp",
+        "alt": "BOBCARD Premier credit card face",
+        "credit": "BOBCARD",
+        "source": "https://www.bobcard.co.in/credit-card-types/premier",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "bobcard-select",
+      "slug": "bobcard-select",
+      "bankSlug": "bobcard",
+      "name": "BOBCARD Select Credit Card",
+      "issuer": "BOBCARD (Bank of Baroda)",
+      "network": "Visa / RuPay",
+      "tier": "mid",
+      "fee": {
+        "joining": 0,
+        "annual": 750,
+        "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹750 waived on ₹70,000 spend in the preceding anniversary year.",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹100 on online and dining spends (5X); 1 point per ₹100 on other categories",
+        "summary": "1 point = ₹0.20 as cashback. 5X capped at 1,000 points a statement cycle. 500 bonus points on ₹5,000 spend within 60 days. 1% fuel surcharge waiver (₹400-₹5,000, max ₹250 a cycle). Air accident cover ₹15 lakh.",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 reward points on ₹5,000 or more spent within 60 days of card issuance.",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No reward points on fuel or on the issuer's excluded MCCs.",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "online",
+        "dining",
+        "entry"
+      ],
+      "suits": [
+        "Online shoppers",
+        "Food delivery and dining spenders",
+        "Low-fee users clearing ₹70,000"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.2,
+          "online": 1.0,
+          "food": 1.0
+        },
+        "capNote": "5X earn capped at 1,000 points per statement cycle on online and dining. No points on fuel.",
+        "assumptionNote": "5 points per ₹100 on online and dining and 1 per ₹100 otherwise; 1 point = ₹0.20 as cashback (issuer-stated), so 1% and 0.2%.",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/bobcard-select.webp",
+        "alt": "BOBCARD Select credit card face",
+        "credit": "BOBCARD",
+        "source": "https://www.bobcard.co.in/credit-card-types/select",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "bobcard-prime",
+      "slug": "bobcard-prime",
+      "bankSlug": "bobcard",
+      "name": "BOBCARD Prime Credit Card",
+      "issuer": "BOBCARD (Bank of Baroda)",
+      "network": "RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Zero joining and annual fees (issuer-stated). Issued against a fixed deposit of ₹30,000 or more, without income proof.",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹100 on all spends",
+        "summary": "1 point = ₹0.20 as cashback. 500 reward points on ₹5,000 spend within 60 days. 1% fuel surcharge waiver (₹400-₹5,000, max ₹250 a cycle). Guaranteed issuance against a ₹30,000 fixed deposit.",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 reward points on ₹5,000 or more spent within 60 days of card issuance.",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No reward points on fuel or on the issuer's excluded MCCs.",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "lifetime-free",
+        "entry",
+        "secured"
+      ],
+      "suits": [
+        "First-card buyers without income proof",
+        "Fixed-deposit holders who want a card against it",
+        "People who refuse any fee"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.4
+        },
+        "capNote": "No reward points on fuel or on the issuer's excluded MCCs. Points redeem only as statement cashback.",
+        "assumptionNote": "2 reward points per ₹100 on all spends; 1 point = ₹0.20 as cashback (issuer-stated), so 0.4%.",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/bobcard-prime.webp",
+        "alt": "BOBCARD Prime credit card face",
+        "credit": "BOBCARD",
+        "source": "https://www.bobcard.co.in/credit-card-types/prime",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "bobcard-irctc",
+      "slug": "bobcard-irctc",
+      "bankSlug": "bobcard",
+      "name": "IRCTC BOBCARD Credit Card",
+      "issuer": "BOBCARD (Bank of Baroda)",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 500,
+        "annual": 350,
+        "waiver": "Joining ₹500 and annual ₹350. The issuer does not state a spend-based waiver on the card page; the MITC carries the full charge schedule.",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "40 reward points per ₹100 on IRCTC train bookings in peak booking windows (16 points otherwise); 4 points per ₹100 at departmental stores; 2 points per ₹100 on other spends",
+        "summary": "1 point = ₹0.25 (4 points = 1 IRCTC travel point). Peak windows: travel between 15 Jan-31 Mar and 15 Jul-15 Sep, on 1AC/2AC/3AC/CC/EC classes. Capped at 1,000 points a statement cycle. 4 railway lounge visits a year (1 a quarter). 1% fuel surcharge waiver (₹500-₹3,000, max ₹100 a statement).",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "4 complimentary railway lounge visits a year (1 per quarter) at partner railway lounges",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 joining bonus reward points on ₹5,000 spend within 60 days of card issuance.",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "Travel points credited 5 days after journey completion on a non-cancelled ticket, only on the primary cardholder's own fare.",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No reward points on fuel or on the issuer's excluded MCCs; UPI spends earn only the core rate.",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "rail",
+        "entry"
+      ],
+      "suits": [
+        "People who book train tickets on IRCTC regularly",
+        "Families travelling in peak windows",
+        "Departmental store shoppers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "travel": 10,
+          "groceries": 1
+        },
+        "capNote": "Capped at 1,000 points a statement cycle (250 IRCTC travel points). 40 points per ₹100 applies only in peak booking windows; 16 points (4%) otherwise. No points on fuel.",
+        "assumptionNote": "40 points per ₹100 on peak-window IRCTC bookings, 4 on departmental stores, 2 on other spends; 1 point = ₹0.25 (issuer-stated), so 10%, 1% and 0.5%.",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/bobcard-irctc.webp",
+        "alt": "IRCTC BOBCARD credit card face",
+        "credit": "BOBCARD",
+        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "indusind-pinnacle",
+      "slug": "indusind-pinnacle",
+      "bankSlug": "indusind",
+      "name": "IndusInd Bank Pinnacle Credit Card",
+      "issuer": "IndusInd Bank",
+      "network": "Mastercard",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 15000,
+        "annual": 0,
+        "waiver": "Joining fee ₹15,000, no annual fee. Lifetime free for Pinnacle Grande and Pioneer Legacy customers (issuer MITC).",
+        "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2.5 reward points per ₹100 on e-commerce, 1.5 on e-commerce travel and airline bookings, 1 on PoS, mail-order and standing instructions",
+        "summary": "Points redeem through IndusMoments for vouchers from Amazon, Flipkart, Uber, Ola and others, or as cash credit. One complimentary domestic lounge visit a quarter and one international Priority Pass visit a quarter. Golf and green-fee privileges, free movie ticket a month (capped ₹200). Welcome gift on select fee plans only.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "1 complimentary domestic lounge visit per calendar quarter (spend criteria tracked from 1 Apr 2026 for access from the Jul 2026 quarter)",
+        "international": "1 complimentary international lounge visit per calendar quarter via Priority Pass",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No reward points on fuel transactions; select merchant categories are excluded from the rewards programme.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "golf"
+      ],
+      "suits": [
+        "High spenders who shop online (2.5 points per ₹100)",
+        "Travellers using Priority Pass quarterly",
+        "People who want a low annual fee on a premium card"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.4,
+          "online": 1.0,
+          "travel": 0.6
+        },
+        "capNote": "E-commerce 2.5 points per ₹100, e-commerce travel and airline 1.5, PoS 1. No points on fuel; select MCCs excluded.",
+        "assumptionNote": "2.5 points per ₹100 on e-commerce, 1.5 on e-commerce travel, 1 on PoS. Points taken at ₹0.40 each, the IndusMoments cash-credit value the issuer states on its Tiger card page; the Pinnacle page does not restate it, so 1%, 0.6% and 0.4%.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/indusind-pinnacle.webp",
+        "alt": "IndusInd Bank Pinnacle credit card face",
+        "credit": "IndusInd Bank",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "indusind-eazydiner-platinum",
+      "slug": "indusind-eazydiner-platinum",
+      "bankSlug": "indusind",
+      "name": "EazyDiner IndusInd Bank Platinum Credit Card",
+      "issuer": "IndusInd Bank",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: no joining and no annual fee (issuer MITC and card page).",
+        "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹100 on spends except fuel, insurance, rent, utility and government; 0.7 points per ₹100 on those",
+        "summary": "1 point = ₹0.20 when redeemed through PayEazy against a restaurant bill. 500 welcome EazyPoints. 2,000 reward points on ₹30,000 spend every 90 days (dining spends do not count toward the milestone). Dining offers on the EazyDiner platform.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 welcome bonus EazyPoints.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "2,000 reward points on ₹30,000 spend every 90 days; dining spends are excluded from the milestone.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "0.7 points per ₹100 on insurance, rent, utility and government spends instead of the 2-point rate.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "lifetime-free",
+        "dining",
+        "entry"
+      ],
+      "suits": [
+        "People who eat out and book through EazyDiner",
+        "Fee-averse first-card users",
+        "Low spenders who still want reward points"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.4
+        },
+        "capNote": "0.7 points per ₹100 (0.14%) on insurance, rent, utility and government spends instead of 2.",
+        "assumptionNote": "2 reward points per ₹100 on most spends; 1 point = ₹0.20 when redeemed through PayEazy (issuer-stated), so 0.4%.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "indusind-tiger",
+      "slug": "indusind-tiger",
+      "bankSlug": "indusind",
+      "name": "IndusInd Bank Tiger Credit Card",
+      "issuer": "IndusInd Bank",
+      "network": "Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free: no joining and no annual fee (issuer MITC).",
+        "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "1 reward point per ₹100, with up to 6X accelerated points as annual spend crosses slabs",
+        "summary": "1 point = ₹0.40 as cash credit, or 4 points = 1 KrisFlyer mile. Points also redeem for vouchers on IndusMoments. 2 domestic lounge visits a quarter and 2 international visits a year via Priority Pass. 1.5% foreign currency markup. Cash redemption capped at 5,000 points a calendar month.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic lounge visits per quarter",
+        "international": "2 complimentary international lounge visits a year via Priority Pass",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 1.5,
+        "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No accelerated points on fuel, utility bills, insurance, government services, education, real estate or rent; fuel earns no points at all.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "lifetime-free",
+        "entry",
+        "lounge"
+      ],
+      "suits": [
+        "Fee-averse spenders who still want lounges",
+        "People who convert points to KrisFlyer",
+        "Moderate spenders chasing the accelerated slabs"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.4
+        },
+        "capNote": "Accelerated multiplier rises with annual spend slabs, up to 6X. Cash redemption capped at 5,000 points a calendar month. Fuel earns nothing.",
+        "assumptionNote": "1 reward point per ₹100 base; 1 point = ₹0.40 as cash credit (issuer-stated), so 0.4% before the slab multipliers.",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+        "fetched": "2026-12-10"
+      },
+      "image": {
+        "file": "/images/cards/indusind-tiger.webp",
+        "alt": "IndusInd Bank Tiger credit card face",
+        "credit": "IndusInd Bank",
+        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "au-zenith-plus",
+      "slug": "au-zenith-plus",
+      "bankSlug": "au",
+      "name": "AU Bank Zenith+ Credit Card",
+      "issuer": "AU Small Finance Bank",
+      "network": "Visa Infinite",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 4999,
+        "annual": 4999,
+        "waiver": "Joining and annual fee ₹4,999 + taxes. Annual fee waived from the second year on ₹8 lakh net retail spends in the preceding anniversary year.",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2 reward points per ₹100 on travel and dining; 1 point per ₹100 on other categories",
+        "summary": "1 point = ₹1 on AU Rewardz, ₹0.50 at partner merchants. 5,000 points or a ₹5,000 brand voucher as the welcome benefit. 1,000 points on ₹75,000 retail spend a statement cycle. 16 domestic and 16 international lounge visits a year, 4 airport meet-and-assist services, up to 16 buy-one-get-one movie tickets on BookMyShow, 8 golf games or lessons, Taj Epicure Preferred membership.",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "16 complimentary domestic lounge visits a year (4 per quarter)",
+        "international": "16 complimentary international lounge visits a year (4 per quarter) via Priority Pass; 4 airport meet-and-assist services a year",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 0,
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "Brand voucher worth ₹5,000 or 5,000 reward points, credited after card activation.",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "1,000 reward points on ₹75,000 retail spend a statement cycle (utility, insurance, transport, rent, education, government, fuel, cash, international and EMI spends excluded).",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "Cash, EMI, fuel, transport, BBPS, quasi-cash and all international transactions earn no points; utility, insurance, education, government and rent spends are capped at 1,000 points.",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "zero-forex",
+        "golf"
+      ],
+      "suits": [
+        "Frequent travellers who want zero forex markup",
+        "People who will use 32 lounge visits a year",
+        "Golfers and moviegoers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1,
+          "travel": 2,
+          "food": 2
+        },
+        "capNote": "Utility, insurance, education, government and rent capped at 1,000 points. No points on cash, EMI, fuel, transport, BBPS, quasi-cash or international spends.",
+        "assumptionNote": "2 points per ₹100 on travel and dining, 1 per ₹100 otherwise; 1 point = ₹1 on AU Rewardz (issuer-stated on this card page), so 2% and 1%.",
+        "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "au-zenith",
+      "slug": "au-zenith",
+      "bankSlug": "au",
+      "name": "AU Bank Zenith Credit Card",
+      "issuer": "AU Small Finance Bank",
+      "network": "Visa",
+      "tier": "premium",
+      "fee": {
+        "annual": 7999,
+        "waiver": "Annual membership fee ₹7,999 + taxes. First-year fee waived on ₹1,25,000 retail spend within 90 days of set-up; from the second year, waived on ₹5 lakh retail spend in the preceding anniversary year.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹100 on dining at standalone restaurants, international spends, grocery and departmental stores; 3 points per ₹100 on other categories; 1 point per ₹100 on insurance and utility",
+        "summary": "1 point = ₹1 on AU Rewardz. 1,000 bonus points on ₹50,000 retail spend a statement cycle, 2,500 on a birthday transaction. 8 domestic and 8 international lounge visits a year (2 a quarter, domestic access needs ₹50,000 prior-quarter spend). 1% fuel surcharge waiver up to ₹1,000 a statement cycle. Concierge, ITC and Elivaas stay offers.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "8 complimentary domestic lounge visits a year (2 per quarter; requires ₹50,000 retail spend in the preceding calendar quarter)",
+        "international": "8 complimentary international lounge visits a year (2 per quarter) via Priority Pass",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 3.49,
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "1,000 bonus reward points on ₹50,000 or more retail spend in a statement cycle; 2,500 bonus points on a birthday transaction.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No points on cash, rent, education and government, EMI, fuel, BBPS, transport or quasi-cash; utility and telecom capped at 100 points a transaction and dining at 5,000 points a statement cycle.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "dining"
+      ],
+      "suits": [
+        "Dining and grocery spenders at 5%",
+        "Travellers who will use 16 lounge visits",
+        "High spenders who clear the ₹5 lakh waiver"
+      ],
+      "earn": {
+        "rates": {
+          "default": 3,
+          "food": 5,
+          "groceries": 5,
+          "intl": 5
+        },
+        "capNote": "Dining capped at 5,000 points a statement cycle; utility and telecom capped at 100 points a transaction. No points on cash, rent, education, government, EMI, fuel, BBPS, transport or quasi-cash.",
+        "assumptionNote": "5 points per ₹100 on dining, international, grocery and departmental stores, 3 on other categories, 1 on insurance and utility; 1 point = ₹1 on AU Rewardz (issuer-stated on the Zenith+ page), so 5%, 3% and 1%.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "au-vetta",
+      "slug": "au-vetta",
+      "bankSlug": "au",
+      "name": "AU Bank Vetta Credit Card",
+      "issuer": "AU Small Finance Bank",
+      "network": "Visa",
+      "tier": "premium",
+      "fee": {
+        "annual": 2999,
+        "waiver": "Annual membership fee ₹2,999 + taxes. First-year fee waived on ₹40,000 retail spend within 90 days of set-up; from the second year, waived on ₹1,50,000 retail spend in the preceding anniversary year.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "4 reward points per ₹100 on grocery and departmental stores; 2 points per ₹100 on other categories; 1 point per ₹100 on insurance, utility and telecom",
+        "summary": "1 point = ₹1 on AU Rewardz. 500 bonus points on ₹50,000 retail spend a quarter and another 1,000 on ₹1 lakh a quarter; ₹1,000 in vouchers on ₹2.5 lakh a year. 1,000 points on a birthday transaction. 1 domestic lounge visit a quarter (₹50,000 quarterly spend from 10 Apr 2026), 4 international visits a year, 2 railway lounge visits a quarter. Times Prime membership, air accident cover ₹50 lakh.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "1 complimentary domestic lounge visit per calendar quarter (requires ₹50,000 spend in the quarter from 10 Apr 2026)",
+        "international": "4 complimentary international lounge visits a year (1 per quarter) via Priority Pass",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 3.49,
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "Quarterly: 500 bonus points on ₹50,000 retail spend and another 1,000 on ₹1 lakh. Yearly: ₹1,000 in vouchers on ₹2.5 lakh retail spend. 1,000 points on a birthday transaction.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No points on cash, rent, education and government, EMI, fuel, BBPS, transport or quasi-cash; utility and telecom capped at 100 points a transaction.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "grocery"
+      ],
+      "suits": [
+        "Grocery and departmental store spenders at 4%",
+        "People who clear ₹1.5 lakh for the waiver",
+        "Travellers wanting international lounges"
+      ],
+      "earn": {
+        "rates": {
+          "default": 2,
+          "groceries": 4
+        },
+        "capNote": "Utility and telecom capped at 100 points a transaction. No points on cash, rent, education, government, EMI, fuel, BBPS, transport or quasi-cash.",
+        "assumptionNote": "4 points per ₹100 on grocery and departmental stores, 2 on other categories, 1 on insurance and utility; 1 point = ₹1 on AU Rewardz (issuer-stated on the Zenith+ page), so 4%, 2% and 1%.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "au-altura-plus",
+      "slug": "au-altura-plus",
+      "bankSlug": "au",
+      "name": "AU Bank Altura Plus Credit Card",
+      "issuer": "AU Small Finance Bank",
+      "network": "Visa / RuPay",
+      "tier": "entry",
+      "fee": {
+        "annual": 499,
+        "waiver": "Annual membership fee ₹499 + GST. First-year fee waived on ₹20,000 retail spend within 90 days of set-up; from the second year, waived on ₹80,000 retail spend in the preceding anniversary year.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "1.5% cashback on offline POS spends up to ₹100 a month, then 1 reward point per ₹100; 2 reward points per ₹100 online",
+        "summary": "Cashback capped at ₹100 a statement month across POS merchants; after that, 1 point per ₹100. 500 bonus points on ₹20,000 retail spend in a calendar month. 8 complimentary IRCTC railway lounge visits a year for the cardholder and family. 1% fuel surcharge waiver up to ₹100 (₹400-₹5,000).",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "8 complimentary IRCTC railway lounge visits a year at major railway stations",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "500 bonus reward points on ₹20,000 or more retail spend in a calendar month.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No points on cash, rent, education and government, EMI, fuel, BBPS or quasi-cash; utility and telecom capped at 100 points a transaction; transport MCCs stop earning from 1 Apr 2026.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "entry",
+        "cashback",
+        "rail"
+      ],
+      "suits": [
+        "Offline shoppers who want cashback",
+        "Rail travellers who want lounge access",
+        "Low spenders clearing ₹80,000 for the waiver"
+      ],
+      "earn": {
+        "rates": {
+          "default": 1.5,
+          "online": 2
+        },
+        "capNote": "Cashback capped at ₹100 a statement month; beyond the cap, 1 point per ₹100 (1%). Utility and telecom capped at 100 points a transaction.",
+        "assumptionNote": "1.5% cashback on offline POS spends (capped at ₹100 a month) and 2 points per ₹100 online; points taken at ₹1 each on AU Rewardz, so 2% online.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "rbl-platinum-maxima-plus",
+      "slug": "rbl-platinum-maxima-plus",
+      "bankSlug": "rbl",
+      "name": "RBL Bank Platinum Maxima Plus Credit Card",
+      "issuer": "RBL Bank",
+      "network": "Mastercard / Visa",
+      "tier": "premium",
+      "fee": {
+        "annual": 2500,
+        "waiver": "Annual membership fee ₹2,500 + GST. The issuer does not state a spend-based waiver on the card page; a ₹99 + GST reward redemption fee applies per redemption day.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on dining, entertainment, grocery and international spends (5X); 2 points per ₹100 on other purchases",
+        "summary": "1 point = up to ₹0.25. 10,000 points as welcome benefit (spend within 30 days and pay the fee by the due date). 5X capped at 1,000 points a month. Milestones: 10,000 points at ₹2 lakh, another 10,000 at ₹3.5 lakh and another 10,000 at ₹5 lakh annual spend. 2 domestic lounge visits a quarter on ₹35,000 prior-quarter spend. One BookMyShow ticket up to ₹200 a month.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "2 complimentary domestic airport lounge visits per quarter, subject to ₹35,000 spend in the previous calendar quarter",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "10,000 reward points, credited within 60 days when the card is used within 30 days of issuance and the fee is paid by the due date.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "10,000 points at ₹2 lakh annual spend, another 10,000 at ₹3.5 lakh and another 10,000 at ₹5 lakh.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "From 1 Dec 2026 no points or milestones on fuel and auto, insurance, railways, quasi-cash, education, wallets, government, contracted services, cash, miscellaneous and EMI conversions; the 5X rate does not apply to utility or rent.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "dining",
+        "lounge"
+      ],
+      "suits": [
+        "Dining and grocery spenders at 2.5%",
+        "People who will hit the ₹2-5 lakh milestones",
+        "Lounge users with steady quarterly spend"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "food": 2.5,
+          "groceries": 2.5,
+          "intl": 2.5
+        },
+        "capNote": "5X capped at 1,000 points a month on dining, entertainment, grocery and international. Excluded MCCs earn nothing from 1 Dec 2026.",
+        "assumptionNote": "10 points per ₹100 on 5X categories and 2 per ₹100 otherwise; 1 point taken at ₹0.25, the top redemption value RBL states on its Shoprite card page, so 2.5% and 0.5%.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "rbl-cookies",
+      "slug": "rbl-cookies",
+      "bankSlug": "rbl",
+      "name": "RBL Bank Cookies Credit Card",
+      "issuer": "RBL Bank",
+      "network": "Mastercard / Visa",
+      "tier": "mid",
+      "fee": {
+        "annual": 1200,
+        "waiver": "Monthly membership fee ₹100 + GST (₹1,200 a year). The next month's fee is waived if you spend ₹5,000 or more on eligible categories in a calendar month.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "1 reward point per ₹100 on eligible categories; 5X points on online spends",
+        "summary": "Redeem up to ₹0.20 a point. 10% cashback on Zomato, Myntra and Uber, capped at ₹900 a calendar month and ₹300 a brand. ₹1,000 welcome voucher (Croma, Myntra, Amazon, Flipkart or Shoppers Stop). Milestone vouchers of ₹1,000 and ₹5,000 at ₹2 lakh and ₹5 lakh spend. 10% instant discount up to ₹300 a month on BookMyShow. Fuel surcharge waiver up to ₹150 a month.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "₹1,000 gift voucher on a transaction within 30 days of issuance, for full-fee cardholders.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "Vouchers worth ₹1,000 at ₹2 lakh and ₹5,000 at ₹5 lakh spend in a membership year.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "From 1 Dec 2026 no points, cashback, milestones or spend-based fee waiver on fuel and auto, insurance, quasi-cash, education, wallets, government, contracted services, cash, miscellaneous and EMI conversions.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "online",
+        "cashback",
+        "food"
+      ],
+      "suits": [
+        "Zomato, Myntra and Uber regulars (10% back)",
+        "Online shoppers (5X points)",
+        "People who spend ₹5,000 a month to zero the fee"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.2,
+          "online": 1.0
+        },
+        "capNote": "5X on online spends. Brand cashback capped at ₹900 a calendar month (₹300 per brand). Excluded MCCs earn nothing from 1 Dec 2026.",
+        "assumptionNote": "1 point per ₹100 base and 5X on online spends; the issuer states redemption up to ₹0.20 a point, so 0.2% base and 1% online.",
+        "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "sc-ultimate",
+      "slug": "sc-ultimate",
+      "bankSlug": "sc",
+      "name": "Standard Chartered Ultimate Credit Card",
+      "issuer": "Standard Chartered",
+      "network": "Mastercard",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 5000,
+        "annual": 5000,
+        "waiver": "Joining fee ₹5,000 and renewal fee ₹5,000. The issuer does not state a spend-based waiver on the card page; 6,000 reward points worth ₹6,000 are credited on payment of the joining fee.",
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹150 on all spends, with 1 point = ₹1",
+        "summary": "3.33% back on everyday spend at ₹1 a point. 5% cashback on duty-free spends. 4 domestic lounge visits a calendar quarter and 1 international visit a month with Priority Pass (₹20,000 prior-month spend). Complimentary golf, ₹1 crore overseas air accident cover and US$25,000 medical cover. Lifetime free supplementary cards.",
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "4 complimentary domestic lounge visits per calendar quarter",
+        "international": "1 complimentary international lounge visit per month via Priority Pass, subject to ₹20,000 spend in the previous month",
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 2,
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "6,000 reward points worth ₹6,000 on payment of the joining fee.",
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "golf"
+      ],
+      "suits": [
+        "People who want a flat 3.33% back",
+        "Frequent domestic flyers",
+        "Anyone redeeming points at ₹1 each for vouchers"
+      ],
+      "earn": {
+        "rates": {
+          "default": 3.33
+        },
+        "capNote": "Flat rate; no category caps stated on the card page. 5% cashback on duty-free spends is separate from the points rate.",
+        "assumptionNote": "5 reward points per ₹150 on all spends and 1 point = ₹1 (issuer-stated), so 3.33%.",
+        "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "sc-rewards",
+      "slug": "sc-rewards",
+      "bankSlug": "sc",
+      "name": "Standard Chartered Rewards Credit Card",
+      "issuer": "Standard Chartered",
+      "network": "Mastercard",
+      "tier": "mid",
+      "fee": {
+        "joining": 0,
+        "annual": 1000,
+        "waiver": "No joining fee. Annual fee ₹1,000 + GST from the second year, reversed on ₹1,50,000 spend in the previous year; otherwise 4,000 reward points are credited on payment of the fee.",
+        "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "4 reward points per ₹150 on retail spends, plus 4 bonus points per ₹150 on monthly retail spend above ₹20,000",
+        "summary": "1 point = ₹0.25 on the rewards catalogue, ₹0.20 against statement outstanding. Bonus points capped at 2,000 a statement cycle. 1 point per ₹150 on government and insurance. 1 domestic lounge visit a calendar quarter. 1% fuel surcharge waiver.",
+        "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "1 complimentary domestic lounge visit per calendar quarter (4 a year)",
+        "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "No points on fuel or cash withdrawals; government and insurance earn 1 point per ₹150 instead of 4.",
+        "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "rewards",
+        "entry",
+        "lounge"
+      ],
+      "suits": [
+        "People spending over ₹20,000 a month (double points)",
+        "Low-fee users who clear ₹1.5 lakh for the waiver",
+        "Domestic lounge users"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.67
+        },
+        "capNote": "Bonus 4 points per ₹150 above ₹20,000 monthly retail spend, capped at 2,000 bonus points a statement cycle. No points on fuel or cash advances.",
+        "assumptionNote": "4 reward points per ₹150 on retail spend; 1 point = ₹0.25 on the catalogue (issuer-stated in the card FAQ), so 0.67%. Bonus spend doubles it up to the monthly cap.",
+        "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "sc-platinum-rewards",
+      "slug": "sc-platinum-rewards",
+      "bankSlug": "sc",
+      "name": "Standard Chartered Platinum Rewards Credit Card",
+      "issuer": "Standard Chartered",
+      "network": "Visa",
+      "tier": "entry",
+      "fee": {
+        "joining": 250,
+        "annual": 250,
+        "waiver": "Marketed lifetime free: no joining or annual fee if you spend ₹500 or more within 30 days of issuance; otherwise a one-time ₹250 + GST applies. The issuer's FAQ lists first-year and renewal fee at ₹250 each, with the renewal fee reversed on ₹60,000 spend in the year.",
+        "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹150 on dining and fuel; 1 point per ₹150 on other categories",
+        "summary": "No monthly cap on the 5X dining and fuel earn. Points redeem for vouchers and gift cards through the 360° rewards catalogue. 100% cashback up to ₹500 on restaurant spends in the first 90 days. Supplementary cards free.",
+        "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
+        "fetched": "2026-12-10"
+      },
+      "exclusions": {
+        "summary": "Fuel earns 5X points but no fuel surcharge waiver is stated for this card; government and other spends earn the 1X rate.",
+        "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "entry",
+        "dining",
+        "fuel"
+      ],
+      "suits": [
+        "Dining and fuel spenders at 5X",
+        "First-card buyers who want a free card",
+        "People who spend ₹500 in the first month"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.17,
+          "food": 0.83,
+          "fuel": 0.83
+        },
+        "capNote": "No monthly cap on the 5X dining and fuel earn. Other categories earn 1 point per ₹150.",
+        "assumptionNote": "5 points per ₹150 on dining and fuel and 1 per ₹150 elsewhere; 1 point taken at ₹0.25, the catalogue value Standard Chartered states on its Rewards card, so 0.83% and 0.17%.",
+        "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
+        "fetched": "2026-12-10"
+      },
+      "image": null
+    },
+    {
+      "id": "sc-manhattan-platinum",
+      "slug": "sc-manhattan-platinum",
+      "bankSlug": "sc",
+      "name": "Standard Chartered Manhattan Platinum Credit Card",
+      "issuer": "Standard Chartered",
+      "network": "Visa",
+      "tier": "mid",
+      "fee": {
+        "joining": 999,
+        "annual": 999,
+        "waiver": "Joining fee ₹999 + GST and annual fee ₹999 + GST from the second year; the renewal fee is reversed on spends above ₹1,20,000 in the previous year. 5,000 reward points on payment of the joining fee.",
+        "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5% cashback on supermarket, grocery and departmental store spends; 3 reward points per ₹150 on other spends",
+        "summary": "The issuer illustrates ₹6,000 cashback on ₹1.5 lakh of grocery, supermarket and departmental store spend a year. Points redeem on the 360° rewards portal. 5,000 reward points on payment of the joining fee.",
+        "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "5,000 reward points on payment of the joining fee.",
+        "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "groceries",
+        "cashback",
+        "mid"
+      ],
+      "suits": [
+        "Supermarket and grocery spenders at 5%",
+        "People who clear ₹1.2 lakh for the waiver",
+        "Households consolidating grocery spend on one card"
+      ],
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "groceries": 5
+        },
+        "capNote": "5% cashback applies to supermarket, grocery and departmental store MCCs; other spends earn 3 points per ₹150.",
+        "assumptionNote": "3 reward points per ₹150 on other spends; 1 point taken at ₹0.25, the catalogue value Standard Chartered states on its Rewards card, so 0.5%. Grocery cashback is a flat 5%.",
+        "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
+        "fetched": "2026-12-10"
+      },
       "image": null
     }
   ]
