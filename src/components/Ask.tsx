@@ -1,39 +1,45 @@
 import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { cards, cardById, qaFixtures } from "../lib/data";
+import { cards, fetched } from "../lib/data";
+import { ask, askExamples, type AskResult } from "../lib/ask";
 import Reveal from "./Reveal";
 
-function match(q: string) {
-  const t = q.toLowerCase();
-  const words = t.split(/[^a-z0-9%]+/).filter(Boolean);
-  const scored = qaFixtures.map((f) => {
-    let s = 0;
-    for (const kw of f.keywords) {
-      const kwWords = kw.split(" ");
-      if (kwWords.every((w) => t.includes(w))) s += kwWords.length * 2;
-      else if (kwWords.some((w) => words.includes(w))) s += 1;
-    }
-    return { f, s };
-  });
-  scored.sort((a, b) => b.s - a.s);
-  return scored[0].s > 0 ? scored[0].f : null;
+function Cited({ c }: { c: AskResult["citations"][number] }) {
+  return (
+    <div className="cited">
+      <a className="cited-name" href={c.path}>{c.name}</a>
+      <div style={{ display: "grid", gap: 2, margin: "4px 0 2px" }}>
+        {c.fields.map((f) => (
+          <span key={f.label} style={{ fontSize: 13, color: "var(--paper-dim)" }}>
+            <span className="mono" style={{ fontSize: 11, letterSpacing: "0.08em", color: "var(--paper-faint)", textTransform: "uppercase", marginRight: 8 }}>{f.label}</span>
+            {f.value}
+          </span>
+        ))}
+      </div>
+      {c.source && (
+        <span className="receipt">
+          <a href={c.source} target="_blank" rel="noreferrer">{new URL(c.source).hostname.replace("www.", "")}</a> · {c.fetched}
+        </span>
+      )}
+    </div>
+  );
 }
 
 export default function Ask() {
   const [q, setQ] = useState("");
   const [asked, setAsked] = useState<string | null>(null);
-  const result = useMemo(() => (asked ? match(asked) : null), [asked]);
+  const result = useMemo(() => (asked ? ask(asked) : null), [asked]);
   return (
     <section className="page">
       <div className="container" style={{ maxWidth: 780 }}>
         <Reveal>
           <h2>Ask the dataset</h2>
           <p className="lede" style={{ marginTop: 10, marginBottom: 8 }}>
-            Answers come only from the sourced card data, never from thin air. Every answer cites
-            its cards, and every card cites the issuer.
+            Answers come only from the sourced card rows, never from general knowledge about cards.
+            Every answer cites the rows it used, and every row cites the issuer page it came from.
           </p>
           <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 26, lineHeight: 1.7 }}>
-            v1: deterministic lookup over {qaFixtures.length} question patterns mined from r/CreditCardsIndia · zero cost · an LLM upgrade is planned behind a spend cap
+            {cards.length} cards · every field receipted · retrieval runs in your browser over cards.json · no model in the loop, so nothing can be invented
           </p>
         </Reveal>
         <form
@@ -50,14 +56,14 @@ export default function Ask() {
           <button type="submit" className="btn accent">Ask</button>
         </form>
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 30 }}>
-          {qaFixtures.slice(0, 4).map((f) => (
-            <button key={f.q} className="chip" onClick={() => { setQ(f.q); setAsked(f.q); }}>
-              {f.q}
+          {askExamples.slice(0, 5).map((ex) => (
+            <button key={ex} className="chip" onClick={() => { setQ(ex); setAsked(ex); }}>
+              {ex}
             </button>
           ))}
         </div>
         <AnimatePresence mode="wait">
-          {asked && (
+          {asked && result && (
             <motion.div
               key={asked}
               className="ask-card"
@@ -67,40 +73,30 @@ export default function Ask() {
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 10 }}>YOU ASKED: {asked}</p>
-              {result ? (
+              <p className="ask-answer">{result.answer}</p>
+              {result.citations.length > 0 && (
                 <>
-                  <p className="ask-answer">{result.answer}</p>
-                  <p className="mono" style={{ fontSize: 12, color: "var(--accent)", letterSpacing: "0.1em", marginBottom: 8 }}>CITED CARDS</p>
-                  <div style={{ display: "grid", gap: 8 }}>
-                    {result.cardIds.map((id) => {
-                      const c = cardById(id);
-                      if (!c) return null;
-                      const r = c.fee ?? c.rewards ?? c.lounge;
-                      return (
-                        <div key={id} className="cited">
-                          <span className="cited-name">{c.name}</span>
-                          {r && (
-                            <span className="receipt">
-                              <a href={r.source} target="_blank" rel="noreferrer">{new URL(r.source).hostname.replace("www.", "")}</a> · {r.fetched}
-                            </span>
-                          )}
-                        </div>
-                      );
-                    })}
+                  <p className="mono" style={{ fontSize: 12, color: "var(--accent)", letterSpacing: "0.1em", margin: "16px 0 8px" }}>CITED ROWS</p>
+                  <div style={{ display: "grid", gap: 10 }}>
+                    {result.citations.map((c) => <Cited key={c.cardId} c={c} />)}
                   </div>
                 </>
-              ) : (
-                <p style={{ color: "var(--paper-dim)" }}>
-                  Not in the sourced dataset yet. The site only answers from what it can cite —
-                  this question is logged as a gap to source, not guessed at.
+              )}
+              {!result.ok && (
+                <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginTop: 14, lineHeight: 1.7 }}>
+                  {result.gaps?.join(" ")}
                 </p>
               )}
+              <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginTop: 16, lineHeight: 1.7 }}>
+                {result.basis} Intent: {result.intent}.
+              </p>
             </motion.div>
           )}
         </AnimatePresence>
         <Reveal delay={0.1}>
           <p style={{ marginTop: 30, color: "var(--paper-faint)", fontSize: 13 }}>
-            Dataset: {cards.length} cards · fetched 2026-12-07 · receipts on every field.
+            Dataset: {cards.length} cards · fetched {fetched} · receipts on every field. If a question is
+            outside the rows, the page says so instead of answering from general knowledge.
           </p>
         </Reveal>
       </div>
