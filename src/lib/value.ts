@@ -37,6 +37,9 @@ export interface CardValue {
 
 function rateFor(c: CardData, cat: string): number | null {
   if (!c.earn) return null;
+  // A rate limited to one merchant, portal or programme cannot be assumed on general spend in
+  // that category, so the general rate is used instead and the card page states the limit.
+  if (c.earn.rateScope?.[cat]?.narrow) return c.earn.rates.default ?? null;
   const r = c.earn.rates[cat];
   if (r !== undefined && r !== null) return r;
   const d = c.earn.rates.default;

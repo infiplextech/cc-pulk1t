@@ -154,7 +154,7 @@
         "People who split spend across many airlines and hotels",
         "Fee-waiver chasers who hit the annual spend milestones"
       ],
-      "earn": {
+      "earn": { "rateScope": {"travel": {"narrow": false, "note": "travel spends, capped monthly"}},
         "rates": {
           "default": 1.8,
           "travel": 4.5
@@ -268,7 +268,7 @@
         "First premium-card buyers who want simple value",
         "People who do not want to track categories"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 5000}, "rateScope": {"groceries": {"narrow": true, "note": "online grocery spends only"}, "food": {"narrow": true, "note": "online food delivery only"}, "bills": {"narrow": true, "note": "online bill payments only"}, "online": {"narrow": false, "note": "eligible online spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
         "rates": {
           "default": 1,
           "online": 5,
@@ -335,7 +335,7 @@
         "People who want lounge access on a no-fee card",
         "App-first users comfortable with a fintech issuer"
       ],
-      "earn": {
+      "earn": { "rateScope": {"travel": {"narrow": true, "note": "Scapia app bookings only"}, "upi": {"narrow": true, "note": "RuPay UPI spends of Rs 500 or more"}},
         "rates": {
           "default": 2,
           "travel": 4,
@@ -445,7 +445,7 @@
         "People wanting a lifetime-free cashback card",
         "Simple flat-rate seekers (5% Prime, 3% non-Prime)"
       ],
-      "earn": {
+      "earn": { "rateScope": {"amazon": {"narrow": false, "note": "Amazon.in spends"}},
         "rates": {
           "default": 1,
           "amazon": 5
@@ -494,7 +494,7 @@
         "Online shoppers wanting 5% on partnered apps",
         "People who already bank with HDFC"
       ],
-      "earn": {
+      "earn": { "caps": {"food": 1500, "groceries": 1500, "online": 1500, "amazon": 1500, "flipkart": 1500, "myntra": 1500}, "rateScope": {"food": {"narrow": true, "note": "Swiggy orders only, food, Instamart and Dineout"}, "groceries": {"narrow": true, "note": "Swiggy Instamart only"}, "online": {"narrow": false, "note": "e-shopping spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
         "rates": {
           "default": 1,
           "food": 10,
@@ -553,7 +553,7 @@
         "Drivers wanting fuel surcharge waiver plus rewards",
         "RuPay UPI users"
       ],
-      "earn": {
+      "earn": { "rateScope": {"fuel": {"narrow": true, "note": "IOCL outlets only"}, "online": {"narrow": false, "note": "online spends"}},
         "rates": {
           "default": 0,
           "fuel": 4,
@@ -667,7 +667,7 @@
         "People wanting strong dining and travel rewards",
         "HDFC customers upgrading from entry cards"
       ],
-      "earn": {
+      "earn": { "rateScope": {"myntra": {"narrow": true, "note": "Myntra through SmartBuy only"}},
         "rates": {
           "default": 1.25,
           "myntra": 6.25
@@ -788,7 +788,7 @@
         "People wanting cashback on a low fee",
         "Axis entry-card seekers"
       ],
-      "earn": {
+      "earn": { "rateScope": {"myntra": {"narrow": true, "note": "Myntra only"}},
         "rates": {
           "default": null,
           "myntra": 7.5
@@ -843,7 +843,7 @@
         "Food delivery and ride-hailing regulars",
         "Cashback seekers who want one flat card"
       ],
-      "earn": {
+      "earn": { "rateScope": {"bills": {"narrow": true, "note": "bill payments and recharges through Google Pay only"}, "food": {"narrow": true, "note": "Swiggy, Zomato and Ola only"}},
         "rates": {
           "default": 1.5,
           "bills": 5,
@@ -898,7 +898,7 @@
         "First-card buyers wanting a low fee with a clear ₹1L waiver",
         "People who redeem points as vouchers"
       ],
-      "earn": {
+      "earn": { "rateScope": {"amazon": {"narrow": true, "note": "issuer-listed partner merchants only"}, "flipkart": {"narrow": true, "note": "issuer-listed partner merchants only"}, "myntra": {"narrow": true, "note": "issuer-listed partner merchants only"}, "food": {"narrow": true, "note": "issuer-listed partner merchants only"}, "online": {"narrow": false, "note": "other online spends"}},
         "rates": {
           "default": 0.25,
           "amazon": 2.5,
@@ -1158,7 +1158,7 @@
         "Drivers wanting a ₹1L-spend fee waiver",
         "People who redeem points instantly at the pump"
       ],
-      "earn": {
+      "earn": { "caps": {"fuel": 325, "food": 1250, "groceries": 1250}, "rateScope": {"fuel": {"narrow": true, "note": "BPCL outlets only, and the figure includes the 1% surcharge waiver"}, "food": {"narrow": false, "note": "food and dining spends"}, "groceries": {"narrow": false, "note": "grocery spends"}},
         "rates": {
           "default": 0.25,
           "fuel": 4.25,
@@ -1259,7 +1259,7 @@
         "People who clear ₹2 lakh a year for the fee waiver",
         "Occasional international travellers (1.99% forex)"
       ],
-      "earn": {
+      "earn": { "caps": {"food": 1200, "groceries": 1200, "bills": 1200, "online": 1200}, "rateScope": {"food": {"narrow": false, "note": "dining and food delivery"}, "groceries": {"narrow": false, "note": "grocery spends"}, "bills": {"narrow": false, "note": "utility bills"}, "online": {"narrow": false, "note": "online spends"}},
         "rates": {
           "default": 1.5,
           "food": 10,
@@ -1317,7 +1317,7 @@
         "First-time Amex holders at a low fee",
         "People chasing the 10,000-point welcome gift"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 200}, "rateScope": {"food": {"narrow": true, "note": "issuer-listed 10X partners only"}, "online": {"narrow": true, "note": "issuer-listed 10X partners only"}, "amazon": {"narrow": false, "note": "Amazon spends"}},
         "rates": {
           "default": 0.8,
           "amazon": 4,
@@ -1688,7 +1688,7 @@
         "International spenders",
         "Travellers clearing ₹8 lakh for the waiver"
       ],
-      "earn": {
+      "earn": { "rateScope": {"travel": {"narrow": false, "note": "travel spends"}, "intl": {"narrow": false, "note": "international spends"}},
         "rates": {
           "default": 1.8,
           "travel": 3.6,
@@ -1793,7 +1793,7 @@
         "UPI-on-credit users",
         "Grocery-heavy households"
       ],
-      "earn": {
+      "earn": { "caps": {"upi": 500}, "rateScope": {"groceries": {"narrow": true, "note": "Tata Neu partner brands only"}, "online": {"narrow": true, "note": "Tata Neu partner brands only"}, "upi": {"narrow": false, "note": "UPI payments"}},
         "rates": {
           "default": 1.5,
           "upi": 1.5,
@@ -1935,7 +1935,7 @@
         "People clearing ₹1.5L for the waiver",
         "Moviegoers"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 250}, "rateScope": {"groceries": {"narrow": true, "note": "ShopRite only"}},
         "rates": {
           "default": 0.25,
           "groceries": 5
@@ -2037,7 +2037,7 @@
         "Grocery and dining spenders wanting a ₹250 card",
         "Easy waiver at ₹50,000"
       ],
-      "earn": {
+      "earn": { "rateScope": {"food": {"narrow": false, "note": "dining, for cardholders in the Shaurya programme"}, "groceries": {"narrow": false, "note": "grocery spends, for cardholders in the Shaurya programme"}},
         "rates": {
           "default": 0.25,
           "food": 1.25,
@@ -2185,7 +2185,7 @@
         "Utility bill payers using Airtel Thanks",
         "Cashback seekers under ₹500 fee"
       ],
-      "earn": {
+      "earn": { "rateScope": {"bills": {"narrow": true, "note": "Airtel Thanks app only"}},
         "rates": {
           "default": 1,
           "bills": 10
@@ -2360,7 +2360,7 @@
         "Food delivery regulars (Swiggy, Zomato at 5%)",
         "Quarterly milestone chasers"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 3000}, "rateScope": {"amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}, "food": {"narrow": true, "note": "issuer's merchant list only"}, "online": {"narrow": true, "note": "issuer's merchant list only"}},
         "rates": {
           "default": 1,
           "amazon": 5,
@@ -2413,7 +2413,7 @@
         "Occasional travellers using Travel with Points",
         "Air-miles collectors"
       ],
-      "earn": {
+      "earn": { "rateScope": {"travel": {"narrow": true, "note": "HSBC Travel with Points programme only"}},
         "rates": {
           "default": 1.2,
           "travel": 7.2
@@ -2515,7 +2515,7 @@
         "UPI-on-credit users",
         "Fee-averse lounge beginners"
       ],
-      "earn": {
+      "earn": { "rateScope": {"food": {"narrow": false, "note": "food delivery, entertainment and local commute"}, "upi": {"narrow": false, "note": "UPI payments"}},
         "rates": {
           "default": 1,
           "food": 3,
@@ -2656,7 +2656,7 @@
         "Offline shoppers (departmental stores)",
         "First SBI card seekers"
       ],
-      "earn": {
+      "earn": { "rateScope": {"groceries": {"narrow": false, "note": "grocery spends"}, "food": {"narrow": false, "note": "dining"}},
         "rates": {
           "default": 0.17,
           "groceries": 1.67,
@@ -2863,7 +2863,7 @@
         "Frequent international travellers (zero forex markup)",
         "Kotak Unbox travel bookers at 10% back"
       ],
-      "earn": {
+      "earn": { "caps": {"travel": 100000}, "rateScope": {"travel": {"narrow": true, "note": "Kotak Unbox flight and hotel bookings only"}},
         "rates": {
           "default": 3,
           "travel": 10
@@ -2963,7 +2963,7 @@
         "Fuel spenders at 3%",
         "People who want cash, not points"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 750}, "rateScope": {"groceries": {"narrow": true, "note": "online grocery spends only"}, "food": {"narrow": true, "note": "online food delivery only"}, "fuel": {"narrow": false, "note": "fuel spends"}},
         "rates": {
           "default": 0.5,
           "groceries": 5,
@@ -3028,7 +3028,7 @@
         "Domestic flyers wanting 4 lounge visits",
         "People who clear ₹4 lakh for the waiver"
       ],
-      "earn": {
+      "earn": { "caps": {"travel": 15000}, "rateScope": {"travel": {"narrow": true, "note": "Kotak Unbox flights and hotels only"}},
         "rates": {
           "default": 2,
           "travel": 5
@@ -3275,7 +3275,7 @@
         "Families travelling in peak windows",
         "Departmental store shoppers"
       ],
-      "earn": {
+      "earn": { "caps": {"default": 250}, "rateScope": {"travel": {"narrow": true, "note": "IRCTC ticket bookings only, and the 10% applies in peak booking windows (4% otherwise)"}, "groceries": {"narrow": false, "note": "departmental stores"}},
         "rates": {
           "default": 0.5,
           "travel": 10,
@@ -3598,7 +3598,7 @@
         "Travellers who will use 16 lounge visits",
         "High spenders who clear the ₹5 lakh waiver"
       ],
-      "earn": {
+      "earn": { "caps": {"food": 5000}, "rateScope": {"food": {"narrow": false, "note": "dining"}, "groceries": {"narrow": false, "note": "grocery and departmental stores"}, "intl": {"narrow": false, "note": "international spends"}},
         "rates": {
           "default": 3,
           "food": 5,
@@ -3782,7 +3782,7 @@
         "People who will hit the ₹2-5 lakh milestones",
         "Lounge users with steady quarterly spend"
       ],
-      "earn": {
+      "earn": { "rateScope": {"food": {"narrow": false, "note": "dining"}, "groceries": {"narrow": false, "note": "grocery"}, "intl": {"narrow": false, "note": "international spends"}},
         "rates": {
           "default": 0.5,
           "food": 2.5,
@@ -4048,7 +4048,7 @@
         "People who clear ₹1.2 lakh for the waiver",
         "Households consolidating grocery spend on one card"
       ],
-      "earn": {
+      "earn": { "rateScope": {"groceries": {"narrow": false, "note": "supermarket, grocery and departmental store MCCs"}},
         "rates": {
           "default": 0.5,
           "groceries": 5
@@ -4353,7 +4353,7 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
         "fetched": "2026-12-10"
       },
-      "earn": {
+      "earn": { "rateScope": {"travel": {"narrow": true, "note": "Axis Travel EDGE portal and direct airline websites only"}},
         "rates": {
           "default": 2,
           "travel": 5
@@ -4482,7 +4482,7 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
         "fetched": "2026-12-10"
       },
-      "earn": {
+      "earn": { "rateScope": {"online": {"narrow": false, "note": "eligible online spends"}, "phonepe": {"narrow": true, "note": "PhonePe app spends only"}},
         "rates": {
           "default": 1,
           "online": 5,

@@ -10,6 +10,8 @@ export interface Earn extends Receipt {
   rates: Record<string, number | null>;
   /** When the headline rate only applies to one spending category (e.g. UPI), name it here. */
   baseRate?: { cat: string; label: string };
+  /** What each category rate actually covers. A narrow rate applies at one merchant, portal or programme only. */
+  rateScope?: Record<string, { narrow?: boolean; note: string }>;
   cap?: number;
   caps?: Record<string, number>;
   capNote?: string;

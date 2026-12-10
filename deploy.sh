@@ -16,6 +16,7 @@ node scripts/gen-sitemap.mjs || { echo "BLOCKED: sitemap gen failed" >&2; exit 1
 node test.mjs > /tmp/cc-deploy-test.out 2>&1 || { tail -3 /tmp/cc-deploy-test.out >&2; echo "BLOCKED: test suite failed" >&2; exit 1; }
 grep -q '^ok$' /tmp/cc-deploy-test.out || { echo "BLOCKED: tests did not report ok" >&2; exit 1; }
 npx vite build > /dev/null || { echo "BLOCKED: site build failed" >&2; exit 1; }
+node scripts/test-ask.mjs > /tmp/cc-deploy-ask.out 2>&1 || { tail -20 /tmp/cc-deploy-ask.out >&2; echo "BLOCKED: ask regression failed" >&2; exit 1; }
 REV=$(git rev-parse --short HEAD)
 CLOUDFLARE_API_TOKEN=$C CLOUDFLARE_ACCOUNT_ID=d887bbabb1f0a56a6a6430a33e6cf8aa timeout 180 npx --yes wrangler@3 pages deploy dist --project-name cc --branch main --commit-dirty=true --commit-message "deploy $REV"
 echo "deployed $REV"

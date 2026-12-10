@@ -64,6 +64,7 @@ const CATEGORY_WORDS: Record<string, string[]> = {
   offline: ["offline", "store", "pos", "swipe"],
   intl: ["international", "foreign", "abroad", "overseas"],
 };
+const CATEGORY_TOKENS = new Set(Object.values(CATEGORY_WORDS).flat());
 
 /** How many card names use a token: a token shared by many cards ("travel", "hdfc") cannot name one. */
 const TOKEN_DF = (() => {
@@ -140,18 +141,33 @@ function cardTokens(c: CardData): string[] {
 }
 
 /** Cards named in the question, most distinctive first. Issuer words alone never name a card. */
-function namedCards(tokens: string[]): CardData[] {
+function namedCards(tokens: string[], ranking = false): CardData[] {
   const qt = new Set(tokens.filter((t) => t.length > 2 && !GENERIC.has(t)));
   const scored: { c: CardData; s: number }[] = [];
   for (const c of cards) {
     let s = 0;
-    for (const t of cardTokens(c)) if (qt.has(t)) s += t.length >= 5 ? 2 : 1;
+    for (const t of cardTokens(c)) {
+      if (ranking && CATEGORY_TOKENS.has(t)) continue;
+      if (qt.has(t)) s += t.length >= 5 ? 2 : 1;
+    }
     if (s > 0) scored.push({ c, s });
   }
   scored.sort((a, b) => b.s - a.s);
   if (!scored.length) return [];
   const top = scored[0].s;
   return scored.filter((x) => x.s === top).map((x) => x.c);
+}
+
+function scopeOf(c: CardData, cat: string) {
+  return c.earn?.rateScope?.[cat] ?? null;
+}
+
+/** Rupee cap per cycle for a category, when the row states one. */
+function capOf(c: CardData, cat: string): number | null {
+  const caps = c.earn?.caps;
+  if (!caps) return null;
+  const v = caps[cat] ?? caps.default;
+  return typeof v === "number" ? v : null;
 }
 
 function rateFor(c: CardData, cat: string): number | null {
@@ -264,6 +280,7 @@ function fieldFor(c: CardData, attr: Attr): { fields: AskField[]; sentence: stri
   if (!c.earn) return null;
   const fields: AskField[] = [{ label: "Earn", value: earnText(c) }];
   if (c.earn.capNote) fields.push({ label: "Caps", value: c.earn.capNote });
+  if (c.earn.pointsNote) return { fields, sentence: `${c.name}: ${c.earn.pointsNote}`, receipt: c.earn };
   return { fields, sentence: `${c.name} pays ${earnText(c)}.${c.earn.capNote ? ` ${c.earn.capNote}` : ""}`, receipt: c.earn };
 }
 
@@ -297,12 +314,18 @@ function rankBySpend(cat: string, amount: number): AskResult | null {
   if (!ranked.length) return null;
   const label = CATEGORIES.find((k) => k.key === cat)?.label ?? cat;
   const sentences = ranked.map(({ c, v }) => `${c.name} at ${inr(v.monthlyRewards)} a month and ${inr(v.netYearly)} a year after fee and GST`);
+  const demoted = cards
+    .filter((c) => scopeOf(c, cat)?.narrow && typeof c.earn?.rates[cat] === "number")
+    .sort((a, b) => (b.earn!.rates[cat] as number) - (a.earn!.rates[cat] as number))
+    .slice(0, 2)
+    .map((c) => `${c.name} (${c.earn?.rates[cat]}% only on ${scopeOf(c, cat)?.note})`);
   return {
     ok: true,
     intent: "spend-rank",
-    answer: `On ${inr(amount)} a month of ${label.toLowerCase()}, the dataset ranks ${joinNames(sentences)}. Fees are treated at face value plus 18% GST and waivers are not applied.`,
+    answer: `On ${inr(amount)} a month of ${label.toLowerCase()}, the dataset ranks ${joinNames(sentences)}. Cards whose higher rate is limited to one merchant, portal or programme are ranked on their broad rate instead${demoted.length ? `, such as ${joinNames(demoted)}` : ""}. Fees are treated at face value plus 18% GST and waivers are not applied.`,
     citations: ranked.map(({ c, v }) => cite(c, [
       { label: `${label} rate`, value: `${rateFor(c, cat) ?? baseRate(c) ?? 0}%` },
+      ...(scopeOf(c, cat)?.note ? [{ label: "Applies to", value: scopeOf(c, cat)!.note }] : []),
       { label: "Monthly value", value: inr(v.monthlyRewards) },
       { label: "Yearly net", value: inr(v.netYearly) },
     ])),
@@ -347,32 +370,34 @@ export function ask(question: string): AskResult {
     };
   }
 
-  const cat = detectCategory(tokens);
-  const attr = detectAttr(tokens);
-  const dir = detectDirection(tokens);
-  const named = namedCards(tokens);
-  const issuer = issuerInQuestion(tokens);
-  const wantsList = hasWord(tokens, LIST_WORDS) || /\blist\b/.test(lq);
-
-  // 3. Issuer listing.
-  if (issuer && (wantsList || tokens.includes("cards") || tokens.includes("card"))) {
-    const list = cards.filter((c) => c.issuer === issuer);
+  // 5b. Rent and other exclusion rules, which live in the exclusions rows.
+  if (/\brent\b/.test(lq)) {
+    const rows = cards.filter((c) => c.exclusions && /rent/i.test(c.exclusions.summary));
+    if (!rows.length) return refusal("a rent payment rule");
     return {
       ok: true,
-      intent: "issuer-list",
-      answer: `${list.length} ${issuer} cards in the dataset: ${joinNames(list.map((c) => `${c.name} (${feeText(c)})`))}.`,
-      citations: list.slice(0, 6).map((c) => cite(c, [{ label: "Fee", value: feeText(c) }, { label: "Earn", value: earnText(c) }], c.fee)),
+      intent: "exclusions-rent",
+      answer: `${rows.length} cards in the dataset carry a rent rule: ${joinNames(rows.slice(0, 4).map((c) => `${c.name} (${c.exclusions?.summary})`))}${rows.length > 4 ? ", and more" : ""}.`,
+      citations: rows.slice(0, 4).map((c) => cite(c, [{ label: "Exclusions", value: c.exclusions?.summary ?? "" }], c.exclusions)),
       basis: BASIS,
-      context: list.slice(0, 6).map(contextCard),
+      context: rows.slice(0, 4).map(contextCard),
     };
   }
 
-  // 3b. Spend-based ranking, which beats a card name when the question states an amount and a category.
-  const earlyAmount = parseAmount(q);
-  if (earlyAmount && cat) {
-    const ranked = rankBySpend(cat, earlyAmount);
-    if (ranked) return ranked;
+  // Off-topic guard: a question with no card vocabulary and no named card or issuer is not ours.
+  const DOMAIN = /\b(card|cards|credit|reward|rewards|cashback|point|points|fee|fees|forex|markup|lounge|bank|issuer|network|spend|spends|waiver|joining|annual|upi|rate|rates)\b/;
+  const issuerMention = issuerInQuestion(tokens);
+  if (!DOMAIN.test(lq) && !namedCards(tokens).length && !issuerMention) {
+    return refusal("anything outside the card rows");
   }
+
+  const cat = detectCategory(tokens);
+  const attr = detectAttr(tokens);
+  const dir = detectDirection(tokens);
+  const ranking = /\b(best|highest|lowest|cheapest|top|most)\b/.test(lq) || /\bwhich card\b/.test(lq);
+  const named = namedCards(tokens, ranking);
+  const issuer = issuerInQuestion(tokens);
+  const wantsList = hasWord(tokens, LIST_WORDS) || /\blist\b/.test(lq);
 
   // 4. Two or more named cards: side by side.
   if (named.length >= 2) {
@@ -413,18 +438,24 @@ export function ask(question: string): AskResult {
     return { ok: true, intent: `card-${wanted}`, answer: got.sentence, citations: [cite(c, got.fields, got.receipt)], basis: BASIS, context: [contextCard(c)] };
   }
 
-  // 6. Rent and other exclusion rules, which live in the exclusions rows.
-  if (/\brent\b/.test(lq)) {
-    const rows = cards.filter((c) => c.exclusions && /rent/i.test(c.exclusions.summary));
-    if (!rows.length) return refusal("a rent payment rule");
+  // 3. Issuer listing.
+  if (issuer && (wantsList || tokens.includes("cards") || tokens.includes("card"))) {
+    const list = cards.filter((c) => c.issuer === issuer);
     return {
       ok: true,
-      intent: "exclusions-rent",
-      answer: `${rows.length} cards in the dataset carry a rent rule: ${joinNames(rows.slice(0, 4).map((c) => `${c.name} (${c.exclusions?.summary})`))}${rows.length > 4 ? ", and more" : ""}.`,
-      citations: rows.slice(0, 4).map((c) => cite(c, [{ label: "Exclusions", value: c.exclusions?.summary ?? "" }], c.exclusions)),
+      intent: "issuer-list",
+      answer: `${list.length} ${issuer} cards in the dataset: ${joinNames(list.map((c) => `${c.name} (${feeText(c)})`))}.`,
+      citations: list.slice(0, 6).map((c) => cite(c, [{ label: "Fee", value: feeText(c) }, { label: "Earn", value: earnText(c) }], c.fee)),
       basis: BASIS,
-      context: rows.slice(0, 4).map(contextCard),
+      context: list.slice(0, 6).map(contextCard),
     };
+  }
+
+  // 3b. Spend-based ranking, which beats a card name when the question states an amount and a category.
+  const earlyAmount = parseAmount(q);
+  if (earlyAmount && cat) {
+    const ranked = rankBySpend(cat, earlyAmount);
+    if (ranked) return ranked;
   }
 
   // 7. Spend-based ranking.
@@ -434,22 +465,48 @@ export function ask(question: string): AskResult {
     if (ranked) return ranked;
   }
 
-  // 8. Category ranking.
+  // 8. Category ranking, broad rates first, then the narrow ones with their limits spelled out.
   if (cat && (dir || /\bbest\b|\bwhich\b|\bwhat\b|\bhighest\b/.test(lq))) {
     const label = CATEGORIES.find((k) => k.key === cat)?.label ?? cat;
-    const withRate = cards
+    const all = cards
       .map((c) => ({ c, r: rateFor(c, cat) }))
       .filter((x): x is { c: CardData; r: number } => typeof x.r === "number" && x.r > 0)
       .sort((a, b) => b.r - a.r);
-    if (!withRate.length) return refusal(`a separate rate for ${label.toLowerCase()}`);
-    const top = withRate.slice(0, 3);
+    if (!all.length) return refusal(`a separate rate for ${label.toLowerCase()}`);
+    const broad = all.filter((x) => !scopeOf(x.c, cat)?.narrow);
+    const narrow = all.filter((x) => scopeOf(x.c, cat)?.narrow);
+    const describe = (x: { c: CardData; r: number }) => {
+      const sc = scopeOf(x.c, cat);
+      const cap = capOf(x.c, cat);
+      const bits = [`${x.c.name} at ${x.r}%`];
+      if (sc?.note) bits.push(`on ${sc.note}`);
+      if (cap !== null) bits.push(`capped at ${inr(cap)} a cycle`);
+      return bits.join(", ");
+    };
+    const top = broad.slice(0, 3);
+    const narrowTop = narrow.slice(0, 3);
+    const parts: string[] = [];
+    parts.push(top.length
+      ? `Broadest ${label.toLowerCase()} rates in the dataset: ${joinNames(top.map(describe))}.`
+      : `No card in the dataset pays a broad ${label.toLowerCase()} rate.`);
+    if (narrowTop.length) {
+      parts.push(`Higher rates exist but only at one merchant, portal or programme, so they do not count as a ${label.toLowerCase()} rate: ${joinNames(narrowTop.map(describe))}.`);
+    }
     return {
       ok: true,
       intent: "category-rank",
-      answer: `Highest sourced ${label.toLowerCase()} rate in the dataset: ${joinNames(top.map(({ c, r }) => `${c.name} at ${r}%`))}.${top[0].c.earn?.capNote ? ` ${top[0].c.name} caps it: ${top[0].c.earn.capNote}` : ""}`,
-      citations: top.map(({ c, r }) => cite(c, [{ label: `${label} rate`, value: `${r}%` }, ...(c.earn?.capNote ? [{ label: "Caps", value: c.earn.capNote }] : [])], c.earn ?? undefined)),
+      answer: parts.join(" "),
+      citations: [...top, ...narrowTop].map(({ c, r }) => {
+        const sc = scopeOf(c, cat);
+        const cap = capOf(c, cat);
+        return cite(c, [
+          { label: `${label} rate`, value: `${r}%` },
+          ...(sc?.note ? [{ label: "Applies to", value: `${sc.note}${sc.narrow ? " (narrow)" : ""}` }] : []),
+          ...(cap !== null ? [{ label: "Cap", value: `${inr(cap)} a cycle` }] : []),
+        ], c.earn ?? undefined);
+      }),
       basis: BASIS,
-      context: top.map((x) => contextCard(x.c)),
+      context: [...top, ...narrowTop].map((x) => contextCard(x.c)),
     };
   }
 
@@ -492,6 +549,25 @@ export function ask(question: string): AskResult {
       basis: BASIS,
       context: withLounge.slice(0, 4).map(contextCard),
     };
+  }
+
+  // 11b. Highest or lowest base reward rate across cards.
+  if (attr === "earn" && dir) {
+    const ranked = cards
+      .map((c) => ({ c, r: baseRate(c) }))
+      .filter((x): x is { c: CardData; r: number } => typeof x.r === "number" && !x.c.earn?.pointsNote)
+      .sort((a, b) => (dir === "asc" ? a.r - b.r : b.r - a.r));
+    if (ranked.length) {
+      const top = ranked.slice(0, 3);
+      return {
+        ok: true,
+        intent: "earn-extreme",
+        answer: `${dir === "asc" ? "Lowest" : "Highest"} base reward rate in the dataset: ${joinNames(top.map(({ c, r }) => `${c.name} at ${r}%`))}. Base means general spend, before any category bonus; cards whose issuer publishes no rupee value for its points are left out of this ranking.`,
+        citations: top.map(({ c, r }) => cite(c, [{ label: "Base value", value: `${r}%` }], c.earn ?? undefined)),
+        basis: BASIS,
+        context: top.map((x) => contextCard(x.c)),
+      };
+    }
   }
 
   // 12. Cheapest or most expensive fee.

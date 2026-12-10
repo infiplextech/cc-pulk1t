@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { cards, cardByPath, feeLabel, baseLabel, inr, type CardData } from "../lib/data";
+import { CATEGORIES } from "../lib/value";
+
+const CATEGORY_LABEL: Record<string, string> = Object.fromEntries(CATEGORIES.map((k) => [k.key, k.label]));
 import { valueCard } from "../lib/value";
 import Reveal from "./Reveal";
 
@@ -143,6 +146,15 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
               </p>
               <div className="assume">
                 <strong>Assumptions.</strong> {c.earn.assumptionNote} {c.earn.capNote && <>Caps: {c.earn.capNote}</>} Fee treated at face value plus 18% GST; waivers not applied.
+                {c.earn.rateScope && Object.keys(c.earn.rateScope).length > 0 && (
+                  <div style={{ marginTop: 6 }}>
+                    <strong>Where each rate applies.</strong>{" "}
+                    {Object.entries(c.earn.rateScope)
+                      .filter(([k]) => typeof c.earn!.rates[k] === "number")
+                      .map(([k, v]) => `${(CATEGORY_LABEL[k] ?? k)}: ${v.note}${v.narrow ? " (narrow, not counted as a general rate)" : ""}`)
+                      .join("; ")}.
+                  </div>
+                )}
                 <div style={{ marginTop: 6 }}><Receipt source={c.earn.source} fetched={c.earn.fetched} /></div>
               </div>
             </>
