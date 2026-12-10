@@ -318,7 +318,7 @@ function rankBySpend(cat: string, amount: number): AskResult | null {
     .filter((c) => scopeOf(c, cat)?.narrow && typeof c.earn?.rates[cat] === "number")
     .sort((a, b) => (b.earn!.rates[cat] as number) - (a.earn!.rates[cat] as number))
     .slice(0, 2)
-    .map((c) => `${c.name} (${c.earn?.rates[cat]}% only on ${scopeOf(c, cat)?.note})`);
+    .map((c) => `${c.name} (${c.earn?.rates[cat]}% on ${scopeOf(c, cat)?.note})`);
   return {
     ok: true,
     intent: "spend-rank",
