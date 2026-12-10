@@ -494,7 +494,7 @@
         "Online shoppers wanting 5% on partnered apps",
         "People who already bank with HDFC"
       ],
-      "earn": { "caps": {"food": 1500, "groceries": 1500, "online": 1500, "amazon": 1500, "flipkart": 1500, "myntra": 1500}, "rateScope": {"food": {"narrow": true, "note": "Swiggy orders only, food, Instamart and Dineout"}, "groceries": {"narrow": true, "note": "Swiggy Instamart only"}, "online": {"narrow": false, "note": "e-shopping spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
+      "earn": { "caps": {"food": 1500, "groceries": 1500, "online": 1500, "amazon": 1500, "flipkart": 1500, "myntra": 1500}, "rateScope": {"food": {"narrow": true, "note": "Swiggy orders only (food, Instamart and Dineout)"}, "groceries": {"narrow": true, "note": "Swiggy Instamart only"}, "online": {"narrow": false, "note": "e-shopping spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
         "rates": {
           "default": 1,
           "food": 10,
