@@ -8,12 +8,12 @@ function Cited({ c }: { c: AskResult["citations"][number] }) {
   return (
     <div className="cited">
       <a className="cited-name" href={c.path}>{c.name}</a>
-      <div style={{ display: "grid", gap: 2, margin: "4px 0 2px" }}>
+      <div style={{ display: "grid", gap: 3, margin: "6px 0 2px" }}>
         {c.fields.map((f) => (
-          <span key={f.label} style={{ fontSize: 13, color: "var(--paper-dim)" }}>
-            <span className="mono" style={{ fontSize: 11, letterSpacing: "0.08em", color: "var(--paper-faint)", textTransform: "uppercase", marginRight: 8 }}>{f.label}</span>
-            {f.value}
-          </span>
+          <div key={f.label} style={{ display: "flex", gap: 8, alignItems: "baseline" }}>
+            <span className="mono" style={{ flex: "0 0 auto", fontSize: 11, letterSpacing: "0.08em", color: "var(--paper-faint)", textTransform: "uppercase" }}>{f.label}</span>
+            <span style={{ fontSize: 13, color: "var(--paper-dim)", minWidth: 0 }}>{f.value}</span>
+          </div>
         ))}
       </div>
       {c.source && (
