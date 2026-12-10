@@ -109,7 +109,7 @@
         "Travel and lifestyle spenders wanting golf, dining, lounges",
         "People who value concierge and premium metal card"
       ],
-      "earn": null,
+      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 6 reward points per ₹200 on retail spend (3 per ₹100), with grocery, utilities and education capped at 1,000 points per category per statement cycle and insurance at 5,000 points per cycle. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-private-metal-credit-card", "fetched": "2026-12-10"},
       "fee": {
         "joining": 12000,
         "annual": 12000,
@@ -395,6 +395,7 @@
           "default": 0,
           "upi": 1.5
         },
+        "baseRate": { "cat": "upi", "label": "on UPI" },
         "capNote": "5% with paid Kiwi Neon membership (₹999 + GST/yr).",
         "assumptionNote": "1.5% flat cashback on UPI payments, as cashback at face value (issuer-stated).",
         "source": "https://gokiwi.in/rupay-credit-card/",
@@ -1517,7 +1518,7 @@
         "ICICI customers wanting a low-fee card with lounge access",
         "First-card buyers"
       ],
-      "earn": null,
+      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card", "fetched": "2026-12-10"},
       "image": {
         "file": "/images/cards/icici-coral.webp",
         "alt": "ICICI Bank Coral Credit Card",
@@ -1562,7 +1563,7 @@
         "People who clear ₹3 lakh for the fee waiver",
         "Dual-network flexibility seekers"
       ],
-      "earn": null,
+      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card", "fetched": "2026-12-10"},
       "image": {
         "file": "/images/cards/icici-rubyx.webp",
         "alt": "ICICI Bank Rubyx Credit Card",
@@ -1608,7 +1609,7 @@
         "Premium seekers below Emeralde",
         "Dual-network users"
       ],
-      "earn": null,
+      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card", "fetched": "2026-12-10"},
       "image": {
         "file": "/images/cards/icici-sapphiro.webp",
         "alt": "ICICI Bank Sapphiro Credit Card",
@@ -1647,7 +1648,7 @@
         "ICICI savings account holders",
         "Basic rewards seekers"
       ],
-      "earn": null,
+      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card", "fetched": "2026-12-10"},
       "image": {
         "file": "/images/cards/icici-platinum-chip.webp",
         "alt": "ICICI Bank Platinum Chip Credit Card",
@@ -3304,8 +3305,8 @@
       "fee": {
         "joining": 15000,
         "annual": 0,
-        "waiver": "Joining fee ₹15,000, no annual fee. Lifetime free for Pinnacle Grande and Pioneer Legacy customers (issuer MITC).",
-        "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+        "waiver": "No annual fee. Joining fee is \u20b915,000; for Pinnacle issued to Grand\u00e9 or Legacy customers it is \u20b95,000, and that \u20b95,000 is levied only if \u20b950,000 of spends are not met in the first 90 days (per issuer MITC).",
+        "source": "https://bank.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
         "fetched": "2026-12-10"
       },
       "rewards": {

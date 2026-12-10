@@ -8,10 +8,14 @@ export interface CardFee extends Receipt { joining?: number; annual?: number; wa
 export interface CardImage { file: string; alt: string; credit: string; source: string; fetched: string }
 export interface Earn extends Receipt {
   rates: Record<string, number | null>;
+  /** When the headline rate only applies to one spending category (e.g. UPI), name it here. */
+  baseRate?: { cat: string; label: string };
   cap?: number;
   caps?: Record<string, number>;
   capNote?: string;
   assumptionNote: string;
+  /** Set when the issuer pays points but publishes no rupee value for them: shown in plain words instead of a % back. */
+  pointsNote?: string;
 }
 export interface CardData {
   id: string; slug: string; bankSlug: string; name: string; issuer: string; network: string; tier: string;
@@ -55,6 +59,19 @@ export function annualFeeInclGst(c: CardData): number {
 }
 export function firstYearFeeInclGst(c: CardData): number {
   return Math.round(((c.fee?.annual ?? 0) + (c.fee?.joining ?? 0)) * 1.18);
+}
+
+/** The base-value cell: the general-spend rate, or a conditional rate with its condition spelled out. */
+export function baseLabel(c: CardData): string {
+  const d = c.earn?.rates.default;
+  const b = c.earn?.baseRate;
+  if (b && c.earn) {
+    const r = c.earn.rates[b.cat];
+    if (typeof r === "number") return `${r}% ${b.label}`;
+  }
+  if (typeof d === "number") return `${d}%`;
+  if (c.earn?.pointsNote) return "points only";
+  return "—";
 }
 
 export function perHundredFor(c: CardData): number | null {

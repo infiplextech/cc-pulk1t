@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { cards, cardByPath, feeLabel, inr, perHundredFor, type CardData } from "../lib/data";
+import { cards, cardByPath, feeLabel, baseLabel, inr, type CardData } from "../lib/data";
 import { valueCard } from "../lib/value";
 import Reveal from "./Reveal";
 
@@ -41,7 +41,8 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
   }
   const c: CardData = card;
   const related = cards.filter((x) => x.bankSlug === c.bankSlug && x.id !== c.id).slice(0, 3);
-  const v = valueCard(c, { offline: spend });
+  // When a card's headline rate is conditional (e.g. only on UPI), the spend box measures that category.
+  const v = valueCard(c, { [c.earn?.baseRate?.cat ?? "offline"]: spend });
 
   return (
     <div className="container page">
@@ -121,10 +122,18 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
       <Reveal>
         <section className="section">
           <h2>What your spend is worth</h2>
-          {c.earn ? (
+          {c.earn && c.earn.pointsNote ? (
+            <>
+              <p className="lede">{c.earn.pointsNote}</p>
+              <div className="assume">
+                <strong>Why no % back.</strong> {c.earn.assumptionNote}
+                <div style={{ marginTop: 6 }}><Receipt source={c.earn.source} fetched={c.earn.fetched} /></div>
+              </div>
+            </>
+          ) : c.earn ? (
             <>
               <p className="spend-line">
-                Base value: <strong className="mono">{c.earn.rates.default ?? "—"}% back</strong> on general spend under the stated assumptions.
+                Base value: <strong className="mono">{c.earn.baseRate ? baseLabel(c) : `${c.earn.rates.default ?? "—"}% back`}</strong>{c.earn.baseRate ? <> and nothing on other spend</> : <> on general spend</>} under the stated assumptions.
                 Monthly spend <input
                   className="spend-input"
                   type="number" min={0} step={1000} value={spend}
@@ -170,7 +179,7 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
                       </a>
                     </td>
                     <td className="num" data-label="Fee">{feeLabel(r)}</td>
-                    <td className="num" data-label="Base value">{perHundredFor(r) !== null ? `${perHundredFor(r)}% base` : "—"}</td>
+                    <td className="num" data-label="Base value">{baseLabel(r)}</td>
                   </tr>
                 ))}
               </tbody>

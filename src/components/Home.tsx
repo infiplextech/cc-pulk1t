@@ -1,4 +1,4 @@
-import { cards, fetched, feeLabel, perHundredFor } from "../lib/data";
+import { cards, fetched, feeLabel, baseLabel } from "../lib/data";
 import Reveal from "./Reveal";
 
 export default function Home({ go }: { go: (r: string, p?: string) => void }) {
@@ -46,7 +46,7 @@ export default function Home({ go }: { go: (r: string, p?: string) => void }) {
                       </td>
                       <td data-label="Issuer">{c.issuer}</td>
                       <td className="num" data-label="Fee">{feeLabel(c)}</td>
-                      <td className="num" data-label="Base value">{perHundredFor(c) !== null ? `${perHundredFor(c)}%` : "—"}</td>
+                      <td className="num" data-label="Base value">{baseLabel(c)}</td>
                       <td className="num" data-label="Forex">{typeof c.forex?.markupPct === "number" ? `${c.forex.markupPct}%` : "—"}</td>
                       <td data-label="Lounge">{c.lounge?.domestic ? "Yes" : "—"}</td>
                     </tr>

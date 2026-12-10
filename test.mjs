@@ -34,7 +34,8 @@ for (const c of data.cards) {
     if (typeof c.earn.source !== "string" || !c.earn.source.startsWith("https://")) failures.push(`${c.id}.earn: missing https source`);
     if (!c.earn.assumptionNote || c.earn.assumptionNote.length < 20) failures.push(`${c.id}.earn: assumption note missing`);
     const anyRate = Object.values(c.earn.rates).some((v) => typeof v === "number");
-    if (!anyRate) failures.push(`${c.id}.earn: no numeric rate`);
+    const pointsOnly = typeof c.earn.pointsNote === "string" && c.earn.pointsNote.length > 40;
+    if (!anyRate && !pointsOnly) failures.push(`${c.id}.earn: no numeric rate and no pointsNote`);
     for (const [k, v] of Object.entries(c.earn.rates)) {
       if (v !== null && (typeof v !== "number" || v < 0 || v > 40)) failures.push(`${c.id}.earn.${k}: implausible rate ${v}`);
     }
