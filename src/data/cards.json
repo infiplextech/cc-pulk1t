@@ -124,6 +124,13 @@
       "issuer": "Axis Bank",
       "network": "Visa",
       "tier": "premium-travel",
+      "fee": {
+        "joining": 5000,
+        "annual": 5000,
+        "waiver": "No annual-fee waiver is listed in the issuer's fees and charges table; the annual benefit is credited on payment of the annual fee of ₹5,000 + GST.",
+        "source": "https://www.axis.bank.in/retail/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-10"
+      },
       "rewards": {
         "summary": "Travel-focussed EDGE miles card; earn on travel and transfers to airline and hotel partners.",
         "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card",
@@ -230,6 +237,13 @@
       "issuer": "SBI Card",
       "network": "Visa / Mastercard",
       "tier": "cashback",
+      "fee": {
+        "joining": 999,
+        "annual": 999,
+        "waiver": "Renewal fee waived on annual spends of ₹2,00,000 or more in the preceding year (per issuer MITC).",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-10"
+      },
       "rewards": {
         "rate": "5% cashback online, 1% offline",
         "summary": "5% cashback on eligible online transactions, 1% on offline. Total card cashback capped at ₹4,000 per statement cycle across online and offline. Cashback does not expire.",
@@ -447,6 +461,13 @@
       "issuer": "HDFC Bank",
       "network": "Mastercard",
       "tier": "cashback",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Renewal membership fee waived on ₹2,00,000 or more spend in a year before the renewal date (per issuer page).",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card",
+        "fetched": "2026-12-10"
+      },
       "rewards": {
         "rate": "10% cashback on Swiggy food ordering; 5% on e-shopping; 1% on other categories",
         "summary": "Illustrative issuer value chart: ₹15,000/month on Swiggy yields ₹18,000 a year; Swiggy One membership for 3 months.",
