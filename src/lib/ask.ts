@@ -213,8 +213,8 @@ function refusal(topic?: string): AskResult {
     ok: false,
     intent: "unknown",
     answer: topic
-      ? `The dataset does not hold ${topic}, so there is nothing to answer from. ${HOLDS} It does not hold eligibility rules, credit-score cut-offs, live offers, or anything about cards outside these 82.`
-      : `The dataset does not hold an answer to that question. ${HOLDS} It does not hold eligibility rules, credit-score cut-offs, live offers, or anything about cards outside these 82.`,
+      ? `The dataset does not hold ${topic}, so there is nothing to answer from. ${HOLDS} It also holds nothing on live offers, or on cards outside these 82.`
+      : `The dataset does not hold an answer to that question. ${HOLDS} It holds nothing on eligibility rules, live offers, or cards outside these 82.`,
     citations: [],
     basis: BASIS,
     gaps: ["Question did not map to a field the dataset holds. It is logged as a gap to source rather than guessed at."],

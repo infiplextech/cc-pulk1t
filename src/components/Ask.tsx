@@ -88,7 +88,7 @@ export default function Ask() {
                 </p>
               )}
               <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginTop: 16, lineHeight: 1.7 }}>
-                {result.basis} Intent: {result.intent}.
+                {result.basis}{result.ok ? ` Matched: ${result.intent}.` : ""}
               </p>
             </motion.div>
           )}
