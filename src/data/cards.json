@@ -4058,6 +4058,457 @@
         "fetched": "2026-12-10"
       },
       "image": null
+    },
+    {
+      "id": "hdfc-diners-club-black",
+      "slug": "hdfc-diners-club-black",
+      "bankSlug": "hdfc",
+      "name": "HDFC Bank Diners Club Black",
+      "issuer": "HDFC Bank",
+      "network": "Diners Club",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 10000,
+        "annual": 10000,
+        "waiver": "Joining and renewal fee waived on ₹5 lakh spend in the year.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "5 reward points per ₹150 spent",
+        "summary": "Unlimited airport lounge access for primary and add-on cards. 10X reward points on SmartBuy. Global Value Program: 1% cashback on international spends for ₹199 + GST (up to ₹1,000 a cycle). Golf and Diners Club privileges.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "Unlimited, primary and add-on cardholders",
+        "international": "Unlimited; issuer lists 1,300+ lounges worldwide",
+        "network": "Diners Club",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 2,
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "500 bonus reward points on the first international transaction.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "₹80,000 spend: 2 vouchers worth ₹500 (Tata CLiQ, Uber, BookMyShow, Cult.fit). ₹8 lakh spend: Club Marriott, Times Prime, Amazon Prime, Swiggy One (3 months) and MMT Black memberships. ₹1.5 lakh international spend after activating GVP: ₹2,000 MakeMyTrip/Cleartrip/Yatra/EaseMyTrip voucher.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 3.33
+        },
+        "capNote": "1 RP = ₹1 only on SmartBuy flights and hotels; ₹0.50 on products and vouchers, ₹0.30 as cashback. Redemption capped at 70% of a SmartBuy flight/hotel booking.",
+        "assumptionNote": "5 RP per ₹150 = 3.33 RP per ₹100; 1 RP valued at ₹1.00, the issuer-stated rate for SmartBuy flight and hotel redemptions.",
+        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "travel",
+        "rewards"
+      ],
+      "suits": [
+        "Heavy spenders who want unlimited lounges for the family",
+        "HDFC customers who can reach the ₹5 lakh fee waiver",
+        "People who redeem on SmartBuy flights and hotels"
+      ],
+      "image": null
+    },
+    {
+      "id": "hdfc-marriott-bonvoy",
+      "slug": "hdfc-marriott-bonvoy",
+      "bankSlug": "hdfc",
+      "name": "HDFC Bank Marriott Bonvoy Credit Card",
+      "issuer": "HDFC Bank",
+      "network": "Diners Club",
+      "tier": "premium-travel",
+      "fee": {
+        "joining": 3000,
+        "annual": 3000,
+        "waiver": "No spend-based waiver on the issuer's fees page; the fee is charged on the 45th day after card issuance.",
+        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "8 Marriott Bonvoy points per ₹150 at Marriott hotels; 4 per ₹150 on travel, dining and entertainment",
+        "summary": "Marriott Bonvoy Silver Elite status and up to 4 Free Night Awards. Bonus points at ₹1,50,000 and ₹2,50,000 eligible spend milestones (point values are in the issuer's T&C). Earn on other spends is not stated on the product page.",
+        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "summary": "Lounge access is not stated on the issuer's product page (checked 10 Dec 2026).",
+        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "hotels": 2.67,
+          "travel": 1.33
+        },
+        "capNote": "Earn is stated for Marriott hotels (8 points per ₹150) and for travel, dining and entertainment (4 per ₹150). The rate on other spends is not published on the product page.",
+        "assumptionNote": "8 Bonvoy points per ₹150 = 5.33 per ₹100 (2.67%) and 4 per ₹150 = 1.33%; 1 Bonvoy point valued at ₹0.50, our assumption, since the issuer publishes no rupee value.",
+        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "hotel",
+        "rewards"
+      ],
+      "suits": [
+        "Marriott loyalists who want status and free nights",
+        "People who book Marriott stays several times a year",
+        "Travellers who put dining and entertainment on one card"
+      ],
+      "image": {
+        "file": "/images/cards/hdfc-marriott-bonvoy.webp",
+        "alt": "HDFC Bank Marriott Bonvoy credit card face",
+        "credit": "HDFC Bank",
+        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "icici-times-black",
+      "slug": "icici-times-black",
+      "bankSlug": "icici",
+      "name": "ICICI Bank Times Black Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa",
+      "tier": "super-premium",
+      "fee": {
+        "joining": 20000,
+        "annual": 20000,
+        "waiver": "Annual fee waived if spend exceeds ₹25 lakh in the previous year.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2% value back on domestic spends, 2.5% on international spends, paid as reward points",
+        "summary": "Unlimited international lounge access through Priority Pass (1,900+ lounges in 145+ countries) and unlimited domestic lounges for primary and add-on cards. Zomato Gold membership, The Quorum Club access, CribLife lifestyle services, 24x7 concierge, ₹12,000 cancellation cover on domestic flights and hotels.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "Unlimited, primary and add-on cardholders",
+        "international": "Unlimited via Priority Pass; 1,900+ lounges in 145+ countries",
+        "network": "Priority Pass",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "forex": {
+        "markupPct": 1.49,
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "Luxury stay gift card worth ₹10,000 (EaseMyTrip) or ₹12,000 (Lohono); lifestyle gift cards from Toni & Guy (₹3,000) and Interflora (₹1,000).",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "₹2 lakh: Klook experiences. ₹5 lakh: WeWork day passes or airport transfers. ₹10 lakh: Tata CLiQ Luxury gift card worth ₹10,000. ₹20 lakh: one night at Ayatana or Lohono.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 2,
+          "international": 2.5
+        },
+        "capNote": "The issuer states earn as value back: 2% on domestic and 2.5% on international spends.",
+        "assumptionNote": "Rates are the issuer's own value-back figures (2% domestic, 2.5% international), so no point-to-rupee conversion is assumed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "lounge",
+        "travel",
+        "lifestyle"
+      ],
+      "suits": [
+        "Very high spenders who clear the ₹25 lakh waiver",
+        "People who want unlimited lounges for themselves and add-ons",
+        "Luxury travellers who value concierge and hotel perks"
+      ],
+      "image": {
+        "file": "/images/cards/icici-times-black.webp",
+        "alt": "ICICI Bank Times Black credit card face",
+        "credit": "ICICI Bank",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "amex-platinum-charge",
+      "slug": "amex-platinum-charge",
+      "bankSlug": "amex",
+      "name": "American Express Platinum Card",
+      "issuer": "American Express India",
+      "network": "American Express",
+      "tier": "super-premium",
+      "fee": {
+        "joining": null,
+        "annual": 66000,
+        "waiver": "No fee waiver published. Renewal benefit of vouchers up to ₹35,000 on ₹20 lakh spend in the membership year.",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "1 Membership Rewards point per ₹40 spent; 3X on spends abroad; 5X on e-vouchers through ShopWise",
+        "summary": "Global Lounge Collection: 1,550+ lounges in 500+ airports, including Centurion, Priority Pass, Delta Sky Club, Escape and domestic partner lounges. EazyDiner Prime membership with up to 50% off at 1,800+ restaurants, 24x7 concierge, Platinum Experiences and Invites.",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "Domestic partner lounges included in the Global Lounge Collection",
+        "international": "1,550+ lounges in 500+ airports: Centurion, Priority Pass, Delta Sky Club, Escape",
+        "network": "Amex Global Lounge Collection",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "Welcome gift worth up to ₹60,000: Taj Hotels stay, Luxe gift card or The Postcard Hotels.",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "Vouchers up to ₹35,000 on ₹20 lakh spend in the membership year, with the renewal fee paid.",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 1.0
+        },
+        "capNote": "3X points on spends abroad and 5X on ShopWise e-vouchers are additional to the base rate.",
+        "assumptionNote": "1 MR point per ₹40 = 2.5 points per ₹100; 1 point valued at ₹0.40, our assumption matching the other Amex cards on this site.",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "premium",
+        "travel",
+        "lounge",
+        "lifestyle"
+      ],
+      "suits": [
+        "Frequent international travellers who use lounges heavily",
+        "High spenders who want hotel and dining privileges",
+        "People who value service and concierge over cashback"
+      ],
+      "image": {
+        "file": "/images/cards/amex-platinum-charge.webp",
+        "alt": "American Express Platinum Card face",
+        "credit": "American Express",
+        "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "axis-horizon",
+      "slug": "axis-horizon",
+      "bankSlug": "axis",
+      "name": "Axis Bank Horizon Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "premium-travel",
+      "fee": {
+        "joining": 3000,
+        "annual": 3000,
+        "waiver": "Nil for Burgundy accounts opened on or after 1 July 2026 (per the issuer's MITC). No spend-based waiver published.",
+        "source": "https://www.axisbank.com/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "2 EDGE Miles per ₹100 on all spends; 5 EDGE Miles per ₹100 on the Axis Travel EDGE portal and direct airline websites",
+        "summary": "1 EDGE Mile = ₹1. 5,000 EDGE Miles on the first transaction of ₹1,000 or more. 1% fuel surcharge waiver between ₹400 and ₹5,000 (capped at ₹400 a month).",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "international": "2 international airport lounge visits per calendar quarter",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "5,000 EDGE Miles on the first transaction of ₹1,000 or more within 30 days of issuance (not applicable to lifetime-free variants).",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "1,500 EDGE Miles worth ₹1,500 on completion of each anniversary year.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 2,
+          "travel": 5
+        },
+        "capNote": "5 EDGE Miles per ₹100 applies on the Axis Travel EDGE portal and direct airline websites; 2 per ₹100 elsewhere.",
+        "assumptionNote": "1 EDGE Mile = ₹1, stated on the issuer's product page, so 2 EDGE Miles per ₹100 = 2% and 5 per ₹100 = 5%.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "lounge",
+        "rewards"
+      ],
+      "suits": [
+        "Travellers who book flights direct or through the Travel EDGE portal",
+        "People who want 8 international lounge visits a year",
+        "Burgundy customers who get it fee-free"
+      ],
+      "image": {
+        "file": "/images/cards/axis-horizon.webp",
+        "alt": "Axis Bank Horizon credit card face",
+        "credit": "Axis Bank",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "sbi-air-india-signature",
+      "slug": "sbi-air-india-signature",
+      "bankSlug": "sbi",
+      "name": "Air India SBI Signature Credit Card",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "premium-travel",
+      "fee": {
+        "joining": 4999,
+        "annual": 4999,
+        "waiver": "No spend-based waiver stated on the issuer's page. Add-on card fee nil.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "4 reward points per ₹100 spent; 10 per ₹100 on Air India tickets booked through Air India channels",
+        "summary": "1 reward point = 1 Air India Maharaja point, converted within 7 working days of a request. Complimentary Air India Maharaja Club membership. Anniversary gift of 5,000 reward points.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "8 complimentary domestic visits a year, maximum 2 per quarter",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "20,000 reward points on payment of the joining fee.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "₹5 lakh annual spend: 20,000 bonus points. ₹10 lakh: 30,000. ₹20 lakh: 50,000. Up to 1,00,000 bonus points a year.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 2.0,
+          "airindia": 5.0
+        },
+        "capNote": "10 points per ₹100 applies to Air India tickets booked on the Air India website, app, booking offices or call centres.",
+        "assumptionNote": "4 points per ₹100 (10 on Air India tickets); 1 point = 1 Air India Maharaja point, valued at ₹0.50, our assumption, as Air India publishes no fixed rupee value.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "travel",
+        "airline",
+        "rewards",
+        "lounge"
+      ],
+      "suits": [
+        "Air India regulars who book tickets directly",
+        "People building Maharaja points for family travel",
+        "Domestic flyers who want lounge visits"
+      ],
+      "image": {
+        "file": "/images/cards/sbi-air-india-signature.webp",
+        "alt": "Air India SBI Signature credit card face",
+        "credit": "SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
+        "fetched": "2026-12-10"
+      }
+    },
+    {
+      "id": "sbi-phonepe-select-black",
+      "slug": "sbi-phonepe-select-black",
+      "bankSlug": "sbi",
+      "name": "PhonePe SBI Card SELECT BLACK",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "mid",
+      "fee": {
+        "joining": 1499,
+        "annual": 1499,
+        "waiver": "Annual fee reversed on spends of ₹3 lakh or more in the previous membership year.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on eligible PhonePe spends; 5 per ₹100 on eligible online spends; 1 per ₹100 on other spends",
+        "summary": "1 reward point = ₹1. Welcome PhonePe e-gift card worth ₹1,500. Yatra e-voucher worth ₹5,000 on ₹5 lakh annual spend. 4 complimentary domestic lounge visits a year (maximum 1 per quarter).",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "lounge": {
+        "domestic": "4 complimentary domestic visits a year, maximum 1 per quarter",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "welcome": {
+        "summary": "PhonePe e-gift card worth ₹1,500.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "milestones": {
+        "summary": "₹5 lakh annual spend: Yatra e-voucher worth ₹5,000.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "earn": {
+        "rates": {
+          "default": 1,
+          "online": 5,
+          "phonepe": 10
+        },
+        "capNote": "10 points per ₹100 is limited to eligible PhonePe app spends; 5 per ₹100 to eligible online spends; 1 per ₹100 elsewhere.",
+        "assumptionNote": "1 reward point = ₹1, stated by the issuer, so 10 points per ₹100 = 10%, 5 = 5% and 1 = 1%.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      },
+      "tags": [
+        "cashback",
+        "upi",
+        "lounge"
+      ],
+      "suits": [
+        "People who already pay through PhonePe every day",
+        "Online shoppers who want a simple 5% back",
+        "Anyone who wants lounge visits without a big fee"
+      ],
+      "image": {
+        "file": "/images/cards/sbi-phonepe-select-black.webp",
+        "alt": "PhonePe SBI Card SELECT BLACK face",
+        "credit": "SBI Card",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "fetched": "2026-12-10"
+      }
     }
   ]
 }

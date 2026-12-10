@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "rule": "Point values are our stated assumptions for converting issuer points to rupees. Issuer-stated values are marked. Change these in one place; every page recalculates."
   },
   "programs": {
@@ -35,6 +35,22 @@
     "Tata NeuCoin": {
       "paise": 100,
       "basis": "issuer-stated: 1 NeuCoin = ₹1 on Tata Neu"
+    },
+    "HDFC Diners Club Black RP": {
+      "paise": 100,
+      "basis": "issuer-stated: 1 RP = ₹1 on SmartBuy flights/hotels"
+    },
+    "Axis EDGE Miles (Horizon)": {
+      "paise": 100,
+      "basis": "issuer-stated: 1 EDGE Mile = ₹1"
+    },
+    "Marriott Bonvoy point": {
+      "paise": 50,
+      "basis": "assumption: no issuer-stated rupee value"
+    },
+    "Air India Maharaja Point": {
+      "paise": 50,
+      "basis": "assumption: no issuer-stated rupee value"
     }
   }
 }
