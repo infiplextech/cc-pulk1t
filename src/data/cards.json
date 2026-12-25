@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 68 of the 80 cards that carry one. Kotak White and White Reserve are modelled on their milestone scheme instead of a rate: White Pass value (1 White Pass = Rs 0.70 as cashback) earned by crossing spend milestones, with the conversion and the reason stated on the card, and both kept out of the base-rate rankings. Indigo Axis, IndusInd Legend and HDFC MoneyBack carry their issuer's points-per-Rs-100 rate in words because the issuer publishes no rupee value for those points. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate.",
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 69 of the 81 cards that carry one. Kotak White and White Reserve are modelled on their milestone scheme instead of a rate: White Pass value (1 White Pass = Rs 0.70 as cashback) earned by crossing spend milestones, with the conversion and the reason stated on the card, and both kept out of the base-rate rankings. Indigo Axis, IndusInd Legend, HDFC MoneyBack and AU LIT carry their issuer's wording in place of a rate because the issuer publishes either no rupee value for its points or no single rate. Federal OneCard is the one card with no reward row: neither its MITC nor its card terms state a rate. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate.",
     "earnFieldsUpdated": "2026-12-25"
   },
   "cards": [
@@ -3246,7 +3246,15 @@
         "Zero-fee seekers with upgrade flexibility",
         "Small finance bank customers"
       ],
-      "earn": null,
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "AU LIT is customisable: the card earns up to 10X reward points on online and offline transactions once features are bought (features start at Rs 49 a quarter), plus milestone cashback of 5% and 2% on retail spend at the Rs 199 feature tier. Because the rate depends on which features the holder buys, the issuer's page gives no single per-Rs-100 rate.",
+        "assumptionNote": "The earn rate is a function of the paid features a holder selects, so no single per-rupee figure is assumed here.",
+        "source": "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
+        "fetched": "2026-12-25"
+      },
       "image": {
         "file": "/images/cards/au-lit.webp",
         "alt": "Generated card face for AU Bank LIT Credit Card, not the issuer's artwork",
