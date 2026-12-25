@@ -36,6 +36,14 @@ Custom domain lags the deployment by ~1 minute; check `https://cc.pulk1t.xyz/?cb
 - ICICI point values: not published by ICICI anywhere we can see (MITC, rewards T&C, rewards page,
   five card pages). The five point-only ICICI cards stay unvalued on purpose.
 
+## Images (done 2026-12-25)
+All 82 cards have a face on one canvas: 1000x630 webp, ID-1 proportion, trimmed to the card edge,
+upright, one radius and one shadow, in /public/images/cards/<id>.webp. 41 issuer images, 41 generated
+faces (generated ones say so in alt text, credit line and on the card itself).
+Pipeline: /workspace/fresh/normalize.py (issuer art) and /workspace/fresh/placeholder.py (generated),
+/workspace/fresh/wire.py (writes the image object per card). Swapping a card to generated is
+`python3 placeholder.py /workspace/fresh/ph <id>` then rerun wire.py's block or copy the file by hand.
+
 ## Not done — the next block
 Earn rates, caps, forex, lounge, welcome, milestones are still dated 2026-12-07/10 and were not
 re-verified. Automated presence checks are in /workspace/fresh (corpus.json = rendered text of 93 of
