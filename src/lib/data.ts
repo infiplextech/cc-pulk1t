@@ -18,6 +18,8 @@ export interface Earn extends Receipt {
   assumptionNote: string;
   /** Set when the issuer pays points but publishes no rupee value for them: shown in plain words instead of a % back. */
   pointsNote?: string;
+  /** Set when the issuer pays by spend milestone rather than per rupee spent: no per-100 rate exists, so it is shown instead of one. */
+  milestone?: { programme: string; conversion: string; how: string; why: string };
 }
 export interface CardData {
   id: string; slug: string; bankSlug: string; name: string; issuer: string; network: string; tier: string;
@@ -72,6 +74,7 @@ export function baseLabel(c: CardData): string {
     if (typeof r === "number") return `${r}% ${b.label}`;
   }
   if (typeof d === "number") return `${d}%`;
+  if (c.earn?.milestone) return "milestone value";
   if (c.earn?.pointsNote) return "points only";
   return "—";
 }

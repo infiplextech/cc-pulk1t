@@ -125,7 +125,18 @@ export default function CardPage({ bank, slug, go }: { bank: string; slug: strin
       <Reveal>
         <section className="section">
           <h2>What your spend is worth</h2>
-          {c.earn && c.earn.pointsNote ? (
+          {c.earn && c.earn.milestone ? (
+            <>
+              <p className="lede">
+                {c.earn.milestone.programme}: {c.earn.milestone.conversion}
+              </p>
+              <p className="lede">{c.earn.milestone.how}</p>
+              <div className="assume">
+                <strong>Why there is no single rate.</strong> {c.earn.milestone.why}
+                <div style={{ marginTop: 6 }}><Receipt source={c.earn.source} fetched={c.earn.fetched} /></div>
+              </div>
+            </>
+          ) : c.earn && c.earn.pointsNote ? (
             <>
               <p className="lede">{c.earn.pointsNote}</p>
               <div className="assume">

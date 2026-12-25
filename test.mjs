@@ -35,7 +35,8 @@ for (const c of data.cards) {
     if (!c.earn.assumptionNote || c.earn.assumptionNote.length < 20) failures.push(`${c.id}.earn: assumption note missing`);
     const anyRate = Object.values(c.earn.rates).some((v) => typeof v === "number");
     const pointsOnly = typeof c.earn.pointsNote === "string" && c.earn.pointsNote.length > 40;
-    if (!anyRate && !pointsOnly) failures.push(`${c.id}.earn: no numeric rate and no pointsNote`);
+    const milestone = c.earn.milestone && typeof c.earn.milestone.conversion === "string" && c.earn.milestone.conversion.length > 20 && typeof c.earn.milestone.how === "string" && c.earn.milestone.how.length > 40 && typeof c.earn.milestone.why === "string" && c.earn.milestone.why.length > 20;
+    if (!anyRate && !pointsOnly && !milestone) failures.push(`${c.id}.earn: no numeric rate, no pointsNote and no milestone scheme`);
     for (const [k, v] of Object.entries(c.earn.rates)) {
       if (v !== null && (typeof v !== "number" || v < 0 || v > 40)) failures.push(`${c.id}.earn.${k}: implausible rate ${v}`);
     }
