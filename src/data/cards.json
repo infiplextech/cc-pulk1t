@@ -6484,6 +6484,123 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "rbl-savemax",
+      "name": "RBL Bank BankBazaar SaveMax Credit Card",
+      "issuer": "RBL Bank",
+      "network": "Visa",
+      "tier": "cashback",
+      "bankSlug": "rbl",
+      "slug": "rbl-savemax",
+      "fee": {
+        "joining": 0,
+        "annual": 0,
+        "waiver": "Lifetime free, per the issuer's page.",
+        "source": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-bankbazaar-savemax-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null,
+          "groceries": 2.5,
+          "food": 10,
+          "movies": 10
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends, 5x reward points capped at 1,000 points a month"
+          },
+          "food": {
+            "narrow": true,
+            "note": "Zomato only"
+          },
+          "movies": {
+            "narrow": true,
+            "note": "BookMyShow instant discount"
+          }
+        },
+        "capNote": "10% instant discount on BookMyShow, 10% cashback on Zomato, 5x reward points on grocery spend capped at 1,000 reward points a month. The issuer states no general rate for other spend.",
+        "assumptionNote": "The grocery figure is 5x reward points at the ₹0.25 a point RBL uses in its own schedule of charges; the Zomato and BookMyShow figures are the issuer's own percentages.",
+        "source": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-bankbazaar-savemax-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "10% cashback on Zomato; 10% instant discount on BookMyShow; 5x points on groceries",
+        "summary": "A lifetime-free BankBazaar co-brand with Zomato, BookMyShow and grocery rewards; RBL and BankBazaar share revenue on the card.",
+        "source": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-bankbazaar-savemax-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "food",
+        "movies",
+        "groceries",
+        "lifetime-free"
+      ],
+      "suits": [
+        "Zomato regulars",
+        "People who book cinema on BookMyShow",
+        "Anyone wanting a lifetime-free card for everyday spend"
+      ],
+      "image": {
+        "file": "/images/cards/rbl-savemax.webp",
+        "alt": "Generated card face for RBL Bank BankBazaar SaveMax Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "axis-aura",
+      "name": "Axis Bank AURA Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "lifestyle",
+      "bankSlug": "axis",
+      "slug": "axis-aura",
+      "fee": {
+        "joining": 749,
+        "annual": 749,
+        "waiver": "Annual fee of ₹749 applies from the second year; no waiver condition stated on the issuer's page.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "The Axis AURA earns 2 EDGE loyalty points on every ₹200 of spend, redeemable in the EDGE Rewards catalogue. Axis states no rupee value for an EDGE point on the page, so no % back is shown rather than a guessed conversion.",
+        "capNote": "Minimum 30% discount on nutrition and diet consultations from partner nutritionists, per the issuer.",
+        "assumptionNote": "No rupee value is assumed for EDGE points, so the % back figure is left out for this card rather than guessed.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "2 EDGE points per ₹200 spent",
+        "summary": "A lifestyle card with EDGE loyalty points, nutrition and wellness partner benefits, and a ₹749 fee from the second year.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "rewards",
+        "lifestyle",
+        "health"
+      ],
+      "suits": [
+        "People who want a low-fee lifestyle card",
+        "EDGE Rewards catalogue users",
+        "Anyone spending on wellness and nutrition services"
+      ],
+      "image": {
+        "file": "/images/cards/axis-aura.webp",
+        "alt": "Generated card face for Axis Bank AURA Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }

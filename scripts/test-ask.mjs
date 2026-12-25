@@ -39,8 +39,8 @@ const cases = [
   { q: "Which cards are lifetime free?", has: ["no joining and no annual fee"] },
   { q: "ltf cards", has: ["no joining and no annual fee"] },
   { q: "Which card is best for airport lounge access?", has: ["cards in the dataset list lounge access"] },
-  { q: "How many cards are in the dataset?", has: ["103 cards", "18 issuers"] },
-  { q: "How many issuers are there?", has: ["103 cards from 18 issuers"] },
+  { q: "How many cards are in the dataset?", has: ["105 cards", "18 issuers"] },
+  { q: "How many issuers are there?", has: ["105 cards from 18 issuers"] },
   { q: "What is the rent payment rule?", has: ["rent rule"] },
 
   // single card fields
