@@ -3,7 +3,7 @@
     "fetched": "2026-12-10",
     "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed.",
     "feeFieldsRechecked": "2026-12-25",
-    "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for 74 of 82 cards; 8 cards keep their earlier date because the issuer page no longer loads."
+    "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates."
   },
   "cards": [
     {
@@ -138,8 +138,8 @@
         "joining": 5000,
         "annual": 5000,
         "waiver": "No annual-fee waiver is listed in the issuer's fees and charges table; the annual benefit is credited on payment of the annual fee of ₹5,000 + GST.",
-        "source": "https://www.axis.bank.in/retail/cards/credit-card/axis-bank-atlas-credit-card",
-        "fetched": "2026-12-10"
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Travel-focussed EDGE miles card; earn on travel and transfers to airline and hotel partners.",
@@ -1175,8 +1175,8 @@
         "joining": 2999,
         "annual": 2999,
         "waiver": "Renewal fee waived on annual spends of ₹3 lakh.",
-        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
-        "fetched": "2026-12-07"
+        "source": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-prime.html",
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹100 on dining, departmental stores, movies and grocery; 2 RP per ₹100 on other retail spends except fuel (4 RP = ₹1)",
@@ -1231,8 +1231,8 @@
         "joining": 4999,
         "annual": 4999,
         "waiver": "Annual fee reversed on spends of ₹10 lakh.",
-        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
-        "fetched": "2026-12-07"
+        "source": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5X reward points on dining, departmental stores and grocery; 2 RP per ₹100 on all other spends except fuel (4 RP = ₹1)",
@@ -3019,7 +3019,7 @@
         "annual": 2499,
         "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹2,499 waived on ₹2,50,000 spend in the preceding anniversary year (issuer-stated).",
         "source": "https://www.bobcard.co.in/credit-card-types/eterna",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3 reward points per ₹100 on most spends; 5X (15 points per ₹100) on dining, travel and shopping",
@@ -3425,7 +3425,7 @@
         "annual": 1000,
         "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹1,000 waived on ₹1,20,000 spend in the preceding anniversary year.",
         "source": "https://www.bobcard.co.in/credit-card-types/premier",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹100 on travel, international and dining spends (5X); 2 points per ₹100 on other categories",
@@ -3491,7 +3491,7 @@
         "annual": 750,
         "waiver": "₹0 joining/first-year fee w.e.f. 1 Sep 2026; annual fee ₹750 waived on ₹70,000 spend in the preceding anniversary year.",
         "source": "https://www.bobcard.co.in/credit-card-types/select",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹100 on online and dining spends (5X); 1 point per ₹100 on other categories",
@@ -3551,7 +3551,7 @@
         "annual": 0,
         "waiver": "Zero joining and annual fees (issuer-stated). Issued against a fixed deposit of ₹30,000 or more, without income proof.",
         "source": "https://www.bobcard.co.in/credit-card-types/prime",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹100 on all spends",
@@ -3609,7 +3609,7 @@
         "annual": 350,
         "waiver": "Joining ₹500 and annual ₹350. The issuer does not state a spend-based waiver on the card page; the MITC carries the full charge schedule.",
         "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "40 reward points per ₹100 on IRCTC train bookings in peak booking windows (16 points otherwise); 4 points per ₹100 at departmental stores; 2 points per ₹100 on other spends",
