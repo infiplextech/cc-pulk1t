@@ -1473,9 +1473,9 @@
       },
       "image": {
         "file": "/images/cards/hsbc-live-plus.webp",
-        "alt": "HSBC Live+ Credit Card",
-        "credit": "Image: HSBC India",
-        "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+        "alt": "Generated card face for HSBC Live+ Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
     },
@@ -3765,9 +3765,9 @@
       },
       "image": {
         "file": "/images/cards/bobcard-irctc.webp",
-        "alt": "IRCTC BOBCARD credit card face",
-        "credit": "BOBCARD",
-        "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
+        "alt": "Generated card face for IRCTC BOBCARD Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
     },
