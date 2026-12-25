@@ -60,6 +60,46 @@ function contextText(result: AskResult): string {
   return lines.join("\n");
 }
 
+
+const CATEGORY_WORDS: Record<string, string[]> = {
+  amazon: ["amazon"], flipkart: ["flipkart"], myntra: ["myntra"],
+  online: ["online", "ecommerce", "e-commerce", "shopping"],
+  groceries: ["grocery", "groceries", "supermarket"],
+  food: ["food", "dining", "restaurant", "swiggy", "zomato"],
+  travel: ["travel", "flight", "flights", "hotel", "hotels", "airline"],
+  fuel: ["fuel", "petrol", "diesel"],
+  bills: ["bill", "bills", "utility", "utilities", "insurance"],
+  upi: ["upi", "rupay"], offline: ["offline", "store", "pos", "swipe"],
+  intl: ["international", "foreign", "abroad", "overseas"],
+};
+
+const GENERIC_NAME = new Set(["card", "cards", "credit", "bank", "india", "limited", "ltd", "the", "of", "a", "an", "and", "edition", "metal", "reward", "points"]);
+
+/**
+ * The rewrite is decoration on top of the sourced answer. It is shown only when it
+ * names the same card the sourced answer names and does not drag in a spend category
+ * the question never asked about. Anything else falls back to the sourced sentence.
+ */
+function rewriteIsBetter(answer: string, question: string, result: AskResult): boolean {
+  const primary = result.citations[0]?.name;
+  if (!primary) return false;
+  const lcAnswer = answer.toLowerCase();
+  const tokens = primary.toLowerCase().split(/[^a-z0-9]+/).filter((t) => t.length >= 4 && !GENERIC_NAME.has(t));
+  if (tokens.length && !tokens.some((t) => lcAnswer.includes(t))) return false;
+  // The headline figure the sourced answer leads with for that card must survive the rewrite.
+  const headline = result.citations[0]?.fields?.[0]?.value ?? "";
+  const headNum = (headline.replace(/,/g, "").match(/\d+(?:\.\d+)?/) ?? [""])[0];
+  if (headNum && !answer.replace(/,/g, "").includes(headNum)) return false;
+  const lq = question.toLowerCase();
+  for (const words of Object.values(CATEGORY_WORDS)) {
+    const inAnswer = words.some((w) => lcAnswer.includes(w));
+    if (!inAnswer) continue;
+    const inQuestion = words.some((w) => lq.includes(w));
+    if (!inQuestion) return false;
+  }
+  return true;
+}
+
 /** Every number in the model's answer must already appear in the grounded context. */
 function numbersGrounded(answer: string, context: string): boolean {
   const strip = (s: string) => s.replace(/,/g, "");
@@ -174,7 +214,7 @@ export default {
     }
 
     // 4. Reject anything that invented a number, or refused, and fall back to the sourced answer.
-    const clean = answer && !/^NOT_IN_DATA/i.test(answer) && numbersGrounded(answer, context);
+    const clean = answer && !/^NOT_IN_DATA/i.test(answer) && numbersGrounded(answer, context) && rewriteIsBetter(answer, q, result);
     if (!clean) {
       return json({
         ok: false,
