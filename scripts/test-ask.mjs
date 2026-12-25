@@ -20,7 +20,7 @@ const server = createServer(async (req, res) => {
 });
 await new Promise((r) => server.listen(4199, r));
 
-const puppeteer = (await import(join(root, "..", "node_modules", "puppeteer-core", "lib", "esm", "puppeteer", "puppeteer-core.js"))).default;
+const puppeteer = (await import("puppeteer-core")).default;
 const browser = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", headless: "new", args: ["--no-sandbox", "--disable-dev-shm-usage"] });
 const page = await browser.newPage();
 await page.goto("http://localhost:4199/ask", { waitUntil: "networkidle0", timeout: 60000 });

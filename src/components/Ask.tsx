@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cards, fetched } from "../lib/data";
 import { ask, askExamples, type AskResult } from "../lib/ask";
@@ -25,10 +25,50 @@ function Cited({ c }: { c: AskResult["citations"][number] }) {
   );
 }
 
+interface ModelReply {
+  ok: boolean;
+  answer?: string;
+  reason?: string;
+  model?: string;
+  neuronsUsedToday?: number;
+  neuronBudget?: number;
+}
+
 export default function Ask() {
   const [q, setQ] = useState("");
   const [asked, setAsked] = useState<string | null>(null);
+  const [model, setModel] = useState<ModelReply | null>(null);
+  const [pending, setPending] = useState(false);
+  const runId = useRef(0);
   const result = useMemo(() => (asked ? ask(asked) : null), [asked]);
+
+  useEffect(() => {
+    if (!asked) return;
+    const mine = ++runId.current;
+    setModel(null);
+    setPending(true);
+    const controller = new AbortController();
+    fetch("/api/ask", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ q: asked }),
+      signal: controller.signal,
+    })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((data: ModelReply) => {
+        if (runId.current === mine) setModel(data);
+      })
+      .catch(() => {
+        if (runId.current === mine) setModel(null);
+      })
+      .finally(() => {
+        if (runId.current === mine) setPending(false);
+      });
+    return () => controller.abort();
+  }, [asked]);
+
+  const rewritten = model?.ok && model.answer ? model.answer : null;
+
   return (
     <section className="page">
       <div className="container" style={{ maxWidth: 780 }}>
@@ -39,7 +79,8 @@ export default function Ask() {
             Every answer cites the rows it used, and every row cites the issuer page it came from.
           </p>
           <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 26, lineHeight: 1.7 }}>
-            {cards.length} cards · every field receipted · retrieval runs in your browser over cards.json · no model in the loop, so nothing can be invented
+            {cards.length} cards · every field receipted · retrieval runs over cards.json · a language model may rephrase the
+            sourced answer, and its wording is discarded if it adds a number the rows do not hold
           </p>
         </Reveal>
         <form
@@ -73,7 +114,21 @@ export default function Ask() {
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="mono" style={{ fontSize: 12, color: "var(--paper-faint)", marginBottom: 10 }}>YOU ASKED: {asked}</p>
+              {rewritten && (
+                <div style={{ marginBottom: 12 }}>
+                  <p className="ask-rewrite">{rewritten}</p>
+                  <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginTop: 6 }}>
+                    Rewritten from the cited rows by {model?.model?.replace("@cf/meta/", "") ?? "a language model"} · nothing outside those rows was available to it
+                    {typeof model?.neuronsUsedToday === "number" && typeof model?.neuronBudget === "number"
+                      ? ` · ${model.neuronsUsedToday}/${model.neuronBudget} neurons used today`
+                      : ""}
+                  </p>
+                </div>
+              )}
               <p className="ask-answer">{result.answer}</p>
+              {pending && (
+                <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginTop: 6 }}>rewriting from the cited rows…</p>
+              )}
               {result.citations.length > 0 && (
                 <>
                   <p className="mono" style={{ fontSize: 12, color: "var(--accent)", letterSpacing: "0.1em", margin: "16px 0 8px" }}>CITED ROWS</p>
@@ -89,6 +144,9 @@ export default function Ask() {
               )}
               <p className="mono" style={{ fontSize: 11, color: "var(--paper-faint)", marginTop: 16, lineHeight: 1.7 }}>
                 {result.basis}{result.ok ? ` Matched: ${result.intent}.` : ""}
+                {model && !model.ok && model.reason === "daily_budget_spent"
+                  ? " The model's daily allowance is spent; this is the sourced answer."
+                  : ""}
               </p>
             </motion.div>
           )}

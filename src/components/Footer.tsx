@@ -12,7 +12,7 @@ export default function Footer() {
         </div>
         <div className="footer-meta right">
           <p>built by <a href="https://pulk1t.xyz" target="_blank" rel="noreferrer" style={{ color: "var(--paper-dim)" }}>pulkit</a> · every fact with a receipt</p>
-          <p>release v0.5.0 · 10 december 2026</p>
+          <p>release v0.7.0 · 25 december 2026</p>
         </div>
       </div>
     </footer>
