@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 17 of 82 cards, the ones people compare most. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 22 of 82 cards, the ones people compare most. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -668,7 +668,7 @@
         "capNote": "Fuel earn capped at issuer-stated monthly limits.",
         "assumptionNote": "20 EDGE points per ₹100 at IOCL = 4% value back; 5 per ₹100 online = 1% (issuer-stated value).",
         "source": "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -1636,13 +1636,13 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.2,
-          "offline": 0.4
+          "default": 2,
+          "offline": 4
         },
         "capNote": "2X applies to retail shopping spends.",
-        "assumptionNote": "2 EDGE RP per ₹200 = 1 RP/₹100 (2X retail = 2 RP/₹100); 1 RP valued at ₹0.20 in the EDGE catalogue (our assumption).",
+        "assumptionNote": "10 EDGE RP per ₹200 = 5 RP/₹100; 2X on retail = 10 RP/₹100. 1 EDGE point valued at ₹0.40 (our assumption; issuer voucher value ₹0.20), consistent across Axis cards.",
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-select-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/axis-select.webp",
@@ -2597,7 +2597,7 @@
         "capNote": "No EDGE points on insurance, rent, fuel, education, wallet, toll and similar MCCs.",
         "assumptionNote": "10 points per ₹200 = 5 per ₹100; issuer states 1 EDGE point = ₹0.20 against vouchers; we value at ₹0.40 assuming 5:2 transfer to partner miles (our assumption).",
         "source": "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/axis-privilege.webp",
@@ -2787,7 +2787,7 @@
         },
         "assumptionNote": "2 points per ₹125 = 1.6 per ₹100; 10X (16%) on apparel and departmental store MCCs, not mapped to our spend categories. 1 EDGE point valued at ₹0.40 (our assumption; issuer voucher value ₹0.20).",
         "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/axis-rewards.webp",
@@ -4791,7 +4791,7 @@
         "capNote": "5 EDGE Miles per ₹100 applies on the Axis Travel EDGE portal and direct airline websites; 2 per ₹100 elsewhere.",
         "assumptionNote": "1 EDGE Mile = ₹1, stated on the issuer's product page, so 2 EDGE Miles per ₹100 = 2% and 5 per ₹100 = 5%.",
         "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "tags": [
         "travel",
