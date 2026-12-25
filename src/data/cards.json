@@ -229,9 +229,9 @@
       "slug": "hsbc-premier",
       "image": {
         "file": "/images/cards/hsbc-premier.webp",
-        "alt": "HSBC Premier credit card face",
-        "credit": "HSBC India",
-        "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
+        "alt": "Generated card face for HSBC Premier Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       },
       "suits": [
@@ -763,9 +763,9 @@
       "slug": "hdfc-regalia-gold",
       "image": {
         "file": "/images/cards/hdfc-regalia-gold.webp",
-        "alt": "HDFC Bank Regalia Gold credit card face",
-        "credit": "HDFC Bank",
-        "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
+        "alt": "Generated card face for HDFC Bank Regalia Gold, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       },
       "suits": [
@@ -830,9 +830,9 @@
       "slug": "idfc-first-wealth",
       "image": {
         "file": "/images/cards/idfc-first-wealth.webp",
-        "alt": "IDFC FIRST Bank Wealth credit card face",
-        "credit": "IDFC FIRST Bank",
-        "source": "https://www.idfcfirstbank.com/credit-card/wealth",
+        "alt": "Generated card face for IDFC FIRST Wealth, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       },
       "suits": [
@@ -3826,9 +3826,9 @@
       },
       "image": {
         "file": "/images/cards/indusind-pinnacle.webp",
-        "alt": "IndusInd Bank Pinnacle credit card face",
-        "credit": "IndusInd Bank",
-        "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "alt": "Generated card face for IndusInd Bank Pinnacle Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
     },
@@ -4759,9 +4759,9 @@
       ],
       "image": {
         "file": "/images/cards/hdfc-marriott-bonvoy.webp",
-        "alt": "HDFC Bank Marriott Bonvoy credit card face",
-        "credit": "HDFC Bank",
-        "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+        "alt": "Generated card face for HDFC Bank Marriott Bonvoy Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
     },
