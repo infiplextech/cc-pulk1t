@@ -1,0 +1,49 @@
+# cc.pulk1t.xyz — state after 2026-12-25 pass
+
+## Live
+- Site v0.7.2 on cc.pulk1t.xyz, 82 cards, Pages project `cc`, account d887bbabb1f0a56a6a6430a33e6cf8aa.
+- Worker `cc-ask` serves https://cc.pulk1t.xyz/api/ask (route `cc.pulk1t.xyz/api/*`).
+  - Model @cf/meta/llama-3.1-8b-instruct-fp8-fast, grounded on the retrieval rows only.
+  - KV namespace `cc-ask-budget` (a724864c4ee6429885a0eae66e205bed) holds the daily neuron counter.
+  - DAILY_NEURON_BUDGET=7000 of the 10,000 free neurons; MODEL_ENABLED=1.
+  - Guard proven: with budget below usage the endpoint returns reason `daily_budget_spent`
+    and the deterministic answer.
+
+## Credentials used (files written by the vault, mode 0600)
+- Cloudflare (account d887bbabb…): /home/sandbox/.vault/krsna-cloudflare-setup-api-token-33c2c1/password
+- GitHub push: /home/sandbox/.vault/github-infiplextech-token-5f620b/password
+  (push with `git -c "http.extraheader=Authorization: Basic $(printf 'x-access-token:%s' "$G" | base64 -w0)" push`)
+- The vault item "Cloudflare API token (Pages edit, ophmap account)" is the WRONG account
+  (Apoorvagoyal77's); do not use it for cc.
+
+## Deploy
+```
+cd /workspace/cc-pulk1t
+node scripts/gen-sitemap.mjs && node test.mjs && npx vite build && node scripts/test-ask.mjs
+export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/krsna-cloudflare-setup-api-token-33c2c1/password)
+export CLOUDFLARE_ACCOUNT_ID=d887bbabb1f0a56a6a6430a33e6cf8aa
+(cd worker && npx wrangler@3 deploy)          # only when cards.json changed (it is bundled into the Worker)
+npx wrangler@3 pages deploy dist --project-name cc --branch main --commit-dirty=true --commit-message "…"
+```
+Custom domain lags the deployment by ~1 minute; check `https://cc.pulk1t.xyz/?cb=N` before calling it live.
+
+## Done 2026-12-25
+- Workers AI layer built, guarded, deployed; Ask page shows the rewrite above the sourced answer.
+- Fee fields: all 82 re-read against the issuer document, stamped 2026-12-25.
+  - ICICI Emeralde Private Metal 12,000 -> 12,499 (MITC updated 15 Dec 2026), logged in changes.json.
+  - SBI Prime/Elite URLs were 404, re-pointed; Axis Atlas 502, re-pointed; BOBCARD read in a browser.
+  - ICICI Platinum Chip: ₹99 legacy fee noted in the waiver field.
+- ICICI point values: not published by ICICI anywhere we can see (MITC, rewards T&C, rewards page,
+  five card pages). The five point-only ICICI cards stay unvalued on purpose.
+
+## Not done — the next block
+Earn rates, caps, forex, lounge, welcome, milestones are still dated 2026-12-07/10 and were not
+re-verified. Automated presence checks are in /workspace/fresh (corpus.json = rendered text of 93 of
+102 issuer URLs; tiers.py, table.py, earn.py). They cannot read "6 points per ₹200" phrasing, so this
+needs per-card reading of each card's reward section.
+
+Suggested order: the cards people actually compare first (hdfc-infinia, icici-emeralde-private-metal,
+axis-atlas, hsbc-premier, sbi-cashback, scapia-federal, kiwi-rupay, amex-platinum-travel, axis-magnus,
+hdfc-millennia, amazon-pay-icici, flipkart-axis), then the rest by issuer.
+
+Also open: federal.bank.in/scapia (earn source, no www) does not load; use www.federal.bank.in/scapia.
