@@ -5845,7 +5845,7 @@
       "fee": {
         "joining": 1499,
         "annual": 1499,
-        "waiver": "Annual fee waived on annual spends of Rs 3 lakh or more in the preceding year.",
+        "waiver": "Annual fee waived on annual spends of ₹3 lakh or more in the preceding year.",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
         "fetched": "2026-12-25"
       },
@@ -5875,14 +5875,14 @@
             "note": "Dining, movies, entertainment and travel"
           }
         },
-        "capNote": "10 reward points per Rs 100 at Apollo 24|7 and Apollo Pharmacy, 2 per Rs 100 on dining, movies, entertainment and travel, 1 per Rs 200 on other purchases; 1 reward point = 1 Health Credit = Rs 1, the value the issuer states.",
-        "assumptionNote": "Reward points valued at the issuer's own Rs 1 each (1 point = 1 Health Credit = Re 1).",
+        "capNote": "10 reward points per ₹100 at Apollo 24|7 and Apollo Pharmacy, 2 per ₹100 on dining, movies, entertainment and travel, 1 per ₹200 on other purchases; 1 reward point = 1 Health Credit = ₹1, the value the issuer states.",
+        "assumptionNote": "Reward points valued at the issuer's own ₹1 each (1 point = 1 Health Credit = Re 1).",
         "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
         "fetched": "2026-12-25"
       },
       "rewards": {
-        "rate": "10 reward points per Rs 100 at Apollo 24|7 and Apollo Pharmacy",
-        "summary": "Rs 1,500 Apollo 24|7 e-gift voucher and a year of FITPASS PRO on payment of the joining fee, a health check-up package at Rs 50,000 spend, renewal fee reversal at Rs 3 lakh and a smartwatch at Rs 6 lakh, 4 complimentary lounge visits.",
+        "rate": "10 reward points per ₹100 at Apollo 24|7 and Apollo Pharmacy",
+        "summary": "₹1,500 Apollo 24|7 e-gift voucher and a year of FITPASS PRO on payment of the joining fee, a health check-up package at ₹50,000 spend, renewal fee reversal at ₹3 lakh and a smartwatch at ₹6 lakh, 4 complimentary lounge visits.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
         "fetched": "2026-12-25"
       },
@@ -5918,7 +5918,7 @@
       "fee": {
         "joining": 1499,
         "annual": 1499,
-        "waiver": "Annual fee waived on annual spends of Rs 2 lakh or more in the preceding year.",
+        "waiver": "Annual fee waived on annual spends of ₹2 lakh or more in the preceding year.",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
         "fetched": "2026-12-25"
       },
@@ -5934,14 +5934,14 @@
           }
         },
         "pointsNote": "The Octane earns 25X reward points on fuel at BPCL pumps, which the issuer states as 7.25% value back including the 1% fuel surcharge waiver, capped at 2,500 reward points a billing cycle. The issuer's page does not state a reward rate for other spend, so no general figure is shown.",
-        "capNote": "2,500 reward points per billing cycle on BPCL fuel; 6,000 bonus reward points worth Rs 1,500 on payment of the annual fee; fee reversed on Rs 2 lakh annual spend.",
+        "capNote": "2,500 reward points per billing cycle on BPCL fuel; 6,000 bonus reward points worth ₹1,500 on payment of the annual fee; fee reversed on ₹2 lakh annual spend.",
         "assumptionNote": "The fuel figure is the issuer's own 7.25% value back less the 1% surcharge waiver, so only the earn is counted as a rate.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
         "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "25X reward points on BPCL fuel (7.25% value back including the surcharge waiver)",
-        "summary": "6,000 bonus reward points worth Rs 1,500 on annual fee payment, instant redemption at BPCL pumps, fee reversal at Rs 2 lakh annual spend.",
+        "summary": "6,000 bonus reward points worth ₹1,500 on annual fee payment, instant redemption at BPCL pumps, fee reversal at ₹2 lakh annual spend.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
         "fetched": "2026-12-25"
       },
@@ -5953,7 +5953,7 @@
       "suits": [
         "High fuel spenders at BPCL pumps",
         "People who want a single fuel card with milestone rewards",
-        "Drivers spending over Rs 10,000 a month on fuel"
+        "Drivers spending over ₹10,000 a month on fuel"
       ],
       "image": {
         "file": "/images/cards/bpcl-sbi-octane.webp",
@@ -5974,7 +5974,7 @@
       "fee": {
         "joining": 2999,
         "annual": 2999,
-        "waiver": "Annual fee waived on annual spends of Rs 3 lakh or more in the preceding year.",
+        "waiver": "Annual fee waived on annual spends of ₹3 lakh or more in the preceding year.",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
         "fetched": "2026-12-25"
       },
@@ -5994,15 +5994,15 @@
             "note": "Other participating Reliance Retail stores, excluding UPI payments"
           }
         },
-        "pointsNote": "The Reliance SBI Card PRIME pays 20 reward points per Rs 100 at AJIO and JioMart online, and 10 reward points per Rs 100 at other participating Reliance Retail stores, both excluding UPI payments. The issuer's page does not state a rupee value for the points, so no general % back is shown rather than a guessed conversion.",
-        "capNote": "Free movie ticket each month; Rs 8,750 of Reliance Retail vouchers on Rs 3 lakh of annual spend at participating stores.",
-        "assumptionNote": "The percentages shown are the per-Rs-100 point rates at the Rs 0.25 a point SBI Card uses in its own documents; the PRIME page itself gives no point value.",
+        "pointsNote": "The Reliance SBI Card PRIME pays 20 reward points per ₹100 at AJIO and JioMart online, and 10 reward points per ₹100 at other participating Reliance Retail stores, both excluding UPI payments. The issuer's page does not state a rupee value for the points, so no general % back is shown rather than a guessed conversion.",
+        "capNote": "Free movie ticket each month; ₹8,750 of Reliance Retail vouchers on ₹3 lakh of annual spend at participating stores.",
+        "assumptionNote": "The percentages shown are the per-Rs-100 point rates at the ₹0.25 a point SBI Card uses in its own documents; the PRIME page itself gives no point value.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
         "fetched": "2026-12-25"
       },
       "rewards": {
-        "rate": "20 reward points per Rs 100 at AJIO and JioMart; 10 per Rs 100 at Reliance Retail stores",
-        "summary": "A free movie ticket every month, Reliance Retail vouchers at Rs 3 lakh annual spend, and welcome vouchers redeemable at participating Reliance stores.",
+        "rate": "20 reward points per ₹100 at AJIO and JioMart; 10 per ₹100 at Reliance Retail stores",
+        "summary": "A free movie ticket every month, Reliance Retail vouchers at ₹3 lakh annual spend, and welcome vouchers redeemable at participating Reliance stores.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
         "fetched": "2026-12-25"
       },
