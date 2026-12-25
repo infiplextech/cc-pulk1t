@@ -6087,6 +6087,62 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "ola-money-sbi",
+      "name": "Ola Money SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "cashback",
+      "bankSlug": "sbi",
+      "slug": "ola-money-sbi",
+      "fee": {
+        "joining": 0,
+        "annual": 499,
+        "waiver": "Annual fee waived on annual spends of ₹1 lakh or more in the preceding year.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 1,
+          "taxi": 7
+        },
+        "rateScope": {
+          "taxi": {
+            "narrow": true,
+            "note": "Ola rides booked through the Ola app"
+          }
+        },
+        "capNote": "1% reward points on all spends and a total of 7% reward points on Ola rides, with an extra 8% on Ola rides in the first year during the offer period, per the issuer's card terms.",
+        "assumptionNote": "Reward points counted at face value as the issuer states them (1% and 7% of spend); the card terms do not publish a rupee value per point.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/tnc/OLA-TnC-and-MITC-22JUL2025-CTP.pdf",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "7% reward points on Ola rides; 1% on all other spends",
+        "summary": "No joining fee and an Ola-focused rewards rate; the issuer's terms add 8% extra points on Ola rides during the first-year offer period.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/tnc/OLA-TnC-and-MITC-22JUL2025-CTP.pdf",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "apps",
+        "taxi"
+      ],
+      "suits": [
+        "People who take Ola rides often",
+        "Anyone wanting a no-joining-fee everyday card",
+        "Riders who book through the Ola app"
+      ],
+      "image": {
+        "file": "/images/cards/ola-money-sbi.webp",
+        "alt": "Generated card face for Ola Money SBI Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }
