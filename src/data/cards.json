@@ -6355,6 +6355,135 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "hdfc-pixel-play",
+      "name": "HDFC Bank PIXEL Play Credit Card",
+      "issuer": "HDFC Bank",
+      "network": "Visa",
+      "tier": "cashback",
+      "bankSlug": "hdfc",
+      "slug": "hdfc-pixel-play",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Renewal fee waived on ₹1 lakh or more of spend in the year before the renewal date; joining fee waived on ₹20,000 of spend within 90 days of issuance.",
+        "source": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card/fees-and-charges",
+        "fetched": "2026-12-25"
+      },
+      "forex": {
+        "markupPct": 3.5,
+        "source": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card/fees-and-charges",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null,
+          "dining": 5,
+          "travel": 5,
+          "groceries": 5,
+          "online": 3
+        },
+        "rateScope": {
+          "dining": {
+            "narrow": true,
+            "note": "The two chosen packs: BookMyShow and Zomato for dining and entertainment"
+          },
+          "travel": {
+            "narrow": true,
+            "note": "The two chosen packs: MakeMyTrip and Uber for travel"
+          },
+          "groceries": {
+            "narrow": true,
+            "note": "The two chosen packs: Blinkit and Reliance Smart Bazaar for grocery"
+          },
+          "online": {
+            "narrow": true,
+            "note": "Amazon, Flipkart or PayZapp"
+          }
+        },
+        "capNote": "5% cashback on any two chosen packs (dining and entertainment, travel, grocery, electronics with Croma and Reliance Digital, or fashion with Nykaa and Myntra), 3% on Amazon, Flipkart or PayZapp, and 1% on UPI spends on the RuPay variant. The issuer states no rate for other spends.",
+        "assumptionNote": "Cashback at face value as the issuer states it; no rate is assumed for categories outside the chosen packs.",
+        "source": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "5% cashback on two chosen category packs; 3% on Amazon, Flipkart and PayZapp",
+        "summary": "Pick any two partner packs (BookMyShow and Zomato, MakeMyTrip and Uber, Blinkit and Reliance Smart Bazaar, Croma and Reliance Digital, Nykaa and Myntra), customisable card design and billing cycle, 1% fuel surcharge waiver.",
+        "source": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "shopping",
+        "food",
+        "movies",
+        "travel",
+        "online"
+      ],
+      "suits": [
+        "Online shoppers who want to pick their own reward categories",
+        "People who spend on Zomato, Blinkit, Croma or Myntra",
+        "Anyone wanting a cheap card with a customisable design"
+      ],
+      "image": {
+        "file": "/images/cards/hdfc-pixel-play.webp",
+        "alt": "Generated card face for HDFC Bank PIXEL Play Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "axis-freecharge",
+      "name": "Axis Bank Freecharge Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "cashback",
+      "bankSlug": "axis",
+      "slug": "axis-freecharge",
+      "fee": {
+        "joining": 250,
+        "annual": 250,
+        "waiver": "No annual fee in the first year; ₹250 from the second year. Rent and wallet-load transactions do not count towards the waiver spend.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "The Freecharge card earns 1 EDGE REWARD point per spend plus milestone rewards, redeemable against 500+ options. Axis's page states no per-₹100 rate and no rupee value for an EDGE point, so no % back is shown rather than a guessed conversion.",
+        "capNote": "Milestone rewards on spend; rent and wallet-load transactions are excluded from spend counted for the annual fee waiver.",
+        "assumptionNote": "No rupee value is assumed for EDGE points and the page gives no per-rupee rate, so no % back is shown.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "1 EDGE REWARD point per spend plus milestone rewards",
+        "summary": "A Freecharge co-brand on Visa Platinum with a virtual card option, milestone rewards and a ₹250 joining fee.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "apps",
+        "online"
+      ],
+      "suits": [
+        "Freecharge users",
+        "People wanting a very cheap entry card",
+        "Anyone who pays bills and recharges in the Freecharge app"
+      ],
+      "image": {
+        "file": "/images/cards/axis-freecharge.webp",
+        "alt": "Generated card face for Axis Bank Freecharge Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }
