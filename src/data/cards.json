@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 42 of 82 cards. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 47 of 82 cards. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -3108,7 +3108,7 @@
         "capNote": "5X categories (dining, travel, shopping) capped at 5,000 points per statement cycle; no points on fuel.",
         "assumptionNote": "3 points per ₹100 base, 15 per ₹100 on 5X categories; 1 point = ₹0.25 as cashback (issuer-stated).",
         "source": "https://www.bobcard.co.in/credit-card-types/eterna",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/bobcard-eterna.webp",
@@ -3560,7 +3560,7 @@
         "capNote": "5X earn capped at 2,000 points per statement cycle on travel, international and dining. No points on fuel.",
         "assumptionNote": "10 points per ₹100 on 5X categories and 2 per ₹100 otherwise; 1 point = ₹0.25 as cashback (issuer-stated), so 2.5% and 0.5%.",
         "source": "https://www.bobcard.co.in/credit-card-types/premier",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/bobcard-premier.webp",
@@ -3620,7 +3620,7 @@
         "capNote": "5X earn capped at 1,000 points per statement cycle on online and dining. No points on fuel.",
         "assumptionNote": "5 points per ₹100 on online and dining and 1 per ₹100 otherwise; 1 point = ₹0.20 as cashback (issuer-stated), so 1% and 0.2%.",
         "source": "https://www.bobcard.co.in/credit-card-types/select",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/bobcard-select.webp",
@@ -3678,7 +3678,7 @@
         "capNote": "No reward points on fuel or on the issuer's excluded MCCs. Points redeem only as statement cashback.",
         "assumptionNote": "2 reward points per ₹100 on all spends; 1 point = ₹0.20 as cashback (issuer-stated), so 0.4%.",
         "source": "https://www.bobcard.co.in/credit-card-types/prime",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/bobcard-prime.webp",
@@ -3761,7 +3761,7 @@
         "capNote": "Capped at 1,000 points a statement cycle (250 IRCTC travel points). 40 points per ₹100 applies only in peak booking windows; 16 points (4%) otherwise. No points on fuel.",
         "assumptionNote": "40 points per ₹100 on peak-window IRCTC bookings, 4 on departmental stores, 2 on other spends; 1 point = ₹0.25 (issuer-stated), so 10%, 1% and 0.5%.",
         "source": "https://www.bobcard.co.in/credit-card-types/irctc-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/bobcard-irctc.webp",
