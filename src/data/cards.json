@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 12 of 82 cards: the ones people compare most. The other 70 keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 17 of 82 cards, the ones people compare most. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -609,7 +609,7 @@
         "capNote": "10% on Swiggy (food, Instamart, Dineout) up to ₹15,000 spend/cycle; 5% e-shopping up to ₹30,000; 1% others up to ₹50,000.",
         "assumptionNote": "Cashback at face value, per the issuer value chart.",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card/value-chart",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -787,7 +787,7 @@
         "capNote": "5X RP on Myntra, Nykaa, Reliance Digital and more.",
         "assumptionNote": "5 RP per ₹200; 1 RP valued at ₹0.50 on SmartBuy flights/hotels (our assumption).",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -980,7 +980,7 @@
         "capNote": "5% applies to bill payments and recharges via Google Pay; 4% on Swiggy, Zomato, Ola.",
         "assumptionNote": "Cashback at face value, issuer-stated rates.",
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/axis-ace.webp",
@@ -2471,17 +2471,17 @@
         "rateScope": {
           "bills": {
             "narrow": true,
-            "note": "Airtel Thanks app only"
+            "note": "Airtel Thanks App bill payments only"
           }
         },
         "rates": {
           "default": 1,
-          "bills": 10
+          "bills": 25
         },
-        "capNote": "10% utility tier via Airtel Thanks app only, capped monthly at the base cashback earned that month; 25% Airtel tier capped at twice the base. Excluded MCCs earn nothing.",
-        "assumptionNote": "Cashback is rupee-denominated and credited to the statement (issuer-stated).",
+        "capNote": "25% cashback on Airtel mobile, broadband, WiFi and DTH bills paid in the Airtel Thanks App, capped each month at twice the base cashback earned in that statement period (issuer page).",
+        "assumptionNote": "25% cashback on Airtel bills via the Airtel Thanks App and 1% elsewhere, at face value; the monthly cap is not modelled.",
         "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/axis-airtel.webp",
@@ -4583,7 +4583,7 @@
         "capNote": "Earn is stated for Marriott hotels (8 points per ₹150) and for travel, dining and entertainment (4 per ₹150). The rate on other spends is not published on the product page.",
         "assumptionNote": "8 Bonvoy points per ₹150 = 5.33 per ₹100 (2.67%) and 4 per ₹150 = 1.33%; 1 Bonvoy point valued at ₹0.50, our assumption, since the issuer publishes no rupee value.",
         "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "tags": [
         "travel",
