@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched": "2026-12-10",
+    "fetched": "2026-12-25",
     "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed.",
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
