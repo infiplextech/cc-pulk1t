@@ -6143,6 +6143,218 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "icici-emirates-sapphiro",
+      "name": "Emirates Sapphiro ICICI Bank Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa",
+      "tier": "travel",
+      "bankSlug": "icici",
+      "slug": "icici-emirates-sapphiro",
+      "fee": {
+        "joining": 5000,
+        "annual": 5000,
+        "waiver": "No waiver condition stated on the issuer's page.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "The Emirates Sapphiro earns up to 2 Skywards Miles per ₹100 on most categories, including dining, travel and entertainment, credited to the Emirates Skywards account at the end of the billing cycle. ICICI publishes no rupee value for a Skywards Mile, so no % back is shown rather than a guessed conversion.",
+        "capNote": "5,000 Skywards Miles and Emirates Skywards Silver tier membership each year; miles can be redeemed for Emirates flights, upgrades and partner awards.",
+        "assumptionNote": "No rupee value is assumed for Skywards Miles, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "Up to 2 Skywards Miles per ₹100 on most categories",
+        "summary": "5,000 Skywards Miles and Silver tier each year; miles credited to the Emirates Skywards account and redeemable on Emirates flights and upgrades.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "airline",
+        "travel",
+        "miles",
+        "hotel"
+      ],
+      "suits": [
+        "Frequent Emirates flyers",
+        "People building Skywards status",
+        "Travellers who put dining and travel on one card"
+      ],
+      "image": {
+        "file": "/images/cards/icici-emirates-sapphiro.webp",
+        "alt": "Generated card face for Emirates Sapphiro ICICI Bank Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "icici-adani-one-signature",
+      "name": "Adani One Signature ICICI Bank Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Visa",
+      "tier": "travel",
+      "bankSlug": "icici",
+      "slug": "icici-adani-one-signature",
+      "fee": {
+        "joining": 5000,
+        "annual": 5000,
+        "waiver": "Annual fee waived on spend over ₹6 lakh in a year.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/signature-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "The Adani One Signature pays 7 reward points per ₹100 on Adani One ecosystem spend, 2 per ₹100 on international spend and 1.5 per ₹100 on domestic spend, credited as Adani OneApp Rewards at the end of the billing cycle. ICICI publishes no rupee value for these points on the page, so no % back is shown rather than a guessed conversion.",
+        "capNote": "1% fuel surcharge waiver at any fuel outlet; rewards are credited into the Adani One app.",
+        "assumptionNote": "No rupee value is assumed for Adani OneApp Rewards, so the % back figure is left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/signature-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "7 points per ₹100 on Adani One spend; 2 on international and 1.5 on domestic spend",
+        "summary": "Rewards land in the Adani One app; 1% fuel surcharge waiver at any outlet; airport and Adani ecosystem benefits.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/signature-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "travel",
+        "airline",
+        "fuel"
+      ],
+      "suits": [
+        "People who spend across Adani One, airports and Adani utilities",
+        "Frequent domestic and international travellers",
+        "Anyone wanting a premium co-brand with a fuel waiver"
+      ],
+      "image": {
+        "file": "/images/cards/icici-adani-one-signature.webp",
+        "alt": "Generated card face for Adani One Signature ICICI Bank Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "axis-shoppers-stop",
+      "name": "Axis Bank Shoppers Stop Credit Card",
+      "issuer": "Axis Bank",
+      "network": "Visa",
+      "tier": "shopping",
+      "bankSlug": "axis",
+      "slug": "axis-shoppers-stop",
+      "fee": {
+        "joining": 500,
+        "annual": 500,
+        "waiver": "Annual fee of ₹500 waived on cumulative spend of ₹1 lakh or more.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-shoppers-stop-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "The Shoppers Stop card pays unlimited 20 First Citizen accelerated points for every ₹200 spent on private-label brands at Shoppers Stop. Axis's page states no general per-₹100 rate and no rupee value for First Citizen points, so neither is shown.",
+        "capNote": "1% fuel surcharge waiver at all fuel outlets; First Citizen points accrue on Shoppers Stop private-label brands.",
+        "assumptionNote": "No rupee value is assumed for First Citizen points and no general-spend rate is published, so no % back is shown.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-shoppers-stop-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "20 First Citizen points per ₹200 on Shoppers Stop private-label brands",
+        "summary": "First Citizen accelerated points on private-label shopping, 1% fuel surcharge waiver, and Shoppers Stop shopping benefits.",
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-shoppers-stop-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "shopping",
+        "apparel"
+      ],
+      "suits": [
+        "Regular Shoppers Stop shoppers",
+        "People who buy private-label clothing",
+        "Anyone wanting a low-fee retail co-brand"
+      ],
+      "image": {
+        "file": "/images/cards/axis-shoppers-stop.webp",
+        "alt": "Generated card face for Axis Bank Shoppers Stop Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "kotak-indianoil",
+      "name": "IndianOil Kotak Credit Card",
+      "issuer": "Kotak Mahindra Bank",
+      "network": "RuPay",
+      "tier": "fuel",
+      "bankSlug": "kotak",
+      "slug": "kotak-indianoil",
+      "fee": {
+        "joining": 0,
+        "annual": 449,
+        "waiver": "Annual fee of ₹449 waived on spending ₹50,000 in the previous anniversary year.",
+        "source": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "groceries": 2,
+          "dining": 2
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends"
+          },
+          "dining": {
+            "narrow": false,
+            "note": "dining spends"
+          }
+        },
+        "capNote": "2% back as reward points on grocery and dining, 0.5% back on all other spends, and the issuer states savings of up to 5% on IndianOil fuel with a 1% fuel surcharge waiver; UPI on credit card accrues 0.5% reward points. 1,000 reward points as a joining benefit.",
+        "assumptionNote": "The 2% and 0.5% figures are the issuer's own back-as-points rates; the fuel saving is stated only as up to 5% and includes the surcharge waiver, so it is described rather than modelled as a rate.",
+        "source": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "2% back on grocery and dining; 0.5% on other spends; up to 5% saving on IndianOil fuel",
+        "summary": "No joining fee, ₹449 annual fee waived at ₹50,000 spend, 1,000 reward points on joining and a 1% fuel surcharge waiver.",
+        "source": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "fuel",
+        "groceries",
+        "dining",
+        "upi"
+      ],
+      "suits": [
+        "People who fill up at IndianOil",
+        "Households with grocery and dining spend",
+        "Anyone wanting a no-joining-fee fuel card"
+      ],
+      "image": {
+        "file": "/images/cards/kotak-indianoil.webp",
+        "alt": "Generated card face for IndianOil Kotak Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }
