@@ -5833,6 +5833,260 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "apollo-sbi-select",
+      "name": "Apollo SBI Card SELECT",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "health",
+      "bankSlug": "sbi",
+      "slug": "apollo-sbi-select",
+      "fee": {
+        "joining": 1499,
+        "annual": 1499,
+        "waiver": "Annual fee waived on annual spends of Rs 3 lakh or more in the preceding year.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "health": 10,
+          "dining": 2,
+          "movies": 2,
+          "travel": 2
+        },
+        "rateScope": {
+          "health": {
+            "narrow": true,
+            "note": "Apollo 24|7 and Apollo Pharmacy"
+          },
+          "dining": {
+            "narrow": false,
+            "note": "Dining, movies, entertainment and travel"
+          },
+          "movies": {
+            "narrow": false,
+            "note": "Dining, movies, entertainment and travel"
+          },
+          "travel": {
+            "narrow": false,
+            "note": "Dining, movies, entertainment and travel"
+          }
+        },
+        "capNote": "10 reward points per Rs 100 at Apollo 24|7 and Apollo Pharmacy, 2 per Rs 100 on dining, movies, entertainment and travel, 1 per Rs 200 on other purchases; 1 reward point = 1 Health Credit = Rs 1, the value the issuer states.",
+        "assumptionNote": "Reward points valued at the issuer's own Rs 1 each (1 point = 1 Health Credit = Re 1).",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "10 reward points per Rs 100 at Apollo 24|7 and Apollo Pharmacy",
+        "summary": "Rs 1,500 Apollo 24|7 e-gift voucher and a year of FITPASS PRO on payment of the joining fee, a health check-up package at Rs 50,000 spend, renewal fee reversal at Rs 3 lakh and a smartwatch at Rs 6 lakh, 4 complimentary lounge visits.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card-select.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "health",
+        "dining",
+        "movies",
+        "lounge",
+        "milestone"
+      ],
+      "suits": [
+        "Households with heavy pharmacy and Apollo 24|7 spend",
+        "People who want health benefits bundled with a card",
+        "Frequent Apollo shoppers who also spend on dining and movies"
+      ],
+      "image": {
+        "file": "/images/cards/apollo-sbi-select.webp",
+        "alt": "Generated card face for Apollo SBI Card SELECT, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "bpcl-sbi-octane",
+      "name": "BPCL SBI Card Octane",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "fuel",
+      "bankSlug": "sbi",
+      "slug": "bpcl-sbi-octane",
+      "fee": {
+        "joining": 1499,
+        "annual": 1499,
+        "waiver": "Annual fee waived on annual spends of Rs 2 lakh or more in the preceding year.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null,
+          "fuel": 6.25
+        },
+        "rateScope": {
+          "fuel": {
+            "narrow": true,
+            "note": "BPCL outlets only; 25X reward points, with the advertised 7.25% value back including a 1% surcharge waiver"
+          }
+        },
+        "pointsNote": "The Octane earns 25X reward points on fuel at BPCL pumps, which the issuer states as 7.25% value back including the 1% fuel surcharge waiver, capped at 2,500 reward points a billing cycle. The issuer's page does not state a reward rate for other spend, so no general figure is shown.",
+        "capNote": "2,500 reward points per billing cycle on BPCL fuel; 6,000 bonus reward points worth Rs 1,500 on payment of the annual fee; fee reversed on Rs 2 lakh annual spend.",
+        "assumptionNote": "The fuel figure is the issuer's own 7.25% value back less the 1% surcharge waiver, so only the earn is counted as a rate.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "25X reward points on BPCL fuel (7.25% value back including the surcharge waiver)",
+        "summary": "6,000 bonus reward points worth Rs 1,500 on annual fee payment, instant redemption at BPCL pumps, fee reversal at Rs 2 lakh annual spend.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "fuel",
+        "milestone"
+      ],
+      "suits": [
+        "High fuel spenders at BPCL pumps",
+        "People who want a single fuel card with milestone rewards",
+        "Drivers spending over Rs 10,000 a month on fuel"
+      ],
+      "image": {
+        "file": "/images/cards/bpcl-sbi-octane.webp",
+        "alt": "Generated card face for BPCL SBI Card Octane, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "reliance-sbi-prime",
+      "name": "Reliance SBI Card PRIME",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "shopping",
+      "bankSlug": "sbi",
+      "slug": "reliance-sbi-prime",
+      "fee": {
+        "joining": 2999,
+        "annual": 2999,
+        "waiver": "Annual fee waived on annual spends of Rs 3 lakh or more in the preceding year.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null,
+          "online": 5,
+          "shopping": 2.5
+        },
+        "rateScope": {
+          "online": {
+            "narrow": true,
+            "note": "AJIO and JioMart online stores, excluding UPI payments"
+          },
+          "shopping": {
+            "narrow": true,
+            "note": "Other participating Reliance Retail stores, excluding UPI payments"
+          }
+        },
+        "pointsNote": "The Reliance SBI Card PRIME pays 20 reward points per Rs 100 at AJIO and JioMart online, and 10 reward points per Rs 100 at other participating Reliance Retail stores, both excluding UPI payments. The issuer's page does not state a rupee value for the points, so no general % back is shown rather than a guessed conversion.",
+        "capNote": "Free movie ticket each month; Rs 8,750 of Reliance Retail vouchers on Rs 3 lakh of annual spend at participating stores.",
+        "assumptionNote": "The percentages shown are the per-Rs-100 point rates at the Rs 0.25 a point SBI Card uses in its own documents; the PRIME page itself gives no point value.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "20 reward points per Rs 100 at AJIO and JioMart; 10 per Rs 100 at Reliance Retail stores",
+        "summary": "A free movie ticket every month, Reliance Retail vouchers at Rs 3 lakh annual spend, and welcome vouchers redeemable at participating Reliance stores.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/reliance-sbi-card-prime.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "shopping",
+        "apparel",
+        "movies",
+        "milestone"
+      ],
+      "suits": [
+        "Regular AJIO and JioMart shoppers",
+        "Families spending at Reliance Retail stores",
+        "People who want movie tickets and retail vouchers on one card"
+      ],
+      "image": {
+        "file": "/images/cards/reliance-sbi-prime.webp",
+        "alt": "Generated card face for Reliance SBI Card PRIME, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "paytm-sbi",
+      "name": "Paytm SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "cashback",
+      "bankSlug": "sbi",
+      "slug": "paytm-sbi",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "No waiver condition stated in the issuer's fee table for this card.",
+        "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 1,
+          "travel": 3,
+          "online": 2
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Paytm Travel bookings"
+          },
+          "online": {
+            "narrow": true,
+            "note": "Other purchases made on the Paytm app"
+          }
+        },
+        "capNote": "3% cashback on Paytm Travel, 2% on other purchases on the Paytm app and 1% on other spends; 1 reward point = Re 1, per the issuer.",
+        "assumptionNote": "Cashback at face value; the issuer states 1 reward point = Re 1.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "3% cashback on Paytm Travel, 2% on the Paytm app, 1% elsewhere",
+        "summary": "Cashback credited to the Paytm app, movie and shopping offers, and in-app card controls including one-tap lock and unlock.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/paytm-sbi-card.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "apps",
+        "travel",
+        "movies"
+      ],
+      "suits": [
+        "Heavy Paytm users who pay through the app",
+        "People booking travel on Paytm",
+        "Anyone wanting simple cashback instead of points"
+      ],
+      "image": {
+        "file": "/images/cards/paytm-sbi.webp",
+        "alt": "Generated card face for Paytm SBI Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }
