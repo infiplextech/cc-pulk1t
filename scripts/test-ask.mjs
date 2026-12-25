@@ -39,8 +39,8 @@ const cases = [
   { q: "Which cards are lifetime free?", has: ["no joining and no annual fee"] },
   { q: "ltf cards", has: ["no joining and no annual fee"] },
   { q: "Which card is best for airport lounge access?", has: ["cards in the dataset list lounge access"] },
-  { q: "How many cards are in the dataset?", has: ["82 cards", "16 issuers"] },
-  { q: "How many issuers are there?", has: ["82 cards from 16 issuers"] },
+  { q: "How many cards are in the dataset?", has: ["88 cards", "17 issuers"] },
+  { q: "How many issuers are there?", has: ["88 cards from 17 issuers"] },
   { q: "What is the rent payment rule?", has: ["rent rule"] },
 
   // single card fields
@@ -109,7 +109,7 @@ const cases = [
 
   // data honesty: no invented figures
   { q: "What is the annual fee on Amex Platinum Travel?", has: ["American Express Platinum Travel"] },
-  { q: "What is the fee on ICICI Emeralde Private Metal?", has: ["12,000"] },
+  { q: "What is the fee on ICICI Emeralde Private Metal?", has: ["12,499"] },
   { q: "Tell me the reward rate on ICICI Coral", has: ["reward points per ₹100"] },
   { q: "Best card for ICICI spends", has: ["ICICI Bank cards in the dataset"] },
   { q: "What is the network on Kiwi RuPay?", has: ["RuPay"] },
