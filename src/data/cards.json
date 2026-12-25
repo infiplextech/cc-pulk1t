@@ -5,7 +5,8 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 50 of 82 cards. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 63 of the 75 cards that carry one; the other 12 still show their earlier fetch date because the stored issuer page states no per-₹100 rate. Seven cards carry no reward row at all because the issuer publishes milestone or catalogue rewards instead of a rate: Kotak White and White Reserve (White Pass milestones), HDFC MoneyBack, AU LIT, Federal OneCard, IndusInd Legend and Indigo Axis. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate.",
+    "earnFieldsUpdated": "2026-12-25"
   },
   "cards": [
     {
@@ -1771,7 +1772,7 @@
         "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
         "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/icici-coral.webp",
@@ -1824,7 +1825,7 @@
         "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
         "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/icici-rubyx.webp",
@@ -1878,7 +1879,7 @@
         "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
         "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/icici-sapphiro.webp",
@@ -1925,7 +1926,7 @@
         "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
         "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/icici-platinum-chip.webp",
@@ -4085,7 +4086,7 @@
         "capNote": "Utility, insurance, education, government and rent capped at 1,000 points. No points on cash, EMI, fuel, transport, BBPS, quasi-cash or international spends.",
         "assumptionNote": "2 points per ₹100 on travel and dining, 1 per ₹100 otherwise; 1 point = ₹1 on AU Rewardz (issuer-stated on this card page), so 2% and 1%.",
         "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/au-zenith-plus.webp",
@@ -4173,7 +4174,7 @@
         "capNote": "Dining capped at 5,000 points a statement cycle; utility and telecom capped at 100 points a transaction. No points on cash, rent, education, government, EMI, fuel, BBPS, transport or quasi-cash.",
         "assumptionNote": "5 points per ₹100 on dining, international, grocery and departmental stores, 3 on other categories, 1 on insurance and utility; 1 point = ₹1 on AU Rewardz (issuer-stated on the Zenith+ page), so 5%, 3% and 1%.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/au-zenith.webp",
@@ -4389,7 +4390,7 @@
         "capNote": "5X capped at 1,000 points a month on dining, entertainment, grocery and international. Excluded MCCs earn nothing from 1 Dec 2026.",
         "assumptionNote": "10 points per ₹100 on 5X categories and 2 per ₹100 otherwise; 1 point taken at ₹0.25, the top redemption value RBL states on its Shoprite card page, so 2.5% and 0.5%.",
         "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/rbl-platinum-maxima-plus.webp",
@@ -4629,7 +4630,7 @@
         "capNote": "No monthly cap on the 5X dining and fuel earn. Other categories earn 1 point per ₹150.",
         "assumptionNote": "5 points per ₹150 on dining and fuel and 1 per ₹150 elsewhere; 1 point taken at ₹0.25, the catalogue value Standard Chartered states on its Rewards card, so 0.83% and 0.17%.",
         "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sc-platinum-rewards.webp",
@@ -4689,7 +4690,7 @@
         "capNote": "5% cashback applies to supermarket, grocery and departmental store MCCs; other spends earn 3 points per ₹150.",
         "assumptionNote": "3 reward points per ₹150 on other spends; 1 point taken at ₹0.25, the catalogue value Standard Chartered states on its Rewards card, so 0.5%. Grocery cashback is a flat 5%.",
         "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sc-manhattan-platinum.webp",
