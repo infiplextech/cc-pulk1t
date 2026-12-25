@@ -63,3 +63,11 @@ Also open: federal.bank.in/scapia (earn source, no www) does not load; use www.f
 - No earn row (1): federal-onecard. getonecard.app returns 403 to the fetch layer; the Federal MITC and card T&Cs state no reward rate.
 - Ask gate: Worker enforces card-name, headline-figure and category match; dining question drops its rewrite (ungrounded_model_output), Infinia fee keeps its rewrite. 52/52 regression.
 - Deploy: worker then `wrangler pages deploy dist`; verify the custom domain after ~55s (Cloudflare Pages lag).
+
+## Co-branded expansion, 25 Dec night (v0.8.7, live)
+- 82 -> 105 cards, 18 issuers. Batches: v0.8.0 (Tata Neu Plus, ICICI HPCL SuperSaver, ixigo AU, IRCTC SBI Platinum, PVR INOX Kotak, PNB Luxura EKAA), v0.8.1 (Edge CSB/Jupiter, SC EaseMyTrip, MakeMyTrip ICICI, Apollo SBI), v0.8.2 (Apollo SBI SELECT, BPCL SBI Octane, Reliance SBI PRIME, Paytm SBI), v0.8.4 (Ola Money SBI), v0.8.5 (Emirates Sapphiro ICICI, Adani One Signature ICICI, Axis Shoppers Stop, IndianOil Kotak), v0.8.6 (HDFC PIXEL Play, Axis Freecharge), v0.8.7 (RBL BankBazaar SaveMax, Axis AURA).
+- Sourcing rule confirmed by the parent: issuer pages or issuer documents only. Bank of Baroda and Yes Bank stay OUT until their own documents are reachable - their card pages time out for the fetch layer and the browser route fails (BoB: origin_tls_timeout; Yes: empty render), and their MITCs are only on third-party hosts.
+- Discontinued, do not add: Myntra Kotak (Jul 2026), RBL Zomato Edition, Axis Vistara Infinite (Vistara merged into Air India), Tata Croma/Yatra/Fabindia/Aditya Birla/Central/Landmark SBI cards (in the MITC fee table but absent from SBI Card's live sitemap - closed books).
+- Partners covered through one card rather than their own: Croma, Reliance Digital, Myntra, BookMyShow, Zomato, Blinkit all ride HDFC PIXEL Play's category packs.
+- SBI Card MITC fee table (sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf) is the fee source for every SBI co-brand.
+- Next, if approved: core cards (IndusInd Celesta/Crest/Explorer, Federal Celesta, IDFC Power/Amazing, PNB non-Luxura).
