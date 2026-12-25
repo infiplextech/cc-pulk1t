@@ -55,3 +55,11 @@ axis-atlas, hsbc-premier, sbi-cashback, scapia-federal, kiwi-rupay, amex-platinu
 hdfc-millennia, amazon-pay-icici, flipkart-axis), then the rest by issuer.
 
 Also open: federal.bank.in/scapia (earn source, no www) does not load; use www.federal.bank.in/scapia.
+
+## Close of 25 Dec (v0.7.19, live)
+- Fee rows: 82 of 82 stamped 2026-12-25.
+- Earn rows: 81 cards carry one; 69 stamped 2026-12-25. Kotak White / White Reserve use `earn.milestone` (programme, conversion, how, why) and are excluded from base rankings; `baseLabel` returns "milestone value". Points-only cards return "points only". `test.mjs` accepts a milestone scheme as an alternative to a numeric rate.
+- Still unstamped (12): sbi-card-simplyclick, sbi-card-prime, sbi-card-elite, sbi-phonepe-select-black, axis-neo, axis-myzone, fibe-axis, hsbc-travelone, kotak-solitaire, kotak-air-plus, hdfc-diners-club-black, amex-platinum-charge. Fetchable issuer text carries no per-100 rate for these; SBI and Kotak keep rates in page JSON or images.
+- No earn row (1): federal-onecard. getonecard.app returns 403 to the fetch layer; the Federal MITC and card T&Cs state no reward rate.
+- Ask gate: Worker enforces card-name, headline-figure and category match; dining question drops its rewrite (ungrounded_model_output), Infinia fee keeps its rewrite. 52/52 regression.
+- Deploy: worker then `wrangler pages deploy dist`; verify the custom domain after ~55s (Cloudflare Pages lag).
