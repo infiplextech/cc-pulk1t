@@ -3,7 +3,9 @@
     "fetched": "2026-12-10",
     "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed.",
     "feeFieldsRechecked": "2026-12-25",
-    "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates."
+    "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
+    "earnFieldsRechecked": "2026-12-25",
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 12 of 82 cards: the ones people compare most. The other 70 keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -67,7 +69,7 @@
         "capNote": "10X (≈33%) on SmartBuy, capped at 15,000 bonus RP/month.",
         "assumptionNote": "5 RP per ₹150; 1 RP valued at ₹1.00 redeemed for flights/hotels on SmartBuy (our assumption; lower for cash redemptions).",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -118,7 +120,7 @@
         "pointsNote": "ICICI pays 6 reward points per ₹200 on retail spend (3 per ₹100), with grocery, utilities and education capped at 1,000 points per category per statement cycle and insurance at 5,000 points per cycle. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
         "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "fee": {
         "joining": 12499,
@@ -177,8 +179,8 @@
         },
         "capNote": "Travel earn (5 EDGE Miles/₹100) capped per month; transfers 1:1 to most partners.",
         "assumptionNote": "2 EDGE Miles per ₹100 (5 on travel); 1 EDGE Mile valued at ₹0.90 transferred to airline/hotel partners (our assumption).",
-        "source": "https://www.axis.bank.in/retail/cards/credit-card/axis-bank-atlas-credit-card",
-        "fetched": "2026-12-07"
+        "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -244,7 +246,7 @@
         "capNote": "",
         "assumptionNote": "3 reward points per ₹100; 1 RP valued at ₹0.90 via 1:1 airmiles transfer (our assumption).",
         "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -332,7 +334,7 @@
         "capNote": "Cashback capped at ₹5,000 per statement cycle.",
         "assumptionNote": "5% on eligible online spends, 1% offline, as cashback at face value (issuer-stated).",
         "source": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -402,8 +404,8 @@
         },
         "capNote": "20% in coins on Scapia app bookings; 5% on RuPay UPI spends of ₹500+.",
         "assumptionNote": "10% back in Scapia Coins on Visa spends; coins have a fixed issuer-stated value of 5 coins = ₹1.",
-        "source": "https://federal.bank.in/scapia",
-        "fetched": "2026-12-07"
+        "source": "https://www.federal.bank.in/scapia",
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -461,7 +463,7 @@
         "capNote": "5% with paid Kiwi Neon membership (₹999 + GST/yr).",
         "assumptionNote": "1.5% flat cashback on UPI payments, as cashback at face value (issuer-stated).",
         "source": "https://gokiwi.in/rupay-credit-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -518,10 +520,10 @@
           "default": 1,
           "amazon": 5
         },
-        "capNote": "3% on Amazon for non-Prime; 2% at partner merchants.",
+        "capNote": "5% on Amazon.in for Prime members, 3% for non-Prime, 1% on other spends (issuer card page).",
         "assumptionNote": "5% back on Amazon.in for Prime members as Amazon Pay balance at face value (issuer-stated); 1% on other spends.",
-        "source": "https://campaigns.icicibank.com/Amazon_pay_ICICI/index.html",
-        "fetched": "2026-12-07"
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -720,7 +722,7 @@
         "capNote": "35 EDGE RP/₹200 above ₹1.5 lakh/month (≈7% effective).",
         "assumptionNote": "12 EDGE RP per ₹200; 1 RP valued at ₹0.40 via 5:2 transfer to partner miles (our assumption).",
         "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -915,7 +917,7 @@
         "capNote": "7.5% on Myntra capped at ₹4,000 per statement quarter.",
         "assumptionNote": "Myntra cashback at face value (issuer-stated). Base cashback rate not yet captured from the issuer page; excluded from general-spend ranking.",
         "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -2116,7 +2118,7 @@
         },
         "assumptionNote": "1 MR point per ₹50 = 2 per ₹100; 1 point valued at ₹0.40 via Gold Collection vouchers (our assumption). Milestone bonuses extra.",
         "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/amex-platinum-travel.png",
@@ -2683,7 +2685,7 @@
         "capNote": "Cashback redemption capped at 3,000 CashPoints per calendar month; 5% merchant list per issuer page.",
         "assumptionNote": "1 CashPoint = ₹1 on statement redemption (issuer KFS).",
         "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/hdfc-millennia.webp",
