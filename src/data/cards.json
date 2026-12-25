@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 50 of 82 cards. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 50 of 82 cards. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate."
   },
   "cards": [
     {
@@ -842,15 +842,29 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.375,
-          "intl": 1.25,
-          "travel": 1.25,
-          "food": 1.25
+          "default": 0.125,
+          "food": 0.375,
+          "travel": 0.375,
+          "intl": 0.375
         },
         "capNote": "10X on dining, travel and international spends; 1X on insurance, utilities, railway, FASTag.",
-        "assumptionNote": "3X base (1X = 1 RP/₹200); issuer-stated value 1 RP = ₹0.25.",
+        "assumptionNote": "IDFC publishes 1X = 1 reward point per ₹200 and 1 point = ₹0.25, so ordinary spend is 0.125%. 3X applies on dining, travel, international spends and birthday spends, so the effective rate depends on how much of a month's spend lands in those categories.",
         "source": "https://www.idfcfirstbank.com/credit-card/wealth",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "travel": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          }
+        }
       }
     },
     {
@@ -1155,13 +1169,29 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.375,
-          "online": 1.25
+          "default": 0.125,
+          "food": 0.375,
+          "travel": 0.375,
+          "intl": 0.375
         },
         "capNote": "10X online rate applies only on spends above ₹20,000 per statement cycle.",
-        "assumptionNote": "3X base (1X = 1 RP/₹200) at issuer-stated 1 RP = ₹0.25; 10X = 1.25%.",
+        "assumptionNote": "IDFC publishes 1X = 1 reward point per ₹200 and 1 point = ₹0.25, so ordinary spend is 0.125%. 3X applies on dining, travel, international spends and birthday spends, so the effective rate depends on how much of a month's spend lands in those categories.",
         "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "travel": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          }
+        }
       },
       "image": {
         "file": "/images/cards/idfc-first-millennia.webp",
@@ -2009,13 +2039,28 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.375,
-          "travel": 1.25,
-          "food": 1.25
+          "default": 0.125,
+          "food": 0.375,
+          "travel": 0.375,
+          "intl": 0.375
         },
-        "assumptionNote": "3X base / 10X on dining, travel and birthdays, where 1X = 1 point per ₹200 and 1 point = ₹0.25 (issuer-stated).",
+        "assumptionNote": "IDFC publishes 1X = 1 reward point per ₹200 and 1 point = ₹0.25, so ordinary spend is 0.125%. 3X applies on dining, travel, international spends and birthday spends, so the effective rate depends on how much of a month's spend lands in those categories.",
         "source": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "travel": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          }
+        }
       },
       "image": {
         "file": "/images/cards/idfc-first-select.webp",
@@ -2937,16 +2982,30 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.375,
-          "food": 1.25,
-          "travel": 1.25,
-          "intl": 1.25,
+          "default": 0.125,
+          "food": 0.375,
+          "travel": 0.375,
+          "intl": 0.375,
           "bills": 0.125
         },
         "capNote": "No points on fuel, EMI and cash withdrawals. Redemption carries a ₹99 + GST convenience charge.",
-        "assumptionNote": "1X = 1 point per ₹200; 1 point = ₹0.25 (issuer-stated). 10X on dining, travel, international and birthday; 1X on utilities, insurance, railways and FASTag.",
+        "assumptionNote": "IDFC publishes 1X = 1 reward point per ₹200 and 1 point = ₹0.25, so ordinary spend is 0.125%. 3X applies on dining, travel, international spends and birthday spends, so the effective rate depends on how much of a month's spend lands in those categories.",
         "source": "https://www.idfcfirst.bank.in/credit-card/classic",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "travel": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "3X category rate: dining, travel, international, birthday"
+          }
+        }
       },
       "image": {
         "file": "/images/cards/idfc-first-classic.webp",
