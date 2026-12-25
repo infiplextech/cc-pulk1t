@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 47 of 82 cards. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 50 of 82 cards. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -1107,7 +1107,7 @@
         "capNote": "Excludes fuel, insurance and utility spends. Bonus points (up to 2,000/month) not included in the base rate.",
         "assumptionNote": "1 RP per ₹50 = 2 RP/₹100; 1 RP valued at ₹0.40 redeemed via Amex Gold Collection vouchers (our assumption).",
         "source": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/amex-membership-rewards.webp",
@@ -1537,7 +1537,7 @@
         "capNote": "10X category bonus capped at 500 points/month; 5X on Amazon.",
         "assumptionNote": "1 RP per ₹50 = 2 RP/₹100; 1 RP valued at ₹0.40 via Amex vouchers (our assumption): 10X = 8%, 5X = 4%.",
         "source": "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/amex-smartearn.webp",
@@ -2084,7 +2084,7 @@
         "capNote": "UPI NeuCoins capped at 500 per calendar month. 5% applies only at partner Tata brands.",
         "assumptionNote": "1 NeuCoin = ₹1 on Tata Neu (issuer-stated); 5% tier assumed for grocery/online spends routed through partner Tata brands.",
         "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/hdfc-tata-neu-infinity.webp",
