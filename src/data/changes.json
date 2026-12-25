@@ -37,6 +37,13 @@
       "change": "Annual fee reversal threshold revised to ₹1 lakh annual spends, from ₹50,000.",
       "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
       "type": "devaluation"
+    },
+    {
+      "date": "2026-12-15",
+      "card": "ICICI Bank Emeralde Private Metal",
+      "change": "Joining and annual fee revised to ₹12,499 (was ₹12,000). Supplementary card fee ₹3,500 from 15 Jan 2026.",
+      "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+      "type": "fee"
     }
   ]
 }

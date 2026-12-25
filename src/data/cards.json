@@ -1,7 +1,9 @@
 {
   "meta": {
     "fetched": "2026-12-10",
-    "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed."
+    "rule": "Every field carries a receipt: the issuer page it came from and the fetch date. Fields without a source are omitted, never guessed.",
+    "feeFieldsRechecked": "2026-12-25",
+    "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for 74 of 82 cards; 8 cards keep their earlier date because the issuer page no longer loads."
   },
   "cards": [
     {
@@ -15,7 +17,7 @@
         "annual": 12500,
         "waiver": "Renewal fee waived on ₹10 lakh spend in the preceding 12 months (cards sourced after 18 Oct 2021; older cards: ₹10,000 fee, ₹8 lakh waiver).",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card/fees-and-charges",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹150 on retail spends (including insurance, utilities, education)",
@@ -109,13 +111,21 @@
         "Travel and lifestyle spenders wanting golf, dining, lounges",
         "People who value concierge and premium metal card"
       ],
-      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 6 reward points per ₹200 on retail spend (3 per ₹100), with grocery, utilities and education capped at 1,000 points per category per statement cycle and insurance at 5,000 points per cycle. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-private-metal-credit-card", "fetched": "2026-12-10"},
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "ICICI pays 6 reward points per ₹200 on retail spend (3 per ₹100), with grocery, utilities and education capped at 1,000 points per category per statement cycle and insurance at 5,000 points per cycle. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/emeralde-private-metal-credit-card",
+        "fetched": "2026-12-10"
+      },
       "fee": {
-        "joining": 12000,
-        "annual": 12000,
+        "joining": 12499,
+        "annual": 12499,
         "waiver": "Renewal fee waived on ₹10,00,000 annual spend (per issuer MITC).",
         "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       }
     },
     {
@@ -154,7 +164,13 @@
         "People who split spend across many airlines and hotels",
         "Fee-waiver chasers who hit the annual spend milestones"
       ],
-      "earn": { "rateScope": {"travel": {"narrow": false, "note": "travel spends, capped monthly"}},
+      "earn": {
+        "rateScope": {
+          "travel": {
+            "narrow": false,
+            "note": "travel spends, capped monthly"
+          }
+        },
         "rates": {
           "default": 1.8,
           "travel": 4.5
@@ -176,7 +192,7 @@
         "annual": 20000,
         "waiver": "Annual fee waived for HSBC qualified Premier customers with a Premier relationship in India. Premier banking customers only.",
         "source": "https://www.hsbc.co.in/credit-cards/products/premier/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3 reward points per ₹100",
@@ -242,7 +258,7 @@
         "annual": 999,
         "waiver": "Renewal fee waived on annual spends of ₹2,00,000 or more in the preceding year (per issuer MITC).",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% cashback online, 1% offline",
@@ -268,7 +284,40 @@
         "First premium-card buyers who want simple value",
         "People who do not want to track categories"
       ],
-      "earn": { "caps": {"default": 5000}, "rateScope": {"groceries": {"narrow": true, "note": "online grocery spends only"}, "food": {"narrow": true, "note": "online food delivery only"}, "bills": {"narrow": true, "note": "online bill payments only"}, "online": {"narrow": false, "note": "eligible online spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
+      "earn": {
+        "caps": {
+          "default": 5000
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": true,
+            "note": "online grocery spends only"
+          },
+          "food": {
+            "narrow": true,
+            "note": "online food delivery only"
+          },
+          "bills": {
+            "narrow": true,
+            "note": "online bill payments only"
+          },
+          "online": {
+            "narrow": false,
+            "note": "eligible online spends"
+          },
+          "amazon": {
+            "narrow": false,
+            "note": "Amazon spends"
+          },
+          "flipkart": {
+            "narrow": false,
+            "note": "Flipkart spends"
+          },
+          "myntra": {
+            "narrow": false,
+            "note": "Myntra spends"
+          }
+        },
         "rates": {
           "default": 1,
           "online": 5,
@@ -297,7 +346,7 @@
         "annual": 0,
         "waiver": "Zero joining and annual fees.",
         "source": "https://www.federal.bank.in/scapia",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10% back as Scapia Coins on Visa spends; 5% on RuPay UPI spends of ₹500+; 20% on Scapia app travel bookings",
@@ -335,7 +384,17 @@
         "People who want lounge access on a no-fee card",
         "App-first users comfortable with a fintech issuer"
       ],
-      "earn": { "rateScope": {"travel": {"narrow": true, "note": "Scapia app bookings only"}, "upi": {"narrow": true, "note": "RuPay UPI spends of Rs 500 or more"}},
+      "earn": {
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Scapia app bookings only"
+          },
+          "upi": {
+            "narrow": true,
+            "note": "RuPay UPI spends of Rs 500 or more"
+          }
+        },
         "rates": {
           "default": 2,
           "travel": 4,
@@ -358,7 +417,7 @@
         "annual": 0,
         "waiver": "Lifetime free: no joining or annual fees. Optional paid membership ₹999 + GST upgrades UPI cashback to 5%.",
         "source": "https://gokiwi.in/rupay-credit-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1.5% flat cashback on everyday UPI payments",
@@ -395,7 +454,10 @@
           "default": 0,
           "upi": 1.5
         },
-        "baseRate": { "cat": "upi", "label": "on UPI" },
+        "baseRate": {
+          "cat": "upi",
+          "label": "on UPI"
+        },
         "capNote": "5% with paid Kiwi Neon membership (₹999 + GST/yr).",
         "assumptionNote": "1.5% flat cashback on UPI payments, as cashback at face value (issuer-stated).",
         "source": "https://gokiwi.in/rupay-credit-card/",
@@ -413,7 +475,7 @@
         "annual": 0,
         "waiver": "No joining or annual fee.",
         "source": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/terms-conditions",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% back on Amazon.in (Prime)",
@@ -445,7 +507,13 @@
         "People wanting a lifetime-free cashback card",
         "Simple flat-rate seekers (5% Prime, 3% non-Prime)"
       ],
-      "earn": { "rateScope": {"amazon": {"narrow": false, "note": "Amazon.in spends"}},
+      "earn": {
+        "rateScope": {
+          "amazon": {
+            "narrow": false,
+            "note": "Amazon.in spends"
+          }
+        },
         "rates": {
           "default": 1,
           "amazon": 5
@@ -467,7 +535,7 @@
         "annual": 500,
         "waiver": "Renewal membership fee waived on ₹2,00,000 or more spend in a year before the renewal date (per issuer page).",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10% cashback on Swiggy food ordering; 5% on e-shopping; 1% on other categories",
@@ -494,7 +562,39 @@
         "Online shoppers wanting 5% on partnered apps",
         "People who already bank with HDFC"
       ],
-      "earn": { "caps": {"food": 1500, "groceries": 1500, "online": 1500, "amazon": 1500, "flipkart": 1500, "myntra": 1500}, "rateScope": {"food": {"narrow": true, "note": "Swiggy orders only (food, Instamart and Dineout)"}, "groceries": {"narrow": true, "note": "Swiggy Instamart only"}, "online": {"narrow": false, "note": "e-shopping spends"}, "amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}},
+      "earn": {
+        "caps": {
+          "food": 1500,
+          "groceries": 1500,
+          "online": 1500,
+          "default": 500
+        },
+        "rateScope": {
+          "food": {
+            "narrow": true,
+            "note": "Swiggy orders only (food, Instamart and Dineout)"
+          },
+          "groceries": {
+            "narrow": true,
+            "note": "Swiggy Instamart only"
+          },
+          "online": {
+            "narrow": false,
+            "note": "e-shopping spends"
+          },
+          "amazon": {
+            "narrow": false,
+            "note": "Amazon spends"
+          },
+          "flipkart": {
+            "narrow": false,
+            "note": "Flipkart spends"
+          },
+          "myntra": {
+            "narrow": false,
+            "note": "Myntra spends"
+          }
+        },
         "rates": {
           "default": 1,
           "food": 10,
@@ -503,12 +603,6 @@
           "amazon": 5,
           "flipkart": 5,
           "myntra": 5
-        },
-        "caps": {
-          "food": 1500,
-          "groceries": 1500,
-          "online": 1500,
-          "default": 500
         },
         "capNote": "10% on Swiggy (food, Instamart, Dineout) up to ₹15,000 spend/cycle; 5% e-shopping up to ₹30,000; 1% others up to ₹50,000.",
         "assumptionNote": "Cashback at face value, per the issuer value chart.",
@@ -527,7 +621,7 @@
         "annual": 500,
         "waiver": "First year annual fee nil; waived from 2nd year on ₹3,50,000 anniversary-year spend.",
         "source": "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "20 EDGE points per ₹100 at IOCL fuel outlets (4% value back); 5 per ₹100 online shopping (1% value back); 1 per ₹100 otherwise",
@@ -553,7 +647,17 @@
         "Drivers wanting fuel surcharge waiver plus rewards",
         "RuPay UPI users"
       ],
-      "earn": { "rateScope": {"fuel": {"narrow": true, "note": "IOCL outlets only"}, "online": {"narrow": false, "note": "online spends"}},
+      "earn": {
+        "rateScope": {
+          "fuel": {
+            "narrow": true,
+            "note": "IOCL outlets only"
+          },
+          "online": {
+            "narrow": false,
+            "note": "online spends"
+          }
+        },
         "rates": {
           "default": 0,
           "fuel": 4,
@@ -575,7 +679,7 @@
         "annual": 12500,
         "waiver": "Annual fee waived on ₹25 lakh spend in the preceding year. Magnus for Burgundy: ₹30,000 fee, waived on ₹30 lakh spend.",
         "source": "https://www.axisbank.com/retail/cards/credit-card/axis-bank-magnus-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "12 EDGE points per ₹200 up to ₹1.5 lakh a month; 35 EDGE per ₹200 above that",
@@ -630,7 +734,7 @@
         "annual": 2500,
         "waiver": "Renewal fee waived on ₹4 lakh spend within 12 billing cycles of the anniversary year. Welcome benefit ₹2,500 gift voucher on fee payment.",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card/fees-and-charges",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹200 on retail spends",
@@ -667,7 +771,13 @@
         "People wanting strong dining and travel rewards",
         "HDFC customers upgrading from entry cards"
       ],
-      "earn": { "rateScope": {"myntra": {"narrow": true, "note": "Myntra through SmartBuy only"}},
+      "earn": {
+        "rateScope": {
+          "myntra": {
+            "narrow": true,
+            "note": "Myntra through SmartBuy only"
+          }
+        },
         "rates": {
           "default": 1.25,
           "myntra": 6.25
@@ -689,7 +799,7 @@
         "annual": 0,
         "waiver": "Lifetime free: no joining or annual fee.",
         "source": "https://www.idfcfirstbank.com/credit-card/wealth",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3X reward points on online and offline spends; 10X on dining, travel and international purchases and on your birthday",
@@ -752,7 +862,7 @@
         "annual": 500,
         "waiver": "Annual fee (2nd year onwards) waived on annual spends above ₹3,50,000; rent (MCC 6513) and wallet loads (MCC 6540) do not count toward the waiver.",
         "source": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "7.5% cashback on Myntra spends, capped at ₹4,000 per statement quarter",
@@ -788,7 +898,13 @@
         "People wanting cashback on a low fee",
         "Axis entry-card seekers"
       ],
-      "earn": { "rateScope": {"myntra": {"narrow": true, "note": "Myntra only"}},
+      "earn": {
+        "rateScope": {
+          "myntra": {
+            "narrow": true,
+            "note": "Myntra only"
+          }
+        },
         "rates": {
           "default": null,
           "myntra": 7.5
@@ -815,7 +931,7 @@
         "annual": 499,
         "waiver": "Joining fee waived on ₹10,000 spend within 45 days of card set-up; annual fee waived on ₹2,00,000 spend in the preceding card anniversary year.",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% cashback on utility bill payments and recharges via Google Pay; 4% on Swiggy, Zomato and Ola; 1.5% on other spends",
@@ -843,7 +959,17 @@
         "Food delivery and ride-hailing regulars",
         "Cashback seekers who want one flat card"
       ],
-      "earn": { "rateScope": {"bills": {"narrow": true, "note": "bill payments and recharges through Google Pay only"}, "food": {"narrow": true, "note": "Swiggy, Zomato and Ola only"}},
+      "earn": {
+        "rateScope": {
+          "bills": {
+            "narrow": true,
+            "note": "bill payments and recharges through Google Pay only"
+          },
+          "food": {
+            "narrow": true,
+            "note": "Swiggy, Zomato and Ola only"
+          }
+        },
         "rates": {
           "default": 1.5,
           "bills": 5,
@@ -875,7 +1001,7 @@
         "annual": 499,
         "waiver": "Renewal fee reversed on annual spends of ₹1,00,000 or more.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10X reward points on online spends with exclusive partners; 5X on all other online spends; 1 RP per ₹100 on other spends (4 RP = ₹1)",
@@ -898,7 +1024,29 @@
         "First-card buyers wanting a low fee with a clear ₹1L waiver",
         "People who redeem points as vouchers"
       ],
-      "earn": { "rateScope": {"amazon": {"narrow": true, "note": "issuer-listed partner merchants only"}, "flipkart": {"narrow": true, "note": "issuer-listed partner merchants only"}, "myntra": {"narrow": true, "note": "issuer-listed partner merchants only"}, "food": {"narrow": true, "note": "issuer-listed partner merchants only"}, "online": {"narrow": false, "note": "other online spends"}},
+      "earn": {
+        "rateScope": {
+          "amazon": {
+            "narrow": true,
+            "note": "issuer-listed partner merchants only"
+          },
+          "flipkart": {
+            "narrow": true,
+            "note": "issuer-listed partner merchants only"
+          },
+          "myntra": {
+            "narrow": true,
+            "note": "issuer-listed partner merchants only"
+          },
+          "food": {
+            "narrow": true,
+            "note": "issuer-listed partner merchants only"
+          },
+          "online": {
+            "narrow": false,
+            "note": "other online spends"
+          }
+        },
         "rates": {
           "default": 0.25,
           "amazon": 2.5,
@@ -933,7 +1081,7 @@
         "annual": 4500,
         "waiver": "First-year fee ₹1,000; ₹4,500 from second year (Schedule of Fees, 15 Nov 2026).",
         "source": "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 Membership Rewards point per ₹50 (except fuel, insurance and utility spends)",
@@ -980,7 +1128,7 @@
         "annual": 0,
         "waiver": "Lifetime free: zero joining and annual fee (issuer-stated).",
         "source": "https://www.idfcfirst.bank.in/credit-card/millennia",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3X reward points on essential spends; 10X on online spends above ₹20,000 per statement cycle",
@@ -1140,7 +1288,7 @@
         "annual": 499,
         "waiver": "Annual fee reversed on ₹1 lakh annual spends (revised from ₹50,000 w.e.f. 1 May 2026).",
         "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "13X reward points on BPCL fuel (4.25% value back incl. 1% surcharge waiver, max 1,300 RP/cycle); 5 RP per ₹100 on dining, grocery, departmental stores and movies; 1 RP per ₹100 on other retail (4 RP = ₹1)",
@@ -1158,7 +1306,26 @@
         "Drivers wanting a ₹1L-spend fee waiver",
         "People who redeem points instantly at the pump"
       ],
-      "earn": { "caps": {"fuel": 325, "food": 1250, "groceries": 1250}, "rateScope": {"fuel": {"narrow": true, "note": "BPCL outlets only, and the figure includes the 1% surcharge waiver"}, "food": {"narrow": false, "note": "food and dining spends"}, "groceries": {"narrow": false, "note": "grocery spends"}},
+      "earn": {
+        "caps": {
+          "fuel": 325,
+          "food": 1250,
+          "groceries": 1250
+        },
+        "rateScope": {
+          "fuel": {
+            "narrow": true,
+            "note": "BPCL outlets only, and the figure includes the 1% surcharge waiver"
+          },
+          "food": {
+            "narrow": false,
+            "note": "food and dining spends"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends"
+          }
+        },
         "rates": {
           "default": 0.25,
           "fuel": 4.25,
@@ -1191,7 +1358,7 @@
         "annual": 500,
         "waiver": "Renewal fee waived on ₹50,000 annual spend (per issuer fee table).",
         "source": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card/fees-and-charges",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹150; 2X on online spends (additional 1X capped at 500 extra points per cycle)",
@@ -1230,7 +1397,7 @@
         "annual": 999,
         "waiver": "Annual fee waived on spends above ₹200,000 per year.",
         "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10% cashback on dining, food delivery, grocery, shopping and utility spends, capped at ₹1,200 a month; 1.5% unlimited cashback on other eligible spends",
@@ -1259,19 +1426,37 @@
         "People who clear ₹2 lakh a year for the fee waiver",
         "Occasional international travellers (1.99% forex)"
       ],
-      "earn": { "caps": {"food": 1200, "groceries": 1200, "bills": 1200, "online": 1200}, "rateScope": {"food": {"narrow": false, "note": "dining and food delivery"}, "groceries": {"narrow": false, "note": "grocery spends"}, "bills": {"narrow": false, "note": "utility bills"}, "online": {"narrow": false, "note": "online spends"}},
+      "earn": {
+        "caps": {
+          "food": 1200,
+          "groceries": 1200,
+          "bills": 1200,
+          "online": 1200
+        },
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "dining and food delivery"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends"
+          },
+          "bills": {
+            "narrow": false,
+            "note": "utility bills"
+          },
+          "online": {
+            "narrow": false,
+            "note": "online spends"
+          }
+        },
         "rates": {
           "default": 1.5,
           "food": 10,
           "groceries": 10,
           "bills": 10,
           "online": 10
-        },
-        "caps": {
-          "food": 1200,
-          "groceries": 1200,
-          "bills": 1200,
-          "online": 1200
         },
         "capNote": "10% categories share a ₹1,200/month cashback cap.",
         "assumptionNote": "Cashback at face value, issuer-stated rates.",
@@ -1299,7 +1484,7 @@
         "annual": 495,
         "waiver": "₹495 first year; ₹495 from second year (Schedule of Fees, 15 Nov 2026).",
         "source": "https://www.americanexpress.com/content/dam/amex/in/legal-disclosures/Schedule-of-Fee-and-Charges.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 Membership Rewards point per ₹50; 10X on Zomato, Ajio, Nykaa, BookMyShow, Uber and more (capped 500 bonus points/month); 5X on Amazon",
@@ -1317,7 +1502,24 @@
         "First-time Amex holders at a low fee",
         "People chasing the 10,000-point welcome gift"
       ],
-      "earn": { "caps": {"default": 200}, "rateScope": {"food": {"narrow": true, "note": "issuer-listed 10X partners only"}, "online": {"narrow": true, "note": "issuer-listed 10X partners only"}, "amazon": {"narrow": false, "note": "Amazon spends"}},
+      "earn": {
+        "caps": {
+          "default": 200
+        },
+        "rateScope": {
+          "food": {
+            "narrow": true,
+            "note": "issuer-listed 10X partners only"
+          },
+          "online": {
+            "narrow": true,
+            "note": "issuer-listed 10X partners only"
+          },
+          "amazon": {
+            "narrow": false,
+            "note": "Amazon spends"
+          }
+        },
         "rates": {
           "default": 0.8,
           "amazon": 4,
@@ -1350,7 +1552,7 @@
         "annual": 250,
         "waiver": "",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 EDGE reward point per ₹200 spent",
@@ -1402,7 +1604,7 @@
         "annual": 3000,
         "waiver": "Nil for Burgundy account holders; annual fee waived on ₹8 lakh spend in the preceding card anniversary year.",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 EDGE reward points per ₹200; 2X on retail shopping spends",
@@ -1461,7 +1663,7 @@
         "annual": 0,
         "waiver": "Lifetime free: joining and annual membership fee Nil (Key Fact Statement).",
         "source": "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Reward points credited based on transaction value and purchase category; redeemable in the OneCard app against purchases or offers. No points on fuel.",
@@ -1500,7 +1702,7 @@
         "annual": 500,
         "waiver": "Renewal fee waived on ₹1,50,000 annual spend (per issuer MITC).",
         "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Entry lifestyle card: lounge access, reward points and BookMyShow offers; positioned for movie and travel enthusiasts.",
@@ -1518,7 +1720,15 @@
         "ICICI customers wanting a low-fee card with lounge access",
         "First-card buyers"
       ],
-      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card", "fetched": "2026-12-10"},
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+        "fetched": "2026-12-10"
+      },
       "image": {
         "file": "/images/cards/icici-coral.webp",
         "alt": "ICICI Bank Coral Credit Card",
@@ -1540,7 +1750,7 @@
         "annual": 2000,
         "waiver": "Renewal fee waived on ₹3,00,000 annual spend (per issuer MITC).",
         "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Mid-tier dual-card (two networks): airport and railway lounge access, reward points, dining and entertainment offers.",
@@ -1563,7 +1773,15 @@
         "People who clear ₹3 lakh for the fee waiver",
         "Dual-network flexibility seekers"
       ],
-      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card", "fetched": "2026-12-10"},
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card",
+        "fetched": "2026-12-10"
+      },
       "image": {
         "file": "/images/cards/icici-rubyx.webp",
         "alt": "ICICI Bank Rubyx Credit Card",
@@ -1585,7 +1803,7 @@
         "annual": 3500,
         "waiver": "Renewal fee waived on ₹6,00,000 annual spend (per issuer MITC).",
         "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Premium dual-card: 2 domestic lounge visits per quarter per variant, access to 1,900+ lounges worldwide via programmes, buy-one-get-one on BookMyShow, welcome benefits.",
@@ -1609,7 +1827,15 @@
         "Premium seekers below Emeralde",
         "Dual-network users"
       ],
-      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card", "fetched": "2026-12-10"},
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "ICICI pays 4 reward points per ₹100 on international spend, 2 per ₹100 on domestic spend and 1 per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+        "fetched": "2026-12-10"
+      },
       "image": {
         "file": "/images/cards/icici-sapphiro.webp",
         "alt": "ICICI Bank Sapphiro Credit Card",
@@ -1629,9 +1855,9 @@
       "fee": {
         "joining": 0,
         "annual": 0,
-        "waiver": "Joining and annual fee Nil (per issuer MITC).",
+        "waiver": "New cards carry no joining or annual fee. Cards sourced earlier keep a ₹99 joining and ₹99 annual fee (ICICI MITC footnote, updated 15 Dec 2026).",
         "source": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "Lifetime-free chip card earning reward points on every ₹100 spent.",
@@ -1648,7 +1874,15 @@
         "ICICI savings account holders",
         "Basic rewards seekers"
       ],
-      "earn": {"rates": {"default": null}, "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.", "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.", "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card", "fetched": "2026-12-10"},
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "ICICI pays 2 reward points per ₹100 on retail spend and 1 reward point per ₹100 on utility and insurance spend. ICICI publishes no rupee value for its reward points (they are redeemed against a rewards catalogue), so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "No rupee conversion is assumed for ICICI reward points, so the spend calculator and the % back figure are left out for this card rather than guessed.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card",
+        "fetched": "2026-12-10"
+      },
       "image": {
         "file": "/images/cards/icici-platinum-chip.webp",
         "alt": "ICICI Bank Platinum Chip Credit Card",
@@ -1670,7 +1904,7 @@
         "annual": 4999,
         "waiver": "Annual fee waived on ₹8,00,000 annual spend (issuer KFS).",
         "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/credit-card-key-fact-statement.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹100; 2X (4 points) on airlines, travel agencies and foreign-currency spend",
@@ -1688,7 +1922,17 @@
         "International spenders",
         "Travellers clearing ₹8 lakh for the waiver"
       ],
-      "earn": { "rateScope": {"travel": {"narrow": false, "note": "travel spends"}, "intl": {"narrow": false, "note": "international spends"}},
+      "earn": {
+        "rateScope": {
+          "travel": {
+            "narrow": false,
+            "note": "travel spends"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "international spends"
+          }
+        },
         "rates": {
           "default": 1.8,
           "travel": 3.6,
@@ -1720,7 +1964,7 @@
         "annual": 0,
         "waiver": "Lifetime-free: joining and annual fee Nil (issuer MITC).",
         "source": "https://www.idfcfirst.bank.in/MITC.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3X reward points on eligible spends; 10X on dining, travel and birthday spends (1X = 1 point per ₹200; 1 point = ₹0.25)",
@@ -1774,7 +2018,7 @@
         "annual": 1499,
         "waiver": "Joining and annual fee ₹1,499 + taxes (issuer KFS).",
         "source": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% back as NeuCoins on non-EMI retail spends at partner Tata brands; 1.5% on other brands, merchant EMI and UPI (RuPay)",
@@ -1793,7 +2037,24 @@
         "UPI-on-credit users",
         "Grocery-heavy households"
       ],
-      "earn": { "caps": {"upi": 500}, "rateScope": {"groceries": {"narrow": true, "note": "Tata Neu partner brands only"}, "online": {"narrow": true, "note": "Tata Neu partner brands only"}, "upi": {"narrow": false, "note": "UPI payments"}},
+      "earn": {
+        "caps": {
+          "upi": 500
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": true,
+            "note": "Tata Neu partner brands only"
+          },
+          "online": {
+            "narrow": true,
+            "note": "Tata Neu partner brands only"
+          },
+          "upi": {
+            "narrow": false,
+            "note": "UPI payments"
+          }
+        },
         "rates": {
           "default": 1.5,
           "upi": 1.5,
@@ -1826,7 +2087,7 @@
         "annual": 5000,
         "waiver": "First-year fee ₹5,000 + taxes; ₹5,000 from second year (issuer card listing).",
         "source": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 Membership Rewards point per ₹50 spent",
@@ -1878,7 +2139,7 @@
         "annual": 0,
         "waiver": "Lifetime Free (issuer-stated).",
         "source": "https://www.indusind.com/in/en/personal/cards/credit-card/legend-credit-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 reward point per ₹100 on weekdays; 2 reward points per ₹100 on weekends",
@@ -1917,7 +2178,7 @@
         "annual": 500,
         "waiver": "Annual fee ₹500 + GST, waived on ₹1.5 lakh eligible spend in the previous membership year.",
         "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "20 reward points per ₹100 on grocery shopping (5% value back); 1 point per ₹100 on other eligible purchases",
@@ -1935,7 +2196,16 @@
         "People clearing ₹1.5L for the waiver",
         "Moviegoers"
       ],
-      "earn": { "caps": {"default": 250}, "rateScope": {"groceries": {"narrow": true, "note": "ShopRite only"}},
+      "earn": {
+        "caps": {
+          "default": 250
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": true,
+            "note": "ShopRite only"
+          }
+        },
         "rates": {
           "default": 0.25,
           "groceries": 5
@@ -1966,7 +2236,7 @@
         "annual": 1499,
         "waiver": "Renewal fee waived on ₹2 lakh annual spend (issuer-stated).",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹100 on chemist, pharmacy, sports, dining and movies; 2 points per ₹100 on all other spends",
@@ -2019,7 +2289,7 @@
         "annual": 250,
         "waiver": "Renewal fee waived on ₹50,000 annual spend (issuer-stated).",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-sbi-card.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹100 on CSD, dining, movies, departmental stores and grocery; 1 point per ₹100 on other spends",
@@ -2037,7 +2307,17 @@
         "Grocery and dining spenders wanting a ₹250 card",
         "Easy waiver at ₹50,000"
       ],
-      "earn": { "rateScope": {"food": {"narrow": false, "note": "dining, for cardholders in the Shaurya programme"}, "groceries": {"narrow": false, "note": "grocery spends, for cardholders in the Shaurya programme"}},
+      "earn": {
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "dining, for cardholders in the Shaurya programme"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends, for cardholders in the Shaurya programme"
+          }
+        },
         "rates": {
           "default": 0.25,
           "food": 1.25,
@@ -2068,7 +2348,7 @@
         "annual": 499,
         "waiver": "Annual fee ₹499 waived for the first 4 years (issuer-stated).",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 reward point per ₹100 spent",
@@ -2121,7 +2401,7 @@
         "annual": 3000,
         "waiver": "Annual fee waived on ₹50,000 annual retail spends (issuer-stated).",
         "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-credit-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "Up to 8 reward points per ₹150 spent across categories",
@@ -2166,7 +2446,7 @@
         "annual": 500,
         "waiver": "Annual fee waived on annual spends above ₹2,00,000 (rent, wallet loads and gift cards excluded; issuer-stated).",
         "source": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "25% cashback on Airtel mobile, broadband, WiFi and DTH bill payments via Airtel Thanks app; 10% on utility bill payments via Airtel Thanks; 1% base cashback on other spends",
@@ -2185,7 +2465,13 @@
         "Utility bill payers using Airtel Thanks",
         "Cashback seekers under ₹500 fee"
       ],
-      "earn": { "rateScope": {"bills": {"narrow": true, "note": "Airtel Thanks app only"}},
+      "earn": {
+        "rateScope": {
+          "bills": {
+            "narrow": true,
+            "note": "Airtel Thanks app only"
+          }
+        },
         "rates": {
           "default": 1,
           "bills": 10
@@ -2216,7 +2502,7 @@
         "annual": 500,
         "waiver": "Standard fee ₹500 + GST (issuer MITC); currently Nil joining and annual fee as a limited-period offer on the Visa network (issuer page).",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "4 EDGE REWARD points per ₹200 spent",
@@ -2274,7 +2560,7 @@
         "annual": 1500,
         "waiver": "Standard fee ₹1,500 (issuer MITC); currently Nil joining and second-year annual fee as a limited-period offer on the Visa network (issuer page).",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 EDGE REWARD points per ₹200 spent, domestic and international",
@@ -2332,7 +2618,7 @@
         "annual": 1000,
         "waiver": "Renewal fee waived on ₹1,00,000 annual spend (issuer-stated).",
         "source": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% cashback (as CashPoints) on Amazon, Flipkart, Myntra, Swiggy, Zomato and more; 1% on other spends",
@@ -2360,7 +2646,32 @@
         "Food delivery regulars (Swiggy, Zomato at 5%)",
         "Quarterly milestone chasers"
       ],
-      "earn": { "caps": {"default": 3000}, "rateScope": {"amazon": {"narrow": false, "note": "Amazon spends"}, "flipkart": {"narrow": false, "note": "Flipkart spends"}, "myntra": {"narrow": false, "note": "Myntra spends"}, "food": {"narrow": true, "note": "issuer's merchant list only"}, "online": {"narrow": true, "note": "issuer's merchant list only"}},
+      "earn": {
+        "caps": {
+          "default": 3000
+        },
+        "rateScope": {
+          "amazon": {
+            "narrow": false,
+            "note": "Amazon spends"
+          },
+          "flipkart": {
+            "narrow": false,
+            "note": "Flipkart spends"
+          },
+          "myntra": {
+            "narrow": false,
+            "note": "Myntra spends"
+          },
+          "food": {
+            "narrow": true,
+            "note": "issuer's merchant list only"
+          },
+          "online": {
+            "narrow": true,
+            "note": "issuer's merchant list only"
+          }
+        },
         "rates": {
           "default": 1,
           "amazon": 5,
@@ -2395,7 +2706,7 @@
         "annual": 0,
         "waiver": "Joining fee INR 0, annual fee INR 0 (issuer-stated).",
         "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹150 spent; up to 6X points on hotels, flights and car rentals via Travel with Points",
@@ -2413,7 +2724,13 @@
         "Occasional travellers using Travel with Points",
         "Air-miles collectors"
       ],
-      "earn": { "rateScope": {"travel": {"narrow": true, "note": "HSBC Travel with Points programme only"}},
+      "earn": {
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "HSBC Travel with Points programme only"
+          }
+        },
         "rates": {
           "default": 1.2,
           "travel": 7.2
@@ -2444,7 +2761,7 @@
         "annual": 1000,
         "waiver": "Joining fee ₹1,000; standard annual fee ₹1,000 from second year (issuer-stated).",
         "source": "https://www.axis.bank.in/cards/credit-card/rewards-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 EDGE REWARD points per ₹125 spent; 10X (20 points per ₹125) on apparel and departmental stores",
@@ -2491,7 +2808,7 @@
         "annual": 0,
         "waiver": "Lifetime free: zero joining and annual fee (issuer-stated).",
         "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "3% cashback on food delivery, entertainment and local commute; 1% cashback on all other spends",
@@ -2515,7 +2832,17 @@
         "UPI-on-credit users",
         "Fee-averse lounge beginners"
       ],
-      "earn": { "rateScope": {"food": {"narrow": false, "note": "food delivery, entertainment and local commute"}, "upi": {"narrow": false, "note": "UPI payments"}},
+      "earn": {
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "food delivery, entertainment and local commute"
+          },
+          "upi": {
+            "narrow": false,
+            "note": "UPI payments"
+          }
+        },
         "rates": {
           "default": 1,
           "food": 3,
@@ -2546,7 +2873,7 @@
         "annual": 0,
         "waiver": "Zero joining and annual fee (issuer-stated).",
         "source": "https://www.idfcfirst.bank.in/credit-card/classic",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10X points on dining, travel, international purchases and birthday spends; 3X on other eligible spends; 1X on utilities, insurance, railways and FASTag (1X = 1 point per ₹200; 1 point = ₹0.25)",
@@ -2604,7 +2931,7 @@
         "annual": 799,
         "waiver": "Joining and annual fee ₹799 (issuer MITC).",
         "source": "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "summary": "IndiGo co-brand earning IndiGo BluChips. Welcome on joining fee payment: 2 vouchers of 1,200 IndiGo BluChips plus a 6E Eats voucher (issuer T&C).",
@@ -2638,7 +2965,7 @@
         "annual": 499,
         "waiver": "Year-1 annual fee ₹499 (issuer T&C); GST extra.",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹150 on dining, movies, groceries and departmental stores; 1 point per ₹150 on other spends",
@@ -2656,7 +2983,17 @@
         "Offline shoppers (departmental stores)",
         "First SBI card seekers"
       ],
-      "earn": { "rateScope": {"groceries": {"narrow": false, "note": "grocery spends"}, "food": {"narrow": false, "note": "dining"}},
+      "earn": {
+        "rateScope": {
+          "groceries": {
+            "narrow": false,
+            "note": "grocery spends"
+          },
+          "food": {
+            "narrow": false,
+            "note": "dining"
+          }
+        },
         "rates": {
           "default": 0.17,
           "groceries": 1.67,
@@ -2738,7 +3075,7 @@
         "annual": 0,
         "waiver": "Lifetime free (issuer schedule of charges).",
         "source": "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 reward point per ₹100 spent (base); optional paid add-on features unlock 5X/10X, lounge access and zero forex",
@@ -2772,7 +3109,7 @@
         "annual": 12500,
         "waiver": "Annual fee waived on ₹10 lakh retail spends in the preceding anniversary year. Add-on cards free. Programme-linked fee waivers depend on retaining White Reserve programme eligibility.",
         "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-white-reserve.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "White Pass value on spend milestones; up to ₹2.5 lakh of White Pass value a year",
@@ -2828,7 +3165,7 @@
         "annual": 25000,
         "waiver": "No joining fee. Annual fee ₹25,000; the issuer links a fee waiver to holding the Solitaire programme relationship rather than a spend threshold.",
         "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-solitaire.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 Air Miles per ₹100 on Kotak Unbox flight and hotel bookings; 3 Air Miles per ₹100 on other purchases",
@@ -2863,7 +3200,16 @@
         "Frequent international travellers (zero forex markup)",
         "Kotak Unbox travel bookers at 10% back"
       ],
-      "earn": { "caps": {"travel": 100000}, "rateScope": {"travel": {"narrow": true, "note": "Kotak Unbox flight and hotel bookings only"}},
+      "earn": {
+        "caps": {
+          "travel": 100000
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Kotak Unbox flight and hotel bookings only"
+          }
+        },
         "rates": {
           "default": 3,
           "travel": 10
@@ -2888,7 +3234,7 @@
         "annual": 499,
         "waiver": "Annual fee waived on ₹50,000 retail spends in the preceding anniversary year.",
         "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/key-fact-statement-kfs-league-platinum.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "8 reward points per ₹150 on special categories and on all spends above ₹2 lakh a year; 4 points per ₹150 on other categories below ₹2 lakh",
@@ -2940,7 +3286,7 @@
         "annual": 750,
         "waiver": "Annual fee waived on ₹2 lakh retail spends in the preceding anniversary year.",
         "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-cashback-credit-card.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% cashback on online groceries, food delivery, movie tickets and OTT; 3% on fuel; 0.5% unlimited on other eligible spends",
@@ -2963,7 +3309,24 @@
         "Fuel spenders at 3%",
         "People who want cash, not points"
       ],
-      "earn": { "caps": {"default": 750}, "rateScope": {"groceries": {"narrow": true, "note": "online grocery spends only"}, "food": {"narrow": true, "note": "online food delivery only"}, "fuel": {"narrow": false, "note": "fuel spends"}},
+      "earn": {
+        "caps": {
+          "default": 750
+        },
+        "rateScope": {
+          "groceries": {
+            "narrow": true,
+            "note": "online grocery spends only"
+          },
+          "food": {
+            "narrow": true,
+            "note": "online food delivery only"
+          },
+          "fuel": {
+            "narrow": false,
+            "note": "fuel spends"
+          }
+        },
         "rates": {
           "default": 0.5,
           "groceries": 5,
@@ -2990,7 +3353,7 @@
         "annual": 3000,
         "waiver": "Annual fee waived on ₹4 lakh retail spends in the preceding anniversary year; rent, wallet, utility, education and transport spends do not count.",
         "source": "https://www.kotak.com/content/dam/Kotak/files/key-fact-statement/Key-fact-statement-kfs-kotak-air-plus-cc.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 Air Miles per ₹100 on Kotak Unbox flight and hotel bookings; 2 Air Miles per ₹100 on regular purchases",
@@ -3028,7 +3391,16 @@
         "Domestic flyers wanting 4 lounge visits",
         "People who clear ₹4 lakh for the waiver"
       ],
-      "earn": { "caps": {"travel": 15000}, "rateScope": {"travel": {"narrow": true, "note": "Kotak Unbox flights and hotels only"}},
+      "earn": {
+        "caps": {
+          "travel": 15000
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Kotak Unbox flights and hotels only"
+          }
+        },
         "rates": {
           "default": 2,
           "travel": 5
@@ -3275,7 +3647,20 @@
         "Families travelling in peak windows",
         "Departmental store shoppers"
       ],
-      "earn": { "caps": {"default": 250}, "rateScope": {"travel": {"narrow": true, "note": "IRCTC ticket bookings only, and the 10% applies in peak booking windows (4% otherwise)"}, "groceries": {"narrow": false, "note": "departmental stores"}},
+      "earn": {
+        "caps": {
+          "default": 250
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "IRCTC ticket bookings only, and the 10% applies in peak booking windows (4% otherwise)"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "departmental stores"
+          }
+        },
         "rates": {
           "default": 0.5,
           "travel": 10,
@@ -3305,9 +3690,9 @@
       "fee": {
         "joining": 15000,
         "annual": 0,
-        "waiver": "No annual fee. Joining fee is \u20b915,000; for Pinnacle issued to Grand\u00e9 or Legacy customers it is \u20b95,000, and that \u20b95,000 is levied only if \u20b950,000 of spends are not met in the first 90 days (per issuer MITC).",
+        "waiver": "No annual fee. Joining fee is ₹15,000; for Pinnacle issued to Grandé or Legacy customers it is ₹5,000, and that ₹5,000 is levied only if ₹50,000 of spends are not met in the first 90 days (per issuer MITC).",
         "source": "https://bank.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2.5 reward points per ₹100 on e-commerce, 1.5 on e-commerce travel and airline bookings, 1 on PoS, mail-order and standing instructions",
@@ -3368,7 +3753,7 @@
         "annual": 0,
         "waiver": "Lifetime free: no joining and no annual fee (issuer MITC and card page).",
         "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹100 on spends except fuel, insurance, rent, utility and government; 0.7 points per ₹100 on those",
@@ -3425,7 +3810,7 @@
         "annual": 0,
         "waiver": "Lifetime free: no joining and no annual fee (issuer MITC).",
         "source": "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 reward point per ₹100, with up to 6X accelerated points as annual spend crosses slabs",
@@ -3489,7 +3874,7 @@
         "annual": 4999,
         "waiver": "Joining and annual fee ₹4,999 + taxes. Annual fee waived from the second year on ₹8 lakh net retail spends in the preceding anniversary year.",
         "source": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 reward points per ₹100 on travel and dining; 1 point per ₹100 on other categories",
@@ -3559,7 +3944,7 @@
         "annual": 7999,
         "waiver": "Annual membership fee ₹7,999 + taxes. First-year fee waived on ₹1,25,000 retail spend within 90 days of set-up; from the second year, waived on ₹5 lakh retail spend in the preceding anniversary year.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/zenith-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹100 on dining at standalone restaurants, international spends, grocery and departmental stores; 3 points per ₹100 on other categories; 1 point per ₹100 on insurance and utility",
@@ -3598,7 +3983,24 @@
         "Travellers who will use 16 lounge visits",
         "High spenders who clear the ₹5 lakh waiver"
       ],
-      "earn": { "caps": {"food": 5000}, "rateScope": {"food": {"narrow": false, "note": "dining"}, "groceries": {"narrow": false, "note": "grocery and departmental stores"}, "intl": {"narrow": false, "note": "international spends"}},
+      "earn": {
+        "caps": {
+          "food": 5000
+        },
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "dining"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "grocery and departmental stores"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "international spends"
+          }
+        },
         "rates": {
           "default": 3,
           "food": 5,
@@ -3624,7 +4026,7 @@
         "annual": 2999,
         "waiver": "Annual membership fee ₹2,999 + taxes. First-year fee waived on ₹40,000 retail spend within 90 days of set-up; from the second year, waived on ₹1,50,000 retail spend in the preceding anniversary year.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "4 reward points per ₹100 on grocery and departmental stores; 2 points per ₹100 on other categories; 1 point per ₹100 on insurance, utility and telecom",
@@ -3687,7 +4089,7 @@
         "annual": 499,
         "waiver": "Annual membership fee ₹499 + GST. First-year fee waived on ₹20,000 retail spend within 90 days of set-up; from the second year, waived on ₹80,000 retail spend in the preceding anniversary year.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1.5% cashback on offline POS spends up to ₹100 a month, then 1 reward point per ₹100; 2 reward points per ₹100 online",
@@ -3744,7 +4146,7 @@
         "annual": 2500,
         "waiver": "Annual membership fee ₹2,500 + GST. The issuer does not state a spend-based waiver on the card page; a ₹99 + GST reward redemption fee applies per redemption day.",
         "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹100 on dining, entertainment, grocery and international spends (5X); 2 points per ₹100 on other purchases",
@@ -3782,7 +4184,21 @@
         "People who will hit the ₹2-5 lakh milestones",
         "Lounge users with steady quarterly spend"
       ],
-      "earn": { "rateScope": {"food": {"narrow": false, "note": "dining"}, "groceries": {"narrow": false, "note": "grocery"}, "intl": {"narrow": false, "note": "international spends"}},
+      "earn": {
+        "rateScope": {
+          "food": {
+            "narrow": false,
+            "note": "dining"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "grocery"
+          },
+          "intl": {
+            "narrow": false,
+            "note": "international spends"
+          }
+        },
         "rates": {
           "default": 0.5,
           "food": 2.5,
@@ -3808,7 +4224,7 @@
         "annual": 1200,
         "waiver": "Monthly membership fee ₹100 + GST (₹1,200 a year). The next month's fee is waived if you spend ₹5,000 or more on eligible categories in a calendar month.",
         "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 reward point per ₹100 on eligible categories; 5X points on online spends",
@@ -3866,7 +4282,7 @@
         "annual": 5000,
         "waiver": "Joining fee ₹5,000 and renewal fee ₹5,000. The issuer does not state a spend-based waiver on the card page; 6,000 reward points worth ₹6,000 are credited on payment of the joining fee.",
         "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹150 on all spends, with 1 point = ₹1",
@@ -3924,7 +4340,7 @@
         "annual": 1000,
         "waiver": "No joining fee. Annual fee ₹1,000 + GST from the second year, reversed on ₹1,50,000 spend in the previous year; otherwise 4,000 reward points are credited on payment of the fee.",
         "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "4 reward points per ₹150 on retail spends, plus 4 bonus points per ₹150 on monthly retail spend above ₹20,000",
@@ -3976,7 +4392,7 @@
         "annual": 250,
         "waiver": "Marketed lifetime free: no joining or annual fee if you spend ₹500 or more within 30 days of issuance; otherwise a one-time ₹250 + GST applies. The issuer's FAQ lists first-year and renewal fee at ₹250 each, with the renewal fee reversed on ₹60,000 spend in the year.",
         "source": "https://www.sc.com/in/credit-cards/platinum-rewards/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹150 on dining and fuel; 1 point per ₹150 on other categories",
@@ -4025,7 +4441,7 @@
         "annual": 999,
         "waiver": "Joining fee ₹999 + GST and annual fee ₹999 + GST from the second year; the renewal fee is reversed on spends above ₹1,20,000 in the previous year. 5,000 reward points on payment of the joining fee.",
         "source": "https://www.sc.com/in/credit-cards/manhattan-platinum/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5% cashback on supermarket, grocery and departmental store spends; 3 reward points per ₹150 on other spends",
@@ -4048,7 +4464,13 @@
         "People who clear ₹1.2 lakh for the waiver",
         "Households consolidating grocery spend on one card"
       ],
-      "earn": { "rateScope": {"groceries": {"narrow": false, "note": "supermarket, grocery and departmental store MCCs"}},
+      "earn": {
+        "rateScope": {
+          "groceries": {
+            "narrow": false,
+            "note": "supermarket, grocery and departmental store MCCs"
+          }
+        },
         "rates": {
           "default": 0.5,
           "groceries": 5
@@ -4073,7 +4495,7 @@
         "annual": 10000,
         "waiver": "Joining and renewal fee waived on ₹5 lakh spend in the year.",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "5 reward points per ₹150 spent",
@@ -4138,7 +4560,7 @@
         "annual": 3000,
         "waiver": "No spend-based waiver on the issuer's fees page; the fee is charged on the 45th day after card issuance.",
         "source": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "8 Marriott Bonvoy points per ₹150 at Marriott hotels; 4 per ₹150 on travel, dining and entertainment",
@@ -4192,7 +4614,7 @@
         "annual": 20000,
         "waiver": "Annual fee waived if spend exceeds ₹25 lakh in the previous year.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2% value back on domestic spends, 2.5% on international spends, paid as reward points",
@@ -4264,7 +4686,7 @@
         "annual": 66000,
         "waiver": "No fee waiver published. Renewal benefit of vouchers up to ₹35,000 on ₹20 lakh spend in the membership year.",
         "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "1 Membership Rewards point per ₹40 spent; 3X on spends abroad; 5X on e-vouchers through ShopWise",
@@ -4330,7 +4752,7 @@
         "annual": 3000,
         "waiver": "Nil for Burgundy accounts opened on or after 1 July 2026 (per the issuer's MITC). No spend-based waiver published.",
         "source": "https://www.axisbank.com/docs/default-source/default-document-library/mitc-credit-cards.pdf",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "2 EDGE Miles per ₹100 on all spends; 5 EDGE Miles per ₹100 on the Axis Travel EDGE portal and direct airline websites",
@@ -4353,7 +4775,13 @@
         "source": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
         "fetched": "2026-12-10"
       },
-      "earn": { "rateScope": {"travel": {"narrow": true, "note": "Axis Travel EDGE portal and direct airline websites only"}},
+      "earn": {
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Axis Travel EDGE portal and direct airline websites only"
+          }
+        },
         "rates": {
           "default": 2,
           "travel": 5
@@ -4394,7 +4822,7 @@
         "annual": 4999,
         "waiver": "No spend-based waiver stated on the issuer's page. Add-on card fee nil.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "4 reward points per ₹100 spent; 10 per ₹100 on Air India tickets booked through Air India channels",
@@ -4459,7 +4887,7 @@
         "annual": 1499,
         "waiver": "Annual fee reversed on spends of ₹3 lakh or more in the previous membership year.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "rewards": {
         "rate": "10 reward points per ₹100 on eligible PhonePe spends; 5 per ₹100 on eligible online spends; 1 per ₹100 on other spends",
@@ -4482,7 +4910,17 @@
         "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
         "fetched": "2026-12-10"
       },
-      "earn": { "rateScope": {"online": {"narrow": false, "note": "eligible online spends"}, "phonepe": {"narrow": true, "note": "PhonePe app spends only"}},
+      "earn": {
+        "rateScope": {
+          "online": {
+            "narrow": false,
+            "note": "eligible online spends"
+          },
+          "phonepe": {
+            "narrow": true,
+            "note": "PhonePe app spends only"
+          }
+        },
         "rates": {
           "default": 1,
           "online": 5,

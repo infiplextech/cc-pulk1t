@@ -404,7 +404,7 @@ h3 { font-size: clamp(19px, 3vw, 26px); line-height: 1.2; }
 .ask-rewrite {
   font-size: 15px;
   line-height: 1.7;
-  color: var(--paper);
+  color: var(--ink);
   margin: 0 0 10px;
   padding-left: 12px;
   border-left: 2px solid var(--accent);
