@@ -3250,8 +3250,8 @@
         "rates": {
           "default": null
         },
-        "pointsNote": "AU LIT is customisable: the card earns up to 10X reward points on online and offline transactions once features are bought (features start at Rs 49 a quarter), plus milestone cashback of 5% and 2% on retail spend at the Rs 199 feature tier. Because the rate depends on which features the holder buys, the issuer's page gives no single per-Rs-100 rate.",
-        "assumptionNote": "The earn rate is a function of the paid features a holder selects, so no single per-rupee figure is assumed here.",
+        "pointsNote": "AU LIT pays 1 reward point per Rs 100 spent as its always-on base, with points capped at 10,000 a statement cycle. Optional paid add-ons (from Rs 49 a quarter) unlock 5X or 10X rewards, cashback features and lounge access, so the effective rate depends on which features the holder buys. AU publishes no rupee value for a reward point, so no % back is shown rather than a guessed conversion.",
+        "assumptionNote": "The base earn is 1 point per Rs 100, but the accelerated rate depends on paid add-ons and the issuer publishes no rupee value per point, so no per-rupee figure is assumed.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
         "fetched": "2026-12-25"
       },
