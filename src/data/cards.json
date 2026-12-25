@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 22 of 82 cards, the ones people compare most. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 26 of 82 cards. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -1343,7 +1343,7 @@
         "capNote": "BPCL fuel earn capped at 1,300 RP/billing cycle; 5 RP/₹100 categories capped 5,000 RP/month. 4.25% includes the 1% surcharge waiver on BPCL transactions up to ₹4,000.",
         "assumptionNote": "13X = 13 RP/₹100 = 3.25% + 1% surcharge waiver (issuer-stated 4.25% value back); 5 RP/₹100 = 1.25%; 1 RP/₹100 = 0.25% at 4 RP = ₹1.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sbi-card-bpcl.webp",
@@ -3046,7 +3046,7 @@
         "capNote": "10X capped at 5,000 points per month; no points on rent, government and digital gaming MCCs.",
         "assumptionNote": "10 points per ₹150 on promoted categories (1.67% at ₹0.25/point); 1 per ₹150 otherwise. 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
         "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplySAVE-TnC.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/simplysave-sbi-card.webp",
@@ -4816,7 +4816,7 @@
         "capNote": "The issuer states earn as value back: 2% on domestic and 2.5% on international spends.",
         "assumptionNote": "Rates are the issuer's own value-back figures (2% domestic, 2.5% international), so no point-to-rupee conversion is assumed.",
         "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "tags": [
         "premium",
@@ -5017,7 +5017,7 @@
         "capNote": "10 points per ₹100 applies to Air India tickets booked on the Air India website, app, booking offices or call centres.",
         "assumptionNote": "4 points per ₹100 (10 on Air India tickets); 1 point = 1 Air India Maharaja point, valued at ₹0.50, our assumption, as Air India publishes no fixed rupee value.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/air-india-sbi-signature-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "tags": [
         "travel",
