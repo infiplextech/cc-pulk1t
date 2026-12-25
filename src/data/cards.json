@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 28 of 82 cards. The rest keep their earlier date until they are read the same way."
+    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 42 of 82 cards. The rest keep their earlier date until they are read the same way."
   },
   "cards": [
     {
@@ -1469,7 +1469,7 @@
         "capNote": "10% categories share a ₹1,200/month cashback cap.",
         "assumptionNote": "Cashback at face value, issuer-stated rates.",
         "source": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/hsbc-live-plus.webp",
@@ -2239,7 +2239,7 @@
         "capNote": "Grocery bonus (20X) capped at 1,000 points per month. Fuel, insurance, wallets, education, government and railways MCCs earn nothing.",
         "assumptionNote": "1 reward point = up to ₹0.25 (issuer-stated).",
         "source": "https://www.rblbank.com/product/credit-cards/shoprite-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/rbl-shoprite.webp",
@@ -2292,7 +2292,7 @@
         },
         "assumptionNote": "4 points = ₹1 (issuer-stated); 10X on chemist, pharmacy, sports, dining and movies.",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-pulse.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sbi-card-pulse.webp",
@@ -2351,7 +2351,7 @@
         },
         "assumptionNote": "5X on CSD, dining, movies, departmental and grocery; 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/shaurya-sbi-card.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/shaurya-sbi-card.webp",
@@ -2404,7 +2404,7 @@
         "capNote": "No points on cash advance, balance transfer, Flexipay and fuel.",
         "assumptionNote": "1 point per ₹100; 4 points = ₹1 (issuer-stated on the SBI rewards programme).",
         "source": "https://www.sbicard.com/json/templatedata/product/card/data/en/personal/sbi-card-unnati.json",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sbi-card-unnati.webp",
@@ -2770,7 +2770,7 @@
         "capNote": "6X applies only through the Travel with Points programme.",
         "assumptionNote": "2 points per ₹150 = 1.33 per ₹100; 1 point valued at ₹0.90 assuming 1:1 airmiles transfer (our assumption, consistent with HSBC TravelOne).",
         "source": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/hsbc-visa-platinum.webp",
@@ -3822,7 +3822,7 @@
         "capNote": "E-commerce 2.5 points per ₹100, e-commerce travel and airline 1.5, PoS 1. No points on fuel; select MCCs excluded.",
         "assumptionNote": "2.5 points per ₹100 on e-commerce, 1.5 on e-commerce travel, 1 on PoS. Points taken at ₹0.40 each, the IndusMoments cash-credit value the issuer states on its Tiger card page; the Pinnacle page does not restate it, so 1%, 0.6% and 0.4%.",
         "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/indusind-pinnacle.webp",
@@ -3885,7 +3885,7 @@
         "capNote": "0.7 points per ₹100 (0.14%) on insurance, rent, utility and government spends instead of 2.",
         "assumptionNote": "2 reward points per ₹100 on most spends; 1 point = ₹0.20 when redeemed through PayEazy (issuer-stated), so 0.4%.",
         "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/eazydiner-platinum-credit-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/indusind-eazydiner-platinum.webp",
@@ -3949,7 +3949,7 @@
         "capNote": "Accelerated multiplier rises with annual spend slabs, up to 6X. Cash redemption capped at 5,000 points a calendar month. Fuel earns nothing.",
         "assumptionNote": "1 reward point per ₹100 base; 1 point = ₹0.40 as cash credit (issuer-stated), so 0.4% before the slab multipliers.",
         "source": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/indusind-tiger.webp",
@@ -4183,7 +4183,7 @@
         "capNote": "Utility and telecom capped at 100 points a transaction. No points on cash, rent, education, government, EMI, fuel, BBPS, transport or quasi-cash.",
         "assumptionNote": "4 points per ₹100 on grocery and departmental stores, 2 on other categories, 1 on insurance and utility; 1 point = ₹1 on AU Rewardz (issuer-stated on the Zenith+ page), so 4%, 2% and 1%.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/au-vetta.webp",
@@ -4246,7 +4246,7 @@
         "capNote": "Cashback capped at ₹100 a statement month; beyond the cap, 1 point per ₹100 (1%). Utility and telecom capped at 100 points a transaction.",
         "assumptionNote": "1.5% cashback on offline POS spends (capped at ₹100 a month) and 2 points per ₹100 online; points taken at ₹1 each on AU Rewardz, so 2% online.",
         "source": "https://www.au.bank.in/personal-banking/credit-cards/altura-plus-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/au-altura-plus.webp",
@@ -4393,7 +4393,7 @@
         "capNote": "5X on online spends. Brand cashback capped at ₹900 a calendar month (₹300 per brand). Excluded MCCs earn nothing from 1 Dec 2026.",
         "assumptionNote": "1 point per ₹100 base and 5X on online spends; the issuer states redemption up to ₹0.20 a point, so 0.2% base and 1% online.",
         "source": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/rbl-cookies.webp",
@@ -4457,7 +4457,7 @@
         "capNote": "Flat rate; no category caps stated on the card page. 5% cashback on duty-free spends is separate from the points rate.",
         "assumptionNote": "5 reward points per ₹150 on all spends and 1 point = ₹1 (issuer-stated), so 3.33%.",
         "source": "https://www.sc.com/in/credit-cards/ultimate-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sc-ultimate.webp",
@@ -4515,7 +4515,7 @@
         "capNote": "Bonus 4 points per ₹150 above ₹20,000 monthly retail spend, capped at 2,000 bonus points a statement cycle. No points on fuel or cash advances.",
         "assumptionNote": "4 reward points per ₹150 on retail spend; 1 point = ₹0.25 on the catalogue (issuer-stated in the card FAQ), so 0.67%. Bonus spend doubles it up to the monthly cap.",
         "source": "https://www.sc.com/in/credit-cards/rewards-credit-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sc-rewards.webp",
