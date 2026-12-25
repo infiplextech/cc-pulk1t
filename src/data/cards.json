@@ -5587,6 +5587,252 @@
         "source": "https://cc.pulk1t.xyz/methodology",
         "fetched": "2026-12-25"
       }
+    },
+    {
+      "id": "csb-edge",
+      "name": "Edge CSB Bank Credit Card",
+      "issuer": "CSB Bank",
+      "network": "RuPay",
+      "tier": "cashback",
+      "bankSlug": "csb",
+      "slug": "csb-edge",
+      "fee": {
+        "joining": 499,
+        "annual": 0,
+        "waiver": "No annual fee, ever, per the issuer's page.",
+        "source": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 1,
+          "online": 10,
+          "travel": 5
+        },
+        "rateScope": {
+          "online": {
+            "narrow": true,
+            "note": "Select shopping brands such as Amazon, Myntra and Flipkart"
+          },
+          "travel": {
+            "narrow": true,
+            "note": "Select travel brands such as MakeMyTrip and Yatra"
+          }
+        },
+        "capNote": "10% cashback on select shopping brands, 5% on select travel brands and 1% on all other online and offline spends; the issuer's page states no cap.",
+        "assumptionNote": "Cashback at face value, as the issuer states it.",
+        "source": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "10% on select shopping brands, 5% on select travel brands, 1% on everything else",
+        "summary": "A RuPay credit card that can be used on UPI as well as by card; ₹499 joining fee and no annual fee.",
+        "source": "https://www.csb.bank.in/csb-bank-edge-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "cashback",
+        "upi",
+        "online-shopping",
+        "lifetime-free"
+      ],
+      "suits": [
+        "People who pay by UPI and want credit-card rewards",
+        "Online shoppers at Amazon, Myntra and Flipkart",
+        "Anyone wanting a low-fee daily card"
+      ],
+      "image": {
+        "file": "/images/cards/csb-edge.webp",
+        "alt": "Generated card face for Edge CSB Bank Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "sc-easemytrip",
+      "name": "Standard Chartered EaseMyTrip Credit Card",
+      "issuer": "Standard Chartered",
+      "network": "Visa",
+      "tier": "travel",
+      "bankSlug": "sc",
+      "slug": "sc-easemytrip",
+      "fee": {
+        "joining": 350,
+        "annual": 350,
+        "waiver": "Annual fee of ₹350 waived on spends of ₹50,000 or more in the previous year.",
+        "source": "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "travel": 2.5
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "Select merchant categories: airline and hotel bookings made on standalone sites"
+          }
+        },
+        "capNote": "2 reward points per ₹100 on other retail spend and 10 reward points per ₹100 on select merchant categories; 1 reward point = ₹0.25, the value the issuer uses in its own benefit illustration.",
+        "assumptionNote": "Reward points valued at the issuer's stated ₹0.25 each, so 2 points per ₹100 is 0.5% and 10 points per ₹100 is 2.5%.",
+        "source": "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "10 reward points per ₹100 on select travel categories; 2 per ₹100 on other spend",
+        "summary": "EaseMyTrip promo discounts with code EMTSCB (20% off hotels up to ₹5,000, 10% off flights), ₹125 off bus tickets; the complimentary international lounge benefit was discontinued in 2024.",
+        "source": "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "travel",
+        "hotel",
+        "airline"
+      ],
+      "suits": [
+        "Frequent EaseMyTrip bookers",
+        "Travellers who book flights and hotels directly",
+        "People who want a cheap travel card"
+      ],
+      "image": {
+        "file": "/images/cards/sc-easemytrip.webp",
+        "alt": "Generated card face for Standard Chartered EaseMyTrip Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "makemytrip-icici",
+      "name": "MakeMyTrip ICICI Bank Credit Card",
+      "issuer": "ICICI Bank",
+      "network": "Mastercard",
+      "tier": "travel",
+      "bankSlug": "icici",
+      "slug": "makemytrip-icici",
+      "fee": {
+        "joining": 999,
+        "annual": 999,
+        "waiver": "Annual fee waived on spend over ₹3 lakh in one year.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "forex": {
+        "markupPct": 0,
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": null,
+          "travel": 6
+        },
+        "rateScope": {
+          "travel": {
+            "narrow": true,
+            "note": "MakeMyTrip bookings only; up to 6% back as myCash"
+          }
+        },
+        "pointsNote": "The MakeMyTrip ICICI card earns myCash rather than points: up to 6% myCash on MakeMyTrip bookings, with no forex mark-up on international spend. The issuer's page states no general per-₹100 rate for other spend, so none is shown.",
+        "capNote": "myCash rewards are unlimited, per the issuer; a ₹1,000 MakeMyTrip voucher on paying the joining fee and a ₹1,000 hotel voucher on paying the annual fee.",
+        "assumptionNote": "myCash is taken at the issuer's stated value; no general-spend rate is assumed because the issuer does not state one.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "Up to 6% myCash on MakeMyTrip bookings; no forex mark-up",
+        "summary": "MMTBLACK Gold membership for a year, ₹1,000 vouchers on joining and annual fee, 3-month no-cost EMI on MakeMyTrip bookings.",
+        "source": "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "travel",
+        "hotel",
+        "zero-forex"
+      ],
+      "suits": [
+        "Frequent MakeMyTrip bookers",
+        "Travellers who want no forex mark-up",
+        "People who book hotels and flights on one platform"
+      ],
+      "image": {
+        "file": "/images/cards/makemytrip-icici.webp",
+        "alt": "Generated card face for MakeMyTrip ICICI Bank Credit Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
+    },
+    {
+      "id": "apollo-sbi",
+      "name": "Apollo SBI Card",
+      "issuer": "SBI Card",
+      "network": "Visa",
+      "tier": "health",
+      "bankSlug": "sbi",
+      "slug": "apollo-sbi",
+      "fee": {
+        "joining": 499,
+        "annual": 499,
+        "waiver": "Annual fee waived on spending ₹1,00,000 or more in a year.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card.html",
+        "fetched": "2026-12-25"
+      },
+      "earn": {
+        "rates": {
+          "default": 0.5,
+          "health": 3,
+          "dining": 2,
+          "movies": 2
+        },
+        "rateScope": {
+          "health": {
+            "narrow": true,
+            "note": "Apollo services and Apollo 24|7"
+          },
+          "dining": {
+            "narrow": false,
+            "note": "Dining, movies and entertainment"
+          },
+          "movies": {
+            "narrow": false,
+            "note": "Dining, movies and entertainment"
+          }
+        },
+        "capNote": "3X reward points per ₹100 on Apollo services, 2X per ₹100 on dining, movies and entertainment, 1 point per ₹100 on beauty and wellness and 1 point per ₹200 on other purchases; 500 reward points are worth ₹500, so a point is ₹1.",
+        "assumptionNote": "Reward points valued at the issuer's own rate of ₹1 each (500 points are described as worth ₹500).",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card.html",
+        "fetched": "2026-12-25"
+      },
+      "rewards": {
+        "rate": "3X reward points on Apollo services; 2X on dining, movies and entertainment",
+        "summary": "500 reward points and Apollo Gold tier membership on payment of the joining fee; up to 10% instant discount at select Apollo services; 1% fuel surcharge waiver.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/apollo-sbi-card.html",
+        "fetched": "2026-12-25"
+      },
+      "tags": [
+        "co-branded",
+        "health",
+        "dining",
+        "movies"
+      ],
+      "suits": [
+        "Households with regular pharmacy and Apollo 24|7 spend",
+        "People who want a health-focused card",
+        "Anyone who spends at Apollo outlets regularly"
+      ],
+      "image": {
+        "file": "/images/cards/apollo-sbi.webp",
+        "alt": "Generated card face for Apollo SBI Card, not the issuer's artwork",
+        "credit": "cc.pulk1t.xyz (generated)",
+        "source": "https://cc.pulk1t.xyz/methodology",
+        "fetched": "2026-12-25"
+      }
     }
   ]
 }
