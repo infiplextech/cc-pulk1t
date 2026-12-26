@@ -71,3 +71,10 @@ Also open: federal.bank.in/scapia (earn source, no www) does not load; use www.f
 - Partners covered through one card rather than their own: Croma, Reliance Digital, Myntra, BookMyShow, Zomato, Blinkit all ride HDFC PIXEL Play's category packs.
 - SBI Card MITC fee table (sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf) is the fee source for every SBI co-brand.
 - Next, if approved: core cards (IndusInd Celesta/Crest/Explorer, Federal Celesta, IDFC Power/Amazing, PNB non-Luxura).
+
+## Earn pass closed, 26 Dec (v0.8.8, live)
+- All 105 cards carry a reward row dated 2026-12-25: 82 numeric, 27 points-note (issuer publishes a per-100 rate but no rupee value), 2 milestone (Kotak White, White Reserve).
+- The last 12 stamped: SimplyCLICK, SBI PRIME, ELITE, PhonePe Select Black, Diners Club Black, Fibe Axis sourced with rates; Axis Neo, Axis MyZone, HSBC TravelOne, Kotak Solitaire, Kotak Air+, Amex Platinum Charge marked rate-less with the reason.
+- SBI point value used: 4 points = Re 1, the issuer's own figure stated on the ELITE page.
+- Federal OneCard: KFS, MITC and card T&C all read; no per-100 rate and no point value anywhere, so it is a rate-less row with that reason. No card is left without a reward row.
+- Core-card expansion (IndusInd Celesta/Crest/Explorer, Federal Celesta, IDFC Power/Amazing, PNB non-Luxura) was NOT approved by the parent and is not done.
