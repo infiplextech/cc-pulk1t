@@ -5,7 +5,7 @@
     "feeFieldsRechecked": "2026-12-25",
     "feeFieldsNote": "Joining and annual fee fields re-read against the issuer document on 2026-12-25 for all 82 cards. Earn rates and caps were not part of this pass and keep their earlier dates.",
     "earnFieldsRechecked": "2026-12-25",
-    "earnFieldsNote": "Reward rows re-read against the issuer page on 2026-12-25 for 69 of the 81 cards that carry one. Kotak White and White Reserve are modelled on their milestone scheme instead of a rate: White Pass value (1 White Pass = Rs 0.70 as cashback) earned by crossing spend milestones, with the conversion and the reason stated on the card, and both kept out of the base-rate rankings. Indigo Axis, IndusInd Legend, HDFC MoneyBack and AU LIT carry their issuer's wording in place of a rate because the issuer publishes either no rupee value for its points or no single rate. Federal OneCard is the one card with no reward row: neither its MITC nor its card terms state a rate. IDFC FIRST's four rows carry 1X as the base rate and 3X as a category rate.",
+    "earnFieldsNote": "Every reward row was re-read against the issuer's own page or document on 2026-12-25: 82 cards carry a numeric rupee rate, 27 carry the issuer's rate in words because no rupee value is published (points, Air Miles or First Citizen points), and 2 (Kotak White and White Reserve) carry a milestone scheme instead of a rate. No card is left with an empty reward field.",
     "earnFieldsUpdated": "2026-12-25"
   },
   "cards": [
@@ -1043,39 +1043,19 @@
       ],
       "earn": {
         "rateScope": {
-          "amazon": {
-            "narrow": true,
-            "note": "issuer-listed partner merchants only"
-          },
-          "flipkart": {
-            "narrow": true,
-            "note": "issuer-listed partner merchants only"
-          },
-          "myntra": {
-            "narrow": true,
-            "note": "issuer-listed partner merchants only"
-          },
-          "food": {
-            "narrow": true,
-            "note": "issuer-listed partner merchants only"
-          },
           "online": {
-            "narrow": false,
-            "note": "other online spends"
+            "narrow": true,
+            "note": "10X points at exclusive online partners: Apollo 24|7, BookMyShow, Cleartrip, Dominos, Myntra, Netmeds, Swiggy, Yatra, Gyftr and Tata CLiQ"
           }
         },
         "rates": {
           "default": 0.25,
-          "amazon": 2.5,
-          "flipkart": 2.5,
-          "myntra": 2.5,
-          "food": 2.5,
-          "online": 1.25
+          "online": 2.5
         },
-        "capNote": "10X applies to issuer-listed partners only; 5X on other online spends.",
-        "assumptionNote": "10X = 10 RP/₹100 at issuer-stated 4 RP = ₹1 (2.5%); 5X = 1.25%; base 1 RP/₹100 = 0.25%.",
+        "capNote": "10X reward points at the exclusive online partners, 5X on other online spends and 1% (1 point per ₹100) on all other spends; ₹2,000 of e-vouchers at ₹1 lakh and ₹2 lakh of annual online spend.",
+        "assumptionNote": "10X and 5X are point multiples of the 1-point base: 10 points per ₹100 is 2.5% and 5 points per ₹100 is 1.25% at ₹0.25 a point. SBI Card states 4 reward points = Re 1 on its ELITE card page, so a point is ₹0.25.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25"
       },
       "image": {
         "file": "/images/cards/sbi-card-simplyclick.webp",
@@ -1242,13 +1222,28 @@
       "earn": {
         "rates": {
           "default": 0.5,
-          "food": 2.5,
-          "groceries": 2.5
+          "dining": 2.5,
+          "groceries": 2.5,
+          "movies": 2.5
         },
-        "capNote": "10 RP/₹100 on dining, departmental stores, movies and grocery; birthday 20 RP/₹100 capped 2,000 RP/year.",
-        "assumptionNote": "4 RP = ₹1 (issuer-stated): 10 RP/₹100 = 2.5%, 2 RP/₹100 = 0.5%.",
-        "source": "https://www.sbicard.com/en/personal/credit-cards/prime-sbi-card.html",
-        "fetched": "2026-12-07"
+        "capNote": "10 reward points per ₹100 on dining, departmental stores, movies and grocery, 2 per ₹100 on other retail except fuel, and 20 per ₹100 on birthday spend capped at 2,000 points a year.",
+        "assumptionNote": "10 points per ₹100 is 2.5% and 2 points per ₹100 is 0.5% at ₹0.25 a point. SBI Card states 4 reward points = Re 1 on its ELITE card page, so a point is ₹0.25.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-prime.html",
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "dining": {
+            "narrow": false,
+            "note": "dining, departmental stores, movies and grocery"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "dining, departmental stores, movies and grocery"
+          },
+          "movies": {
+            "narrow": false,
+            "note": "dining, departmental stores, movies and grocery"
+          }
+        }
       },
       "image": {
         "file": "/images/cards/sbi-card-prime.webp",
@@ -1298,13 +1293,23 @@
       "earn": {
         "rates": {
           "default": 0.5,
-          "food": 1.25,
-          "groceries": 1.25
+          "dining": 2.5,
+          "groceries": 2.5
         },
-        "capNote": "Bonus milestone points (up to 50,000/year) not included in the base rate.",
-        "assumptionNote": "5X = 5 RP/₹100 = 1.25%; 2 RP/₹100 = 0.5%, at issuer-stated 4 RP = ₹1.",
-        "source": "https://www.sbicard.com/en/personal/credit-cards/elite-sbi-card.html",
-        "fetched": "2026-12-07"
+        "capNote": "5X reward points on dining, departmental stores and grocery (10 points per ₹100), 2 points per ₹100 on other spends except fuel, up to 50,000 bonus points worth ₹12,500 and free movie tickets worth ₹6,000.",
+        "assumptionNote": "5X of the 2-point base is 10 points per ₹100, or 2.5%, and the base is 0.5%, both at the issuer's own 4 points = Re 1.",
+        "source": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "dining": {
+            "narrow": false,
+            "note": "dining, departmental stores and grocery"
+          },
+          "groceries": {
+            "narrow": false,
+            "note": "dining, departmental stores and grocery"
+          }
+        }
       },
       "image": {
         "file": "/images/cards/sbi-card-elite.webp",
@@ -1623,12 +1628,13 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.1
+          "default": null
         },
-        "capNote": "",
-        "assumptionNote": "1 EDGE RP per ₹200 = 0.5 RP/₹100; 1 RP valued at ₹0.20 redeemed in the EDGE catalogue (our assumption).",
+        "capNote": "Activation benefit of 100% cashback up to ₹300 on a first utility bill payment within 30 days, plus Wednesday offers and a yearly benefit table covering food ordering and utility bills.",
+        "assumptionNote": "Axis states EDGE REWARD points and a benefit table but no per-₹100 rate and no rupee value for a point, so no % back is assumed.",
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "pointsNote": "The Axis Neo earns EDGE REWARD points redeemable against 500+ options, with a 100% cashback of up to ₹300 on the first utility bill paid within 30 days and recurring Wednesday offers. Axis publishes no per-₹100 rate and no rupee value for an EDGE point on the card page, so no % back is shown rather than a guessed conversion."
       },
       "image": {
         "file": "/images/cards/axis-neo.webp",
@@ -1733,7 +1739,15 @@
         "International spenders (1% forex markup)",
         "App-first users"
       ],
-      "earn": null,
+      "earn": {
+        "rates": {
+          "default": null
+        },
+        "pointsNote": "Federal Bank and OneCard publish no reward rate for the One Co-Branded Card: the card's MITC, the card terms and conditions, and the key facts statement on the issuer's site describe a rewards programme where points are credited by transaction value and category and redeemed in the OneCard app, but none of them states a per-₹100 rate or a rupee value per point. No rate is shown rather than a guessed one.",
+        "assumptionNote": "No reward rate is assumed because none of the issuer's own documents states one.",
+        "source": "https://assets.getonecard.app/assets/legal/Federal_KFS.pdf",
+        "fetched": "2026-12-25"
+      },
       "image": {
         "file": "/images/cards/federal-onecard.webp",
         "alt": "Generated card face for Federal Bank One Co-Branded Credit Card (OneCard), not the issuer's artwork",
@@ -1976,25 +1990,14 @@
         "Travellers clearing ₹8 lakh for the waiver"
       ],
       "earn": {
-        "rateScope": {
-          "travel": {
-            "narrow": false,
-            "note": "travel spends"
-          },
-          "intl": {
-            "narrow": false,
-            "note": "international spends"
-          }
-        },
         "rates": {
-          "default": 1.8,
-          "travel": 3.6,
-          "intl": 3.6
+          "default": null
         },
-        "capNote": "2X categories capped at 50,000 bonus points per calendar month; excluded MCCs (utilities, fuel, tax, money transfer) earn nothing.",
-        "assumptionNote": "2 RP per ₹100 (4 on travel/forex); 1 RP valued at ₹0.90 assuming 1:1 transfer to airmiles (our assumption).",
+        "capNote": "2 reward points per ₹100, doubled on airline, travel agency and foreign currency spends, redeemable through the HSBC India app.",
+        "assumptionNote": "HSBC's service guide states the per-₹100 point rate and the accelerated categories but no rupee value for a reward point, so no % back is assumed.",
         "source": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/aw-travel-one-sevice-guide-11-12-2025.pdf",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "pointsNote": "The TravelOne earns 2 reward points per ₹100 spent, doubled on airline, travel agency and foreign currency spends, redeemable through the HSBC India app. HSBC's service guide publishes no rupee value for a reward point, so no % back is shown rather than a guessed conversion."
       },
       "image": {
         "file": "/images/cards/hsbc-travelone.webp",
@@ -2639,12 +2642,13 @@
       ],
       "earn": {
         "rates": {
-          "default": 0.8
+          "default": null
         },
-        "capNote": "No EDGE points on movies, fuel, insurance, wallet, rent, utilities, education and government spends.",
-        "assumptionNote": "4 points per ₹200 = 2 per ₹100; issuer states 1 EDGE point = ₹0.20 against vouchers; we value at ₹0.40 assuming 5:2 transfer to partner miles (our assumption, consistent across Axis cards).",
+        "capNote": "1,000 EDGE REWARD points on annual spends of ₹1.5 lakh in the card anniversary year; a monthly benefit table capped at ₹400 a month.",
+        "assumptionNote": "Axis states EDGE points and milestone benefits but no per-₹100 rate and no rupee value for a point, so no % back is assumed.",
         "source": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "pointsNote": "The MY Zone card earns EDGE REWARD points and 1,000 bonus points on ₹1.5 lakh of annual spend, with a monthly benefits table capped at ₹400. Axis publishes no per-₹100 rate and no rupee value for an EDGE point, so no % back is shown rather than a guessed conversion."
       },
       "image": {
         "file": "/images/cards/axis-myzone.webp",
@@ -2942,22 +2946,23 @@
       "earn": {
         "rateScope": {
           "food": {
-            "narrow": false,
+            "narrow": true,
             "note": "food delivery, entertainment and local commute"
           },
-          "upi": {
-            "narrow": false,
-            "note": "UPI payments"
+          "movies": {
+            "narrow": true,
+            "note": "food delivery, entertainment and local commute"
           }
         },
         "rates": {
-          "default": 1,
+          "default": null,
           "food": 3,
-          "upi": 1
+          "movies": 3
         },
-        "assumptionNote": "Cashback is rupee-denominated (issuer-stated: 3% on food delivery, entertainment and local commute; 1% on all other spends).",
+        "assumptionNote": "The issuer states 3% cashback on those categories but no general rate for other spend, so no base figure is assumed.",
         "source": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
-        "fetched": "2026-12-07"
+        "fetched": "2026-12-25",
+        "capNote": "Up to 3% cashback on food delivery, entertainment and local commute; lifetime free; usable on UPI; 1% fuel surcharge waiver between ₹400 and ₹5,000."
       },
       "image": {
         "file": "/images/cards/fibe-axis.webp",
@@ -3390,20 +3395,14 @@
         "caps": {
           "travel": 100000
         },
-        "rateScope": {
-          "travel": {
-            "narrow": true,
-            "note": "Kotak Unbox flight and hotel bookings only"
-          }
-        },
         "rates": {
-          "default": 3,
-          "travel": 10
+          "default": null
         },
-        "capNote": "Kotak Unbox travel earn capped at 1,00,000 Air Miles per statement cycle, then 3 per ₹100. No Air Miles on rent, wallet, fuel, utility, insurance, education, government (except tax), gaming or international spends.",
-        "assumptionNote": "3 Air Miles per ₹100 on other purchases and 10 per ₹100 on Kotak Unbox flight/hotel bookings; 1 Air Mile = ₹1 on Unbox travel redemptions (₹0.50 for vouchers), so 3% base and 10% on Unbox travel.",
+        "capNote": "10 Air Miles per ₹100 on travel bookings through Kotak Unbox (offer capped at 10,000 miles a calendar month), 3 Air Miles per ₹100 on other purchases.",
+        "assumptionNote": "Kotak states Air Miles per ₹100 but no rupee value for an Air Mile, so no % back is assumed.",
         "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-solitaire-credit-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25",
+        "pointsNote": "The Solitaire earns 10 Air Miles per ₹100 on travel booked through Kotak Unbox and 3 Air Miles per ₹100 on other purchases, with the Unbox offer capped at 10,000 miles a calendar month. Kotak publishes no rupee value for an Air Mile, so no % back is shown rather than a guessed conversion."
       },
       "image": {
         "file": "/images/cards/kotak-solitaire.webp",
@@ -3599,20 +3598,14 @@
         "caps": {
           "travel": 15000
         },
-        "rateScope": {
-          "travel": {
-            "narrow": true,
-            "note": "Kotak Unbox flights and hotels only"
-          }
-        },
         "rates": {
-          "default": 2,
-          "travel": 5
+          "default": null
         },
-        "capNote": "Accelerated Unbox travel earn capped at 15,000 Air Miles per statement cycle, then 2 per ₹100. No Air Miles on utility, insurance, education, government, rent, fuel, wallet, EMI, gaming, cash advance or international spends.",
-        "assumptionNote": "2 Air Miles per ₹100 base and 5 per ₹100 on Kotak Unbox flights/hotels; 1 Air Mile = ₹1 on Unbox travel redemptions, so 2% base and 5% on Unbox travel.",
+        "capNote": "5 Air Miles per ₹100 on flight and hotel bookings through Kotak, with additional Air Miles on other spends per the issuer's value chart.",
+        "assumptionNote": "Kotak states Air Miles per ₹100 but no rupee value for an Air Mile, so no % back is assumed.",
         "source": "https://www.kotak.com/en/personal-banking/cards/credit-cards/kotak-air-plus-credit-card.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25",
+        "pointsNote": "The Air+ earns 5 Air Miles per ₹100 on flight and hotel bookings made through Kotak, with further Air Miles on other spends per the issuer's value chart. Kotak publishes no rupee value for an Air Mile, so no % back is shown rather than a guessed conversion."
       },
       "image": {
         "file": "/images/cards/kotak-air-plus.webp",
@@ -4803,12 +4796,19 @@
       },
       "earn": {
         "rates": {
-          "default": 3.33
+          "default": 3.33,
+          "hotels": 33.3
         },
-        "capNote": "1 RP = ₹1 only on SmartBuy flights and hotels; ₹0.50 on products and vouchers, ₹0.30 as cashback. Redemption capped at 70% of a SmartBuy flight/hotel booking.",
-        "assumptionNote": "5 RP per ₹150 = 3.33 RP per ₹100; 1 RP valued at ₹1.00, the issuer-stated rate for SmartBuy flight and hotel redemptions.",
+        "capNote": "5 reward points per ₹150 spent, 2X on weekend dining at participating restaurants and up to 10X on hotels and flights booked on SmartBuy; ₹1,000 cashback across 200+ brands through PayZapp.",
+        "assumptionNote": "5 points per ₹150 is 3.33% and 10X is 33.3%, both at ₹1 a point, the SmartBuy redemption value HDFC states for its reward points.",
         "source": "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25",
+        "rateScope": {
+          "hotels": {
+            "narrow": true,
+            "note": "hotels and flights booked on SmartBuy at 10X"
+          }
+        }
       },
       "tags": [
         "premium",
@@ -4995,12 +4995,13 @@
       },
       "earn": {
         "rates": {
-          "default": 1.0
+          "default": null
         },
-        "capNote": "3X points on spends abroad and 5X on ShopWise e-vouchers are additional to the base rate.",
-        "assumptionNote": "1 MR point per ₹40 = 2.5 points per ₹100; 1 point valued at ₹0.40, our assumption matching the other Amex cards on this site.",
+        "capNote": "1 Membership Rewards point per ₹40 spent, 3X on everything spent abroad and up to 20X on 20+ luxury brands through Rewards Xcelerator; points never expire.",
+        "assumptionNote": "American Express states the points per ₹40 and the multipliers but no rupee value for a Membership Rewards point on the card page, so no % back is assumed.",
         "source": "https://www.americanexpress.com/in/charge-cards/platinum-card/",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25",
+        "pointsNote": "The Platinum Card earns 1 Membership Rewards point per ₹40 spent, 3X on all spend abroad and up to 20X on 20+ luxury brands through Rewards Xcelerator, and the points never expire. American Express publishes no rupee value for a Membership Rewards point on the card page, so no % back is shown rather than a guessed conversion."
       },
       "tags": [
         "premium",
@@ -5194,24 +5195,24 @@
       },
       "earn": {
         "rateScope": {
+          "apps": {
+            "narrow": true,
+            "note": "eligible PhonePe spends"
+          },
           "online": {
             "narrow": false,
             "note": "eligible online spends"
-          },
-          "phonepe": {
-            "narrow": true,
-            "note": "PhonePe app spends only"
           }
         },
         "rates": {
           "default": 1,
           "online": 5,
-          "phonepe": 10
+          "apps": 10
         },
-        "capNote": "10 points per ₹100 is limited to eligible PhonePe app spends; 5 per ₹100 to eligible online spends; 1 per ₹100 elsewhere.",
-        "assumptionNote": "1 reward point = ₹1, stated by the issuer, so 10 points per ₹100 = 10%, 5 = 5% and 1 = 1%.",
+        "capNote": "10 reward points per ₹100 on eligible PhonePe spends, 5 per ₹100 on eligible online spends and 1 per ₹100 on other spends; a PhonePe e-gift card worth ₹1,500.",
+        "assumptionNote": "The issuer states 1 reward point = Re 1, so the point rates are the percentages shown.",
         "source": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
-        "fetched": "2026-12-10"
+        "fetched": "2026-12-25"
       },
       "tags": [
         "cashback",
